@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>C.O. Polk Interactive Museum — McDonough, Georgia</title>
+<meta name="description" content="C.O. Polk Interactive Museum, on the Square in McDonough, Georgia. Open Monday through Saturday, 8 a.m. to 5 p.m. Admission is free.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--pine:#0d1a14;--ink:#f6f0e4;--mute:rgba(246,240,228,.72);--clay:#d4673d;--glass:rgba(14,26,20,.44);--glass-hi:rgba(255,248,236,.10);--line:rgba(255,248,236,.2);--serif:"Playfair Display",Georgia,serif;--sans:"Work Sans",system-ui,-apple-system,Segoe UI,sans-serif}
+*{box-sizing:border-box;min-width:0;margin:0;padding:0}
+html,body{height:100%}
+body{background:var(--pine);color:var(--ink);font:17px/1.55 var(--sans);overflow:hidden;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+button,a{font:inherit;color:inherit}
+button{background:none;border:0;cursor:pointer}
+a{text-decoration:none}
+button:focus-visible,a:focus-visible{outline:3px solid var(--clay);outline-offset:3px}
+.glass{background:var(--glass);-webkit-backdrop-filter:blur(20px) saturate(150%);backdrop-filter:blur(20px) saturate(150%);border:1px solid var(--line);border-radius:24px;box-shadow:0 24px 70px rgba(0,0,0,.38),inset 0 1px 0 rgba(255,255,255,.12)}
+h1,h2,h3{font-family:var(--serif);font-weight:800;line-height:1.05}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#stage{position:fixed;inset:0;z-index:0;overflow:hidden}
+.bg{position:absolute;inset:0;opacity:0;transition:opacity 1.3s ease}
+.bg.on{opacity:1;z-index:1}
+.bg .bgph{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover;object-position:50% 42%;filter:brightness(.72) contrast(1.04);animation:kb 38s ease-in-out infinite alternate;transform-origin:60% 55%}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.08) translate(-1.2%,-.8%)}}
+#shade{position:absolute;inset:0;z-index:2;background:linear-gradient(90deg,rgba(6,12,9,.62),rgba(6,12,9,0) 58%),linear-gradient(180deg,rgba(6,12,9,.64) 0%,rgba(6,12,9,.08) 32%,rgba(6,12,9,.14) 55%,rgba(6,12,9,.8) 100%)}
+#credit{display:none;position:fixed;right:24px;bottom:36px;max-width:28vw;z-index:25;font-size:12px;color:rgba(246,240,228,.9);background:rgba(6,12,9,.55);padding:6px 12px;border-radius:999px;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+#credit.on{display:block}
+@media(max-width:1100px){#credit.on{display:none}}
+</style>
+<div id="stage"><div class="bg on" id="bgA"></div><div class="bg" id="bgB"></div><div id="shade"></div></div>
+<div id="credit"></div>
+
+<style>
+header{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px clamp(16px,3vw,36px)}
+.brand{display:flex;align-items:center;gap:14px}
+.seal{width:46px;height:46px;border-radius:50%;background:var(--clay);display:grid;place-items:center;font-family:var(--serif);font-weight:800;font-size:15px;box-shadow:0 6px 20px rgba(212,103,61,.45)}
+.brand b{display:block;font-family:var(--serif);font-size:20px;line-height:1.1}
+.brand span{font-size:13px;color:var(--mute)}
+.hright{display:flex;align-items:center;gap:10px}
+.chip{padding:10px 16px;border-radius:999px;font-size:14px;color:var(--mute)}
+.iconbtn{width:46px;height:46px;border-radius:50%;display:grid;place-items:center}
+@media(max-width:600px){.brand span,.chip{display:none}}
+</style>
+<header>
+  <div class="brand"><div class="seal" aria-hidden="true">CP</div><div><b>C.O. Polk</b><span>Interactive Museum · McDonough</span></div></div>
+  <div class="hright"><div class="chip glass" id="clock"></div><button class="iconbtn glass" id="fsBtn" aria-label="Full screen"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button></div>
+</header>
+
+<style>
+.view{position:fixed;inset:88px 0 112px;z-index:5;display:none}
+.view.on{display:block;animation:vin .6s ease}
+@keyframes vin{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+#home{display:none;overflow-y:auto;padding:0 clamp(16px,4vw,64px) 12px}
+#home.on{display:flex;flex-direction:column;gap:22px}
+#home .hero-t{margin-top:auto}
+.hero-t{max-width:920px}
+.kicker{font-size:15px;font-weight:600;color:#f08a5d;margin-bottom:12px;letter-spacing:.02em;text-shadow:0 1px 12px rgba(0,0,0,.8)}
+.hero-t h1{font-size:clamp(44px,6.4vw,96px);letter-spacing:-.02em;text-shadow:0 6px 40px rgba(0,0,0,.5)}
+.hero-t h1 em{font-style:italic;font-weight:600}
+.hero-t p{margin-top:16px;max-width:680px;font-size:clamp(17px,1.5vw,21px);color:var(--ink);text-shadow:0 2px 16px rgba(0,0,0,.6)}
+.hero-t a{color:#ffd0bc;text-decoration:underline;text-underline-offset:3px}
+.stats{display:flex;flex-wrap:wrap;gap:12px}
+.stat{padding:14px 20px;border-radius:18px}
+.stat b{display:block;font-family:var(--serif);font-size:28px;line-height:1}
+.stat span{font-size:13px;color:var(--mute)}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.tile{position:relative;overflow:hidden;text-align:left;border-radius:24px;min-height:170px;display:flex;align-items:flex-end;transition:transform .25s ease}
+.tile:active{transform:scale(.98)}
+.tile .art{position:absolute;inset:0}
+.tile .art .frame{position:absolute;inset:0}
+.tile .cap{position:relative;margin:12px;padding:14px 18px;border-radius:18px;width:calc(100% - 24px)}
+.tile .cap b{font-family:var(--serif);font-size:24px;display:block}
+.tile .cap span{font-size:14px;color:var(--mute)}
+.tile .go{position:absolute;right:16px;top:16px;width:44px;height:44px;border-radius:50%;background:var(--clay);display:grid;place-items:center;font-size:20px}
+.askbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.askbar button{padding:12px 18px;border-radius:999px;min-height:48px;font-weight:600;text-align:left}
+.touch{align-self:flex-start;font-size:14px;color:var(--mute);display:flex;gap:10px;align-items:center}
+.touch i{width:10px;height:10px;border-radius:50%;background:var(--clay);animation:pulse 1.8s ease-in-out infinite;flex:none}
+@keyframes pulse{50%{transform:scale(1.8);opacity:.4}}
+@media(max-width:760px){.tiles{grid-template-columns:1fr}.tile{min-height:120px}}
+</style>
+<section class="view on" id="home">
+  <div class="hero-t">
+    <div class="kicker">Open Monday through Saturday, 8 a.m. to 5 p.m. · Admission free</div>
+    <h1>Step inside <em>McDonough</em></h1>
+    <p>The C.O. Polk Interactive Museum is the former post office on the Square, 34 John Frank Ward Boulevard. Open Monday through Saturday, 8 a.m. to 5 p.m. The city’s page describes a 15-foot digital timeline, projection-mapped views of the square, and a documentary on the Blacksville community in the original vault. <a href="tel:+14708781105">(470) 878-1105</a> · <a href="https://www.mcdonoughga.org/374/CO-Polk-Interactive-Museum">City page</a> · <a href="https://www.google.com/maps/search/?api=1&amp;query=34+John+Frank+Ward+Boulevard+McDonough+GA+30253">Map</a></p>
+  </div>
+  <div class="stats" id="stats"></div>
+  <div class="tiles" id="tiles"></div>
+  <div class="askbar">
+    <button class="glass" data-chap="2">Ask the archive · When did the railroad reach McDonough?</button>
+  </div>
+  <div class="touch"><i></i>Draft · awaiting county historian approval · Touch anything to explore</div>
+</section>
+
+<style>
+#story .rail{display:flex;gap:28px;height:100%;align-items:flex-end;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:0 max(20px,calc(50vw - 330px)) 6px}
+#story .rail::-webkit-scrollbar,.tl-rail::-webkit-scrollbar{display:none}
+.ch{flex:0 0 min(660px,88vw);scroll-snap-align:center;padding:clamp(22px,3vw,40px);position:relative;transition:opacity .4s,transform .4s;opacity:.5;transform:scale(.96)}
+.ch.on{opacity:1;transform:none}
+.ch .num{position:absolute;right:28px;top:4px;font-family:var(--serif);font-size:120px;font-weight:800;color:transparent;-webkit-text-stroke:1.5px rgba(255,248,236,.28);line-height:1}
+.ch .era{font-size:14px;font-weight:600;color:var(--clay)}
+.ch h3{font-size:clamp(30px,3.4vw,44px);margin:8px 0 14px;max-width:16ch}
+.ch p{color:var(--ink);font-size:18px}
+.ch .more{margin-top:20px;display:inline-flex;gap:8px;align-items:center;padding:12px 18px;border-radius:999px;background:var(--glass-hi);border:1px solid var(--line);font-size:15px;min-height:46px}
+.arrows{position:absolute;top:0;right:clamp(16px,4vw,64px);display:flex;gap:10px}
+.arw{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;font-size:22px}
+.vtitle{position:absolute;top:0;left:clamp(16px,4vw,64px)}
+.vtitle h2{font-size:clamp(30px,3.6vw,48px);text-shadow:0 4px 30px rgba(0,0,0,.5)}
+.vtitle p{color:var(--mute);font-size:15px;margin-top:4px}
+.dots{position:absolute;left:50%;transform:translateX(-50%);bottom:-34px;display:flex;gap:10px}
+.dots b{width:10px;height:10px;border-radius:5px;background:rgba(255,248,236,.35);transition:all .3s}
+.dots b.on{width:34px;background:var(--clay)}
+</style>
+<section class="view" id="story">
+  <div class="vtitle"><h2>The story of McDonough</h2><p>Swipe through five chapters</p></div>
+  <div class="arrows"><button class="arw glass" data-dir="-1" data-rail="storyRail" aria-label="Previous chapter">‹</button><button class="arw glass" data-dir="1" data-rail="storyRail" aria-label="Next chapter">›</button></div>
+  <div class="rail" id="storyRail"></div>
+  <div class="dots" id="storyDots"></div>
+</section>
+
+<style>
+#timeline .wrap{position:absolute;left:0;right:0;bottom:0;height:min(340px,72%)}
+#timeline .wrap::before{content:"";position:absolute;inset:-120px 0 -120px;background:linear-gradient(180deg,transparent,rgba(6,12,9,.55) 40%,rgba(6,12,9,.7));pointer-events:none}
+.tl-rail{height:100%;z-index:1;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;display:flex;align-items:flex-end;padding:0 clamp(20px,8vw,140px) 10px;position:relative}
+.tl-track{display:flex;gap:0;position:relative;padding-top:56px}
+.tl-track::before{content:"";position:absolute;left:0;right:0;top:162px;height:2px;background:linear-gradient(90deg,transparent,rgba(255,248,236,.55) 4%,rgba(255,248,236,.55) 96%,transparent)}
+.era-band{position:absolute;top:0;height:34px;border-radius:999px;display:flex;align-items:center;padding:0 14px;font-size:13px;font-weight:600;white-space:nowrap}
+.node{flex:0 0 270px;scroll-snap-align:center;text-align:left;padding:0 14px;position:relative;min-height:220px;display:flex;flex-direction:column;justify-content:flex-start}
+.node .yr{font-family:var(--serif);font-weight:800;font-size:40px;line-height:1;height:80px;display:flex;align-items:flex-end;text-shadow:0 4px 24px rgba(0,0,0,.6);transition:color .3s}
+.node .pin{position:absolute;left:14px;top:96px;width:22px;height:22px;border-radius:50%;background:var(--pine);border:3px solid var(--ink);transition:all .3s}
+.node .card{margin-top:46px;padding:14px 16px;border-radius:18px;transition:transform .3s,border-color .3s}
+.node .card b{display:block;font-size:16px;line-height:1.3}
+.node .card span{font-size:13px;color:var(--clay);font-weight:600}
+.node.on .pin{background:var(--clay);border-color:var(--clay);transform:scale(1.35);box-shadow:0 0 0 8px rgba(212,103,61,.25)}
+.node.on .yr{color:#ffd9c4}
+.node.on .card{transform:translateY(-6px);border-color:rgba(212,103,61,.7)}
+#timeline .arrows{top:0}
+</style>
+<section class="view" id="timeline">
+  <div class="vtitle"><h2>Timeline, 1821–2019</h2><p>Tap a moment to open it</p></div>
+  <div class="arrows"><button class="arw glass" data-dir="-1" data-rail="tlRail" aria-label="Earlier">‹</button><button class="arw glass" data-dir="1" data-rail="tlRail" aria-label="Later">›</button></div>
+  <div class="wrap"><div class="tl-rail" id="tlRail"><div class="tl-track" id="tlTrack"></div></div></div>
+</section>
+
+<style>
+#archive .panel{position:absolute;inset:86px clamp(12px,3vw,48px) 0;padding:18px;display:flex;flex-direction:column;gap:14px}
+.filters{display:flex;flex-wrap:wrap;gap:8px}
+@media(max-width:700px){.filters{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.fbtn{flex:none}}
+.fbtn{padding:10px 18px;border-radius:999px;border:1px solid var(--line);font-size:15px;min-height:46px;color:var(--mute);transition:all .2s}
+.fbtn.on{background:var(--clay);border-color:var(--clay);color:#fff}
+.grid{flex:1;overflow-y:auto;display:grid;grid-auto-rows:max-content;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:16px;align-content:start;padding:2px}
+.plate{position:relative;border-radius:20px;overflow:hidden;aspect-ratio:4/3;text-align:left;border:1px solid var(--line);transition:transform .25s}
+.plate:active{transform:scale(.98)}
+.frame{position:absolute;inset:0;background:#14110e}
+.frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.plate .cap{position:absolute;left:10px;right:10px;bottom:10px;padding:12px 14px;border-radius:16px}
+.plate .cap span{font-size:12px;color:var(--clay);font-weight:600}
+.plate .cap b{display:block;font-size:16px;line-height:1.3}
+</style>
+<section class="view" id="archive">
+  <div class="vtitle"><h2>Inside the museum</h2><p>Photographs from the 2019 opening</p></div>
+  <div class="panel glass"><div class="filters" id="filters"></div><div class="grid" id="grid"></div></div>
+</section>
+
+<style>
+#pop{position:fixed;inset:0;z-index:40;display:none;align-items:center;justify-content:center;padding:clamp(12px,3vw,48px);background:rgba(4,8,6,.5);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+#pop.on{display:flex;animation:fade .35s ease}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.pbox{width:min(1100px,100%);max-height:100%;overflow:auto;display:grid;grid-template-columns:1.15fr 1fr;animation:popin .45s cubic-bezier(.2,.9,.3,1.2)}
+@keyframes popin{from{transform:scale(.92) translateY(20px);opacity:0}to{transform:none;opacity:1}}
+.pbox .pic{position:relative;min-height:360px;border-radius:24px 0 0 24px;overflow:hidden}
+.pbox .txt{padding:clamp(22px,3vw,40px);display:flex;flex-direction:column;gap:12px}
+.pbox .yr{font-family:var(--serif);font-size:clamp(40px,4.5vw,64px);font-weight:800;color:#ffd9c4;line-height:1}
+.pbox h3{font-size:clamp(24px,2.4vw,34px)}
+.pbox p{font-size:18px}
+.pbox .src{font-size:13px;color:var(--mute);border-top:1px solid var(--line);padding-top:12px;margin-top:auto;-webkit-user-select:text;user-select:text;overflow-wrap:anywhere}
+.prow{display:flex;gap:10px;flex-wrap:wrap}
+.pbtn{padding:12px 18px;border-radius:999px;border:1px solid var(--line);background:var(--glass-hi);min-height:48px;font-size:15px}
+.pbtn.hot{background:var(--clay);border-color:var(--clay)}
+.pclose{position:absolute;top:14px;right:14px;width:50px;height:50px;border-radius:50%;font-size:22px;z-index:2}
+@media(max-width:820px){.pbox{grid-template-columns:1fr}.pbox .pic{min-height:240px;border-radius:24px 24px 0 0}}
+</style>
+<div id="pop" role="dialog" aria-modal="true" aria-label="Details"><div class="pbox glass" style="position:relative"><button class="pclose glass" id="pclose" aria-label="Close">✕</button><div class="pic frame" id="ppic"></div><div class="txt" id="ptxt"></div></div></div>
+
+<style>
+.qa{display:flex;flex-direction:column;gap:10px;margin-top:2px}
+.qa h4{font:600 14px var(--sans);color:var(--ink)}
+.qa h4 small{display:block;font-weight:400;font-size:12px;color:var(--mute)}
+.qchips{display:flex;flex-wrap:wrap;gap:8px}
+.qchip{padding:10px 16px;border-radius:999px;border:1px solid rgba(212,103,61,.65);background:rgba(212,103,61,.12);font-size:15px;min-height:46px;text-align:left;line-height:1.3}
+.qchip.on{background:var(--clay);border-color:var(--clay);color:#fff}
+.ans{padding:14px 16px;border-radius:16px;background:var(--glass-hi);border:1px solid var(--line);animation:fade .3s ease}
+.ans p{font-size:16px}
+.qq{font-family:var(--serif);font-weight:600;font-size:20px;margin-bottom:10px}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt{display:flex;align-items:center;gap:12px;text-align:left;padding:12px 14px;border-radius:14px;border:1px solid var(--line);background:rgba(255,248,236,.06);font-size:16px;min-height:52px}
+.opt i{flex:none;width:28px;height:28px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;font-style:normal;font-size:13px;font-weight:600}
+.opt.right{background:rgba(111,174,127,.22);border-color:#6fae7f}.opt.right i{background:#6fae7f;border-color:#6fae7f}
+.opt.wrong{background:rgba(212,103,61,.2);border-color:var(--clay)}.opt.wrong i{background:var(--clay);border-color:var(--clay)}
+.opt:disabled{cursor:default}.opt:disabled:not(.right):not(.wrong){opacity:.55}
+.verdict{font-weight:600;font-size:16px;margin:14px 0 6px}
+.ans .cite{font-size:12px;color:var(--mute);margin-top:8px;-webkit-user-select:text;user-select:text}
+.badge{display:inline-block;font-size:11px;font-weight:600;padding:3px 10px;border-radius:999px;background:rgba(240,190,90,.18);color:#f3c66b;margin-bottom:8px}
+.hotbadge{position:absolute;top:12px;left:12px;z-index:2;padding:5px 12px;border-radius:999px;background:var(--clay);font-size:12px;font-weight:600;color:#fff}
+.node .card em{font-style:normal;font-size:11px;font-weight:600;background:var(--clay);color:#fff;padding:2px 8px;border-radius:999px;margin-left:6px;vertical-align:1px}
+</style>
+
+<style>
+#admin{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;padding:clamp(12px,3vw,48px);background:rgba(4,8,6,.62);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+#admin.on{display:flex;animation:fade .3s ease}
+.abox{width:min(1180px,100%);max-height:100%;overflow:auto;padding:clamp(20px,3vw,36px);position:relative}
+.abox h2{font-size:clamp(28px,3vw,40px);padding-right:60px}
+.anote{color:var(--mute);font-size:14px;margin:6px 0 18px;max-width:760px}
+.sample{background:rgba(240,190,90,.15);color:#f3c66b;padding:10px 14px;border-radius:12px;margin-bottom:16px;font-size:14px;font-weight:600}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:16px}
+.kpi,.alist{padding:16px;border-radius:18px;background:var(--glass-hi);border:1px solid var(--line)}
+.kpi b{font-family:var(--serif);font-size:38px;display:block;line-height:1.05}
+.kpi span{font-size:13px;color:var(--mute)}
+.acols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.alist h3{font-size:20px;margin-bottom:4px}
+.arow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;margin:12px 0 0;font-size:14px}
+.arow small{color:var(--mute);white-space:nowrap}
+.arow .bar{grid-column:1/-1;height:8px;border-radius:4px;background:rgba(255,248,236,.1);overflow:hidden}
+.arow .bar i{display:block;height:100%;background:var(--clay);border-radius:4px}
+.empty{color:var(--mute);font-size:14px;margin-top:10px}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px;align-items:center}
+.acts .pbtn.on{background:var(--clay);border-color:var(--clay)}
+@media(max-width:820px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.acols{grid-template-columns:1fr}}
+</style>
+<div id="admin" role="dialog" aria-modal="true" aria-label="City analytics preview"><div class="abox glass"><button class="pclose glass" id="aclose" aria-label="Close">✕</button><div id="abody"></div></div></div>
+
+<style>
+nav{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);z-index:30;display:flex;gap:6px;padding:8px;border-radius:999px}
+nav button{display:flex;align-items:center;gap:8px;padding:12px 20px;border-radius:999px;min-height:56px;font-weight:600;font-size:16px;color:var(--mute);transition:all .25s}
+nav button svg{width:22px;height:22px}
+nav button.on{background:var(--clay);color:#fff;box-shadow:0 8px 24px rgba(212,103,61,.45)}
+@media(max-width:600px){nav button span{display:none}nav button{padding:12px 16px}}
+</style>
+<nav class="glass" aria-label="Sections">
+  <button data-go="home" class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Home</span></button>
+  <button data-go="story"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zM4 21V5"/></svg><span>Story</span></button>
+  <button data-go="timeline"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12h20"/><circle cx="6" cy="12" r="2.5"/><circle cx="13" cy="12" r="2.5"/><circle cx="20" cy="12" r="1.5"/></svg><span>Timeline</span></button>
+  <button data-go="archive"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 16l5-5 4 4 3-3 6 6"/></svg><span>Inside</span></button>
+</nav>
+
+<script>
+{
+const CREDIT = "2019 museum photograph";
+const STATS = [["1823", "City incorporated"], ["1881", "Railroad through town"], ["1941", "Post office, per the Register"], ["2019", "Museum opens"]];
+const CHAPTER_EVENT = [1, 3, 4, 6, 10];
+const CHAPTERS = [
+  {era:"1821–1823", title:"The seat beside Big Spring", photo:0, text:"Henry County was created in May 1821, after Muscogee (Creek) land was ceded in the Treaty of Indian Springs. The seat, first called Henrysville, sat beside Big Spring. It was incorporated on December 17, 1823, as McDonough, named for Commodore Thomas MacDonough."},
+  {era:"1823–1897", title:"Courthouses on the square", photo:7, text:"The first courthouse was wood. The National Register says it burned in 1824. A later courthouse record says 1823. A brick courthouse was built on the square in 1831. In 1897 the Romanesque Revival courthouse went up across the street, and the square became a park. By 1835 the town had at least two cotton gins."},
+  {era:"1881", title:"The line through town", photo:6, text:"The Macon & Western reached Hampton in 1846. McDonough’s own line was completed in 1881, on a route from Rome through Atlanta to Macon. Cotton and passengers moved by rail. Most of the commercial buildings still on the square were built between 1896 and 1905."},
+  {era:"1940–1970", title:"The post office on the corner", photo:2, text:"The post office at 34 John Frank Ward Boulevard is a one-story Colonial Revival building. The National Register dates it to 1941. Living New Deal, citing the cornerstone, says 1940. It operated until about 1970. Jean Charlot’s mural Cotton Gin is in the lobby. Captions date the mural 1941 and 1942."},
+  {era:"July 20, 2019", title:"Open on the square", photo:4, text:"The City of McDonough opened the C.O. Polk Interactive Museum in that post office on July 20, 2019. The city describes a 15-foot digital timeline, projection-mapped views of the square, and, in the original vault, an object theater and a documentary on the Blacksville community. Admission is free. A biography of C.O. Polk is not in this archive yet."}
+];
+const ERAS = [
+  {name:"Founding", color:"rgba(212,103,61,.35)"},
+  {name:"Railroad", color:"rgba(240,190,90,.28)"},
+  {name:"Post office", color:"rgba(111,174,127,.28)"},
+  {name:"Reopened", color:"rgba(140,170,210,.30)"}
+];
+const NGE_M = "New Georgia Encyclopedia, “McDonough,” Carolyn Floyd Beck.";
+const NGE_H = "New Georgia Encyclopedia, “Henry County,” Elizabeth B. Cooksey.";
+const NRHP = "National Register of Historic Places, McDonough Historic District, entered November 19, 2007.";
+const DLG = "Digital Library of Georgia, “Henry County Courthouse.”";
+const CITY = "City of McDonough, “C.O. Polk Interactive Museum.”";
+const PROJ = "Museum Planning LLC, C.O. Polk Interactive Museum project page.";
+const LND = "Living New Deal, “Post Office (former) – McDonough GA,” source note: Cornerstone.";
+const EVENTS = [
+  {year:"1821", era:0, photo:0, title:"Henry County is created", src:NGE_H, text:"Georgia created Henry County in May 1821, one of five counties in that year’s land lottery act. The act followed the Treaty of Indian Springs, in which Muscogee (Creek) leaders ceded a large portion of their land. The county was named for Patrick Henry."},
+  {year:"1823", era:0, photo:0, title:"McDonough is incorporated", src:NGE_M + " " + NRHP, text:"County leaders chose the seat beside Big Spring. The town was first called Henrysville. It was incorporated on December 17, 1823, and named for Commodore Thomas MacDonough, who commanded the American fleet at the Battle of Lake Champlain. The plan put a courthouse in the center of the square. The project record includes a model of him on the USS Saratoga."},
+  {year:"1824", era:0, photo:7, title:"The wood courthouse burns", src:NRHP + " " + DLG, text:"The first courthouse, built of wood in late 1823, burned. The National Register nomination says the fire was in 1824. The Digital Library of Georgia courthouse record says 1823. This archive does not pick a year."},
+  {year:"1831", era:0, photo:7, title:"A brick courthouse on the square", src:DLG + " " + NGE_M, text:"A brick courthouse was built on the public square in 1831 and served until 1897. By 1835 McDonough had at least two cotton gins, Harkness’s on Griffin Street and McGarity’s and Welch on Key’s Ferry Street."},
+  {year:"1881", era:1, photo:6, title:"The railroad reaches McDonough", src:NRHP, text:"The Macon & Western Railroad was completed through Hampton in 1846. The line through McDonough was completed in 1881: about 160 miles of track from Rome through Atlanta to Macon, backed by northern investment. It carried cotton and passengers. Most of the commercial buildings still on the square date from 1896 to 1905."},
+  {year:"1897", era:1, photo:7, title:"The Romanesque courthouse", src:NRHP + " " + DLG + " Henry County Courthouse was listed September 18, 1980.", text:"The Romanesque Revival courthouse, with its clock tower, was completed in 1897 on Jonesboro Road, facing the old square. The square became a park. Golucke & Stewart are named on the Digital Library of Georgia record. The courthouse was listed on the National Register on September 18, 1980."},
+  {year:"1941", era:2, photo:2, title:"The post office, and a mural", src:NRHP + " " + LND + " " + PROJ, text:"The United States Post Office stands at the northeast corner of the square. The National Register calls it Colonial Revival, one story, brick, hip roof, entrance centered on a five-bay front, and dates it 1941. Living New Deal says Treasury Department construction in 1940 and cites the cornerstone. Jean Charlot’s mural Cotton Gin hangs in the lobby. One project caption dates the mural 1941. The mural photograph’s alt text dates it 1942. The project page calls it a WPA-era mural. Living New Deal places the building under the Treasury Section of Fine Arts."},
+  {year:"1970", era:2, photo:1, title:"The post office closes", src:NRHP, text:"The National Register nomination says the post office operated until about 1970. The building stayed on the corner of the square."},
+  {year:"1980", era:3, photo:7, title:"The courthouse is listed", src:"National Register of Historic Places. Henry County Courthouse, listed September 18, 1980. " + NGE_H, text:"The 1897 courthouse was listed on the National Register on September 18, 1980. New Georgia Encyclopedia notes a restoration in 1981."},
+  {year:"2007", era:3, photo:0, title:"The historic district is listed", src:NRHP, text:"The McDonough Historic District was entered in the National Register on November 19, 2007. The former post office is a contributing building in that district. The state certification is dated September 25, 2007."},
+  {year:"2019", era:3, photo:4, title:"The museum opens", src:CITY + " " + PROJ + " The monument sign in the 2019 exterior photograph reads Opening Saturday July 20th, 2019, and Open Tuesday–Sunday 11:00AM–5:00PM.", text:"The City of McDonough opened the C.O. Polk Interactive Museum on July 20, 2019, in the former post office. The city describes a 15-foot digital timeline, projection-mapped displays of the historic town square, and, inside the original vault, a multi-screen object theater and a documentary on the Blacksville community. Admission is free. Open Monday through Saturday, 8 a.m. to 5 p.m. The project record also describes a holographic introduction and a Mini Mayor tour guide. A biography of C.O. Polk is not in this archive yet. Phone (470) 878-1105."}
+];
+const PLATES = [
+  {cat:"building", date:"2019", title:"The museum on the square", img:"photos/polk/exterior.jpg", credit:CREDIT + ". Monument sign reads Opening Saturday July 20th, 2019, and Open Tuesday–Sunday, 11:00 a.m.–5:00 p.m.", desc:"Former United States Post Office, 34 John Frank Ward Boulevard. The monument sign gives opening day as Saturday, July 20, 2019. The National Register dates the building to 1941 and calls it Colonial Revival.", source:NRHP + " " + CITY},
+  {cat:"building", date:"2019", title:"Sign on the square at night", img:"photos/polk/night.jpg", credit:CREDIT, desc:"Exterior signage at night, from the museum’s opening photographs.", source:PROJ},
+  {cat:"mural", date:"Lobby", title:"Jean Charlot, Cotton Gin", img:"photos/polk/mural.jpg", credit:CREDIT + ". Alt text on the project page: Cotton Gin, 1942.", desc:"The mural hangs in the lobby, with screens below it. One project caption dates Cotton Gin to 1941. This photograph’s alt text dates it to 1942. The project page calls it a WPA-era mural. Living New Deal lists the building under the Treasury Section of Fine Arts. The year and the agency are flagged.", source:PROJ + " " + LND},
+  {cat:"mural", date:"Lobby", title:"Entry, mural, and digital sign", img:"photos/polk/lobby.jpg", credit:CREDIT, desc:"The lobby at opening, with the Charlot mural and digital signage. The project caption dates the mural 1941 in this view.", source:PROJ},
+  {cat:"exhibits", date:"Square model", title:"Projection on the town model", img:"photos/polk/square.jpg", credit:CREDIT, desc:"Town-square exhibit. The project caption says projection mapping onto 3D-printed scale-model buildings.", source:PROJ},
+  {cat:"exhibits", date:"Square model", title:"Mini Mayor tour guide", img:"photos/polk/hologram.jpg", credit:CREDIT, desc:"The project caption for this photograph: projection mapping onto scale-model buildings and a Mini Mayor hologram tour guide.", source:PROJ},
+  {cat:"exhibits", date:"Timeline wall", title:"McDonough Heart timeline", img:"photos/polk/timeline.jpg", credit:CREDIT, desc:"Timeline wall in the museum. The words McDonough Heart are on this wall in the project photographs. The city describes a 15-foot digital timeline. This page does not measure the wall from the photograph.", source:CITY + " " + PROJ},
+  {cat:"building", date:"Gallery", title:"Historic photographs gallery", img:"photos/polk/gallery.jpg", credit:CREDIT, desc:"The historic photographs gallery at opening. The 1897 courthouse and the disputed fire date are in the written record, not in this photograph.", source:PROJ}
+];
+const QA = [
+  [
+    {q:"Who is the city named for?", opts:["Commodore Thomas MacDonough", "Patrick Henry", "Jean Charlot"], ok:0, a:"McDonough was named for Commodore Thomas MacDonough, the War of 1812 commander at the Battle of Lake Champlain. Henry County was named for Patrick Henry. Jean Charlot painted the lobby mural.", src:NGE_M + " " + NGE_H},
+    {q:"When does the National Register date this post office?", opts:["1921", "1941", "2019"], ok:1, a:"The McDonough Historic District nomination dates the post office at 34 John Frank Ward Boulevard to 1941. Living New Deal, citing the cornerstone, says Treasury Department construction in 1940. The Register date is the answer used here. 2019 is the museum’s opening.", src:NRHP + " " + LND}
+  ],
+  [],
+  [
+    {q:"Who painted Cotton Gin?", opts:["Jean Charlot", "Andrew McBride", "Golucke & Stewart"], ok:0, a:"The lobby mural is Jean Charlot’s Cotton Gin. Andrew McBride began the Brown House. Golucke & Stewart are named on the 1897 courthouse record.", src:PROJ + " " + NGE_M + " " + DLG},
+    {q:"What year does this archive assign to the mural?", opts:["1941, settled", "1942, settled", "Not settled — captions say 1941 and 1942"], ok:2, a:"The lobby caption on the project page dates Cotton Gin to 1941. The alt text on the mural photograph dates it to 1942. A historian still has to choose.", src:PROJ}
+  ],
+  [],
+  [
+    {q:"What does the town-square exhibit project onto?", opts:["A painted curtain", "3D-printed scale-model buildings", "The courthouse clock"], ok:1, a:"The project caption says projection mapping onto 3D-printed scale-model buildings.", src:PROJ}
+  ],
+  [
+    {q:"What does the project record call the hologram guide?", opts:["Mini Mayor", "The postmaster", "Commodore MacDonough"], ok:0, a:"The caption for this photograph calls the figure a Mini Mayor hologram tour guide. Commodore MacDonough is the city’s namesake and appears in a separate model caption, on the USS Saratoga.", src:PROJ}
+  ],
+  [
+    {q:"When was the railroad completed through McDonough?", opts:["1841", "1846", "1881"], ok:2, a:"1846 is the year the Macon & Western reached Hampton. The line through McDonough was completed in 1881. 1841 is not the date in the McDonough record.", src:NRHP},
+    {q:"When did the museum open to the public?", opts:["July 20, 2019", "November 19, 2007", "September 18, 1980"], ok:0, a:"The city and the project record give July 20, 2019. The opening sign in the exterior photograph says Saturday, July 20, 2019. November 19, 2007 is the historic district. September 18, 1980 is the courthouse listing.", src:CITY + " " + PROJ}
+  ],
+  [
+    {q:"When was the Romanesque Revival courthouse completed?", opts:["1831", "1897", "1941"], ok:1, a:"The brick courthouse on the square dated from 1831. The Romanesque Revival courthouse was completed in 1897, across the street, and the square became a park. 1941 is the Register date for the post office.", src:NRHP + " " + DLG},
+    {q:"In what year did the first courthouse burn?", opts:["1823", "1824", "The sources disagree"], ok:2, a:"The National Register nomination says 1824. The Digital Library of Georgia courthouse record says 1823. This archive does not pick one.", src:NRHP + " " + DLG}
+  ]
+];
+const FILTERS = [["all", "All"], ["building", "The building"], ["mural", "The mural"], ["exhibits", "The exhibits"]];
+
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;", "<":"&lt;", ">":"&gt;", "\"":"&quot;", "'":"&#39;"}[c]));
+
+let bgKey = "", front = $("#bgA"), back = $("#bgB");
+function setBg(ph) {
+  const p = PLATES[ph], key = String(ph);
+  if (!p || key === bgKey) return;
+  bgKey = key;
+  const im = new Image();
+  im.className = "bgph"; im.alt = ""; im.src = p.img;
+  (im.decode ? im.decode() : Promise.resolve()).catch(() => {}).then(() => {
+    if (bgKey !== key) return;
+    back.replaceChildren(im);
+    back.classList.add("on"); front.classList.remove("on");
+    [front, back] = [back, front];
+    const c = $("#credit"); c.textContent = "Photo: " + p.credit; c.classList.add("on");
+  });
+}
+function photo(p) {
+  return `<div class="frame"><img src="${esc(p.img)}" alt="${esc(p.title)}"></div>`;
+}
+
+$("#stats").innerHTML = STATS.map(([b, s]) => `<div class="stat glass"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join("");
+$("#tiles").innerHTML = [["story", 4, "The story", "Five chapters, 1821 to opening day"], ["timeline", 6, "Timeline", "Eleven moments, 1821–2019"], ["archive", 2, "Inside", "Eight photographs, 2019"]]
+  .map(([v, k, t, s]) => `<button class="tile glass" data-go="${v}"><div class="art">${photo(PLATES[k])}</div><div class="go">→</div><div class="cap glass"><b>${t}</b><span>${s}</span></div></button>`).join("");
+
+const STORE = "copolk-museum-analytics-v1";
+const blank = () => ({v:1, sample:false, sessions:0, items:{}, adaptive:true});
+let A;
+try { A = JSON.parse(localStorage.getItem(STORE)) || blank(); } catch (_) { A = blank(); }
+if (!A || !A.items) A = blank();
+const save = () => { try { localStorage.setItem(STORE, JSON.stringify(A)); } catch (_) {} };
+const item = k => A.items[k] || (A.items[k] = {t:0, d:0});
+const hit = k => { item(k).t++; save(); };
+let dwKey = null, dwT = 0;
+function dwell(k) {
+  const now = Date.now();
+  if (dwKey) item(dwKey).d += Math.min(180, (now - dwT) / 1000);
+  dwKey = k; dwT = now; save();
+}
+const score = k => { const x = A.items[k]; return x ? x.t * 2 + x.d / 15 : 0; };
+let inSession = false;
+const touchSession = () => { if (!inSession) { inSession = true; A.sessions++; save(); } };
+
+$("#storyRail").innerHTML = CHAPTERS.map((c, i) => `<article class="ch glass" data-i="${i}"><div class="num">${i + 1}</div><div class="era">${esc(c.era)}</div><h3>${esc(c.title)}</h3><p>${esc(c.text)}</p><button class="more" data-chap="${i}">See it on the timeline →</button></article>`).join("");
+$("#storyDots").innerHTML = CHAPTERS.map(() => "<b></b>").join("");
+let chapIdx = 0, lastCh = -1;
+function syncChapter() {
+  const rail = $("#storyRail"), mid = rail.scrollLeft + rail.clientWidth / 2;
+  let best = 0, bd = Infinity;
+  document.querySelectorAll(".ch").forEach((c, i) => { const d = Math.abs(c.offsetLeft + c.offsetWidth / 2 - mid); if (d < bd) { bd = d; best = i; } });
+  chapIdx = best;
+  if ($("#story").classList.contains("on") && best !== lastCh && !$("#pop").classList.contains("on")) { lastCh = best; hit("ch:" + best); dwell("ch:" + best); }
+  document.querySelectorAll(".ch").forEach((c, i) => c.classList.toggle("on", i === best));
+  document.querySelectorAll("#storyDots b").forEach((d, j) => d.classList.toggle("on", j === best));
+  if ($("#story").classList.contains("on")) setBg(CHAPTERS[best].photo);
+}
+let raf = 0;
+$("#storyRail").addEventListener("scroll", () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(syncChapter); }, {passive:true});
+
+function buildTimeline() {
+  const W = 270;
+  let bands = "", start = 0;
+  ERAS.forEach((e, i) => {
+    const n = EVENTS.filter(ev => ev.era === i).length;
+    bands += `<div class="era-band" style="left:${start * W + 8}px;width:${Math.max(n * W - 16, 80)}px;background:${e.color}">${esc(e.name)}</div>`;
+    start += n;
+  });
+  const popular = A.adaptive ? EVENTS.map((_, i) => i).filter(i => score("ev:" + i) > 0).sort((a, b) => score("ev:" + b) - score("ev:" + a)).slice(0, 3) : [];
+  $("#tlTrack").innerHTML = bands + EVENTS.map((e, i) => `<button class="node" data-ev="${i}"><div class="yr">${esc(e.year)}</div><div class="pin"></div><div class="card glass"><span>${esc(ERAS[e.era].name)}${popular.includes(i) ? "<em>Popular</em>" : ""}</span><b>${esc(e.title)}</b></div></button>`).join("");
+}
+buildTimeline();
+let evIdx = 0;
+function focusEvent(i, scroll = true) {
+  evIdx = Math.max(0, Math.min(EVENTS.length - 1, i));
+  document.querySelectorAll(".node").forEach((n, j) => n.classList.toggle("on", j === evIdx));
+  setBg(EVENTS[evIdx].photo);
+  if (scroll) { const node = document.querySelector(`.node[data-ev="${evIdx}"]`); if (node) node.scrollIntoView({behavior:"smooth", inline:"center", block:"nearest"}); }
+}
+
+let popMode = null, popIdx = 0;
+function openEvent(i) {
+  focusEvent(i);
+  popMode = "ev"; popIdx = evIdx;
+  hit("ev:" + evIdx); dwell("ev:" + evIdx);
+  const e = EVENTS[evIdx];
+  const ep = PLATES[e.photo];
+  $("#ppic").innerHTML = photo(ep);
+  $("#ptxt").innerHTML = `<div class="kicker" style="margin:0">${esc(ERAS[e.era].name)}</div><div class="yr">${esc(e.year)}</div><h3>${esc(e.title)}</h3><p>${esc(e.text)}</p>
+<div class="prow"><button class="pbtn hot" data-plate="${e.photo}">View this photograph</button><button class="pbtn" data-step="-1" ${evIdx === 0 ? "disabled style=\"opacity:.4\"" : ""}>‹ Earlier</button><button class="pbtn" data-step="1" ${evIdx === EVENTS.length - 1 ? "disabled style=\"opacity:.4\"" : ""}>Later ›</button></div>
+<div class="src">${evIdx + 1} of ${EVENTS.length}<br>Pictured: ${esc(ep.credit)}<br>Source: ${esc(e.src)}</div>`;
+  $("#pop").classList.add("on");
+}
+function openPlate(i) {
+  popMode = "pl"; popIdx = i;
+  hit("pl:" + i); dwell("pl:" + i);
+  const p = PLATES[i], qs = QA[i] || [];
+  $("#ppic").innerHTML = photo(p);
+  $("#ptxt").innerHTML = `<div class="kicker" style="margin:0">${esc(p.date)}</div><h3>${esc(p.title)}</h3><p>${esc(p.desc)}</p>
+${qs.length ? `<div class="qa"><h4>Test yourself<small>Pick a question, then an answer. Draft answers, from the sources named, still need a historian’s approval.</small></h4><div class="qchips">${qs.map((q, j) => `<button class="qchip" data-q="${i}:${j}">${esc(q.q)}</button>`).join("")}</div><div id="qans"></div></div>` : ""}
+<div class="prow"><button class="pbtn" data-step="-1">‹ Previous</button><button class="pbtn" data-step="1">Next ›</button></div>
+<div class="src">Source: ${esc(p.source)}<br>Pictured: ${esc(p.credit)}</div>`;
+  $("#pop").classList.add("on");
+}
+function closePop() {
+  if (!$("#pop").classList.contains("on")) return;
+  $("#pop").classList.remove("on"); popMode = null;
+  dwell($("#story").classList.contains("on") ? "ch:" + chapIdx : null);
+}
+function answer(i, j) {
+  const x = QA[i][j];
+  hit("q:" + i + ":" + j);
+  document.querySelectorAll(".qchip").forEach(c => c.classList.toggle("on", c.dataset.q === i + ":" + j));
+  $("#qans").innerHTML = `<div class="ans"><div class="qq">${esc(x.q)}</div><div class="opts">${x.opts.map((o, k) => `<button class="opt" data-pick="${i}:${j}:${k}"><i>${"ABC"[k]}</i>${esc(o)}</button>`).join("")}</div><div id="qres"></div></div>`;
+}
+function pick(i, j, k) {
+  const x = QA[i][j], btns = document.querySelectorAll(".opt");
+  if (btns[0] && btns[0].disabled) return;
+  item("qa:" + i + ":" + j).t++;
+  if (k === x.ok) item("qc:" + i + ":" + j).t++;
+  save();
+  btns.forEach((b, n) => { b.disabled = true; if (n === x.ok) b.classList.add("right"); else if (n === k) b.classList.add("wrong"); });
+  $("#qres").innerHTML = `<div class="verdict">${k === x.ok ? "That’s right." : "Not quite. The right answer is “" + esc(x.opts[x.ok]) + ".”"}</div><span class="badge">Draft · awaiting county historian approval</span><p>${esc(x.a)}</p><div class="cite">Source: ${esc(x.src)}</div>`;
+}
+
+let filter = "all";
+function renderArchive() {
+  $("#filters").innerHTML = FILTERS.map(([k, t]) => `<button class="fbtn ${k === filter ? "on" : ""}" data-filter="${k}">${t} (${k === "all" ? PLATES.length : PLATES.filter(p => p.cat === k).length})</button>`).join("");
+  let list = PLATES.map((p, i) => ({p, i})).filter(({p}) => filter === "all" || p.cat === kCat(p));
+  if (A.adaptive) list = list.sort((a, b) => score("pl:" + b.i) - score("pl:" + a.i) || a.i - b.i);
+  const top = A.adaptive && list.length && score("pl:" + list[0].i) > 0 ? list[0].i : -1;
+  $("#grid").innerHTML = list.map(({p, i}) => `<button class="plate" data-open="${i}">${i === top ? "<span class=\"hotbadge\">Most viewed</span>" : ""}${photo(p)}<div class="cap glass"><span>${esc(p.date)}</span><b>${esc(p.title)}</b></div></button>`).join("");
+}
+function kCat(p) { return p.cat; }
+renderArchive();
+
+const VIEW_BG = {home:0, archive:1};
+function show(v) {
+  document.querySelectorAll(".view").forEach(s => s.classList.toggle("on", s.id === v));
+  document.querySelectorAll("nav button").forEach(b => b.classList.toggle("on", b.dataset.go === v));
+  lastCh = -1;
+  if (v === "story") syncChapter();
+  else {
+    dwell(null);
+    if (v === "timeline") { buildTimeline(); focusEvent(evIdx, false); }
+    else { if (v === "archive") renderArchive(); setBg(VIEW_BG[v]); }
+  }
+}
+
+const fmt = s => { s = Math.round(s); if (s >= 3600) return Math.floor(s / 3600) + "h " + String(Math.floor(s % 3600 / 60)).padStart(2, "0") + "m"; return s >= 60 ? Math.floor(s / 60) + "m " + String(s % 60).padStart(2, "0") + "s" : s + "s"; };
+const correct = q => { const n = (A.items["qa:" + q] || {t:0}).t, c = (A.items["qc:" + q] || {t:0}).t; return n ? " · " + Math.round(c / n * 100) + "% correct" : ""; };
+const taps = n => n.toLocaleString() + (n === 1 ? " tap" : " taps");
+function alist(title, rows, timed = true) {
+  rows = rows.map(r => ({...r, s:score(r.k), x:A.items[r.k] || {t:0, d:0}})).filter(r => r.x.t > 0).sort((a, b) => b.s - a.s).slice(0, 6);
+  const max = rows.length ? rows[0].s : 1;
+  return `<div class="alist"><h3>${title}</h3>${rows.length ? rows.map(r => `<div class="arow"><span>${esc(r.label)}</span><small>${taps(r.x.t)}${timed ? " · " + fmt(r.x.d) : correct(r.k.slice(2))}</small><div class="bar"><i style="width:${Math.max(4, r.s / max * 100)}%"></i></div></div>`).join("") : "<div class=\"empty\">No visits logged yet.</div>"}</div>`;
+}
+function renderAdmin() {
+  const vals = Object.entries(A.items);
+  const nTaps = vals.filter(([k]) => !/^q[ac]:/.test(k)).reduce((s, [, x]) => s + x.t, 0), secs = vals.reduce((s, [, x]) => s + x.d, 0);
+  const qs = vals.filter(([k]) => k.startsWith("qa:")).reduce((s, [, x]) => s + x.t, 0), qc = vals.filter(([k]) => k.startsWith("qc:")).reduce((s, [, x]) => s + x.t, 0);
+  $("#abody").innerHTML = `<h2>What the museum is learning</h2>
+<p class="anote">Taps and viewing time on this screen only. No cameras, no names, no personal data. It stays in this browser.</p>
+${A.sample ? "<div class=\"sample\">Showing sample data for demonstration, not real visits.</div>" : ""}
+<div class="kpis"><div class="kpi"><b>${A.sessions}</b><span>Visitor sessions</span></div><div class="kpi"><b>${nTaps.toLocaleString()}</b><span>Taps logged</span></div><div class="kpi"><b>${A.sessions ? fmt(secs / A.sessions) : "—"}</b><span>Average time per session</span></div><div class="kpi"><b>${qs ? Math.round(qc / qs * 100) + "%" : "—"}</b><span>Quiz answers correct (${qs.toLocaleString()} answered)</span></div></div>
+<div class="acols">
+${alist("Story chapters", CHAPTERS.map((c, i) => ({k:"ch:" + i, label:c.title})))}
+${alist("Timeline moments", EVENTS.map((e, i) => ({k:"ev:" + i, label:e.year + " · " + e.title})))}
+${alist("Photographs", PLATES.map((p, i) => ({k:"pl:" + i, label:p.title})))}
+${alist("Quiz questions", QA.flatMap((qs, i) => qs.map((q, j) => ({k:"q:" + i + ":" + j, label:q.q}))), false)}
+</div>
+<div class="acts"><button class="pbtn ${A.adaptive ? "on" : ""}" data-act="adaptive">Adaptive order: ${A.adaptive ? "on" : "off"}</button><button class="pbtn" data-act="sample">Load sample week</button><button class="pbtn" data-act="reset">Reset data</button></div>`;
+}
+function openAdmin() { dwell(null); closePop(); renderAdmin(); $("#admin").classList.add("on"); }
+function closeAdmin() { $("#admin").classList.remove("on"); const on = document.querySelector(".view.on"); show(on ? on.id : "home"); }
+function loadSample() {
+  A = blank(); A.sample = true; A.sessions = 186;
+  const put = (k, t, d) => { A.items[k] = {t, d}; };
+  [[0, 140, 4200], [1, 96, 2800], [2, 210, 7600], [3, 124, 3600], [4, 188, 5400]].forEach(([i, t, d]) => put("ch:" + i, t, d));
+  [[0, 40, 600], [1, 180, 3200], [2, 70, 1100], [3, 55, 800], [4, 220, 4100], [5, 90, 1400], [6, 160, 3000], [7, 30, 400], [8, 25, 360], [9, 35, 500], [10, 200, 3800]].forEach(([i, t, d]) => put("ev:" + i, t, d));
+  [[0, 150, 2400], [1, 60, 800], [2, 240, 4600], [3, 80, 900], [4, 190, 3100], [5, 110, 1600], [6, 170, 2800], [7, 75, 1000]].forEach(([i, t, d]) => put("pl:" + i, t, d));
+  [["0:0", 90], ["0:1", 70], ["2:0", 120], ["2:1", 84], ["4:0", 66], ["5:0", 40], ["6:0", 150], ["6:1", 98], ["7:0", 54], ["7:1", 77]].forEach(([k, t], n) => {
+    put("q:" + k, t, 0);
+    const ans = Math.round(t * 0.9);
+    put("qa:" + k, ans, 0);
+    put("qc:" + k, Math.round(ans * [0.8, 0.72, 0.88, 0.61, 0.77, 0.7, 0.58, 0.83, 0.74, 0.66][n]), 0);
+  });
+  save();
+}
+
+let sealTaps = [];
+$(".seal").addEventListener("pointerdown", () => {
+  const n = Date.now();
+  sealTaps = sealTaps.filter(t => n - t < 900); sealTaps.push(n);
+  if (sealTaps.length >= 3) { sealTaps = []; openAdmin(); }
+});
+
+document.addEventListener("click", e => {
+  const t = e.target.closest("button");
+  if (!t) { if (e.target.id === "pop") closePop(); if (e.target.id === "admin") closeAdmin(); return; }
+  if (t.dataset.go) { closePop(); show(t.dataset.go); }
+  else if (t.dataset.rail) {
+    const rail = document.getElementById(t.dataset.rail), d = +t.dataset.dir;
+    if (t.dataset.rail === "tlRail") focusEvent(evIdx + d);
+    else rail.scrollBy({left:d * Math.min(rail.clientWidth * 0.8, 690), behavior:"smooth"});
+  }
+  else if (t.dataset.ev) openEvent(+t.dataset.ev);
+  else if (t.dataset.chap) {
+    evIdx = CHAPTER_EVENT[+t.dataset.chap];
+    show("timeline");
+    focusEvent(evIdx);
+    openEvent(evIdx);
+  }
+  else if (t.dataset.open) openPlate(+t.dataset.open);
+  else if (t.dataset.plate) { show("archive"); openPlate(+t.dataset.plate); }
+  else if (t.dataset.step) {
+    const d = +t.dataset.step;
+    if (popMode === "ev") openEvent(popIdx + d);
+    else if (popMode === "pl") openPlate((popIdx + d + PLATES.length) % PLATES.length);
+  }
+  else if (t.dataset.filter) { filter = t.dataset.filter; renderArchive(); }
+  else if (t.id === "pclose") closePop();
+  else if (t.dataset.q) { const [i, j] = t.dataset.q.split(":").map(Number); answer(i, j); }
+  else if (t.dataset.pick) { const [i, j, k] = t.dataset.pick.split(":").map(Number); pick(i, j, k); }
+  else if (t.id === "aclose") closeAdmin();
+  else if (t.dataset.act) {
+    if (t.dataset.act === "adaptive") A.adaptive = !A.adaptive;
+    else if (t.dataset.act === "sample") loadSample();
+    else if (t.dataset.act === "reset") A = blank();
+    save();
+    renderAdmin();
+    if (t.dataset.act === "adaptive") buildTimeline();
+  }
+  else if (t.id === "fsBtn") { try { document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen().catch(() => {}); } catch (_) {} }
+});
+document.addEventListener("keydown", e => {
+  if (e.key === "Escape") { closePop(); closeAdmin(); }
+  if (e.key === "A" && e.shiftKey) openAdmin();
+  if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
+    const d = e.key === "ArrowRight" ? 1 : -1;
+    if (popMode === "ev") openEvent(popIdx + d);
+    else if (popMode === "pl") openPlate((popIdx + d + PLATES.length) % PLATES.length);
+    else if ($("#timeline").classList.contains("on")) focusEvent(evIdx + d);
+  }
+});
+
+const tick = () => { $("#clock").textContent = new Date().toLocaleTimeString([], {hour:"numeric", minute:"2-digit"}); };
+tick(); setInterval(tick, 20000);
+
+let idle;
+const arm = () => { clearTimeout(idle); idle = setTimeout(() => { closePop(); $("#admin").classList.remove("on"); show("home"); dwell(null); inSession = false; }, 120000); };
+["pointerdown", "keydown", "wheel"].forEach(ev => document.addEventListener(ev, () => { if (!$("#admin").classList.contains("on")) touchSession(); arm(); }, {passive:true}));
+arm();
+
+setBg(0);
+}
+</script>
+</body>
+</html>
