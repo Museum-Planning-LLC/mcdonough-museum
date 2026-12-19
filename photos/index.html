@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Photographs — C.O. Polk Interactive Museum</title>
+<meta name="description" content="Owned historic photographs of McDonough, Georgia, from the C.O. Polk Interactive Museum collection.">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../polk-logo.jpg" type="image/jpeg">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--pine:#0d1a14;--ink:#f6f0e4;--mute:rgba(246,240,228,.72);--clay:#d4673d;--glass:rgba(14,26,20,.44);--glass-hi:rgba(255,248,236,.10);--line:rgba(255,248,236,.2);--serif:"Playfair Display",Georgia,serif;--sans:"Work Sans",system-ui,-apple-system,Segoe UI,sans-serif}
+*{box-sizing:border-box;min-width:0;margin:0;padding:0}
+html,body{min-height:100%}
+body{background:var(--pine);color:var(--ink);font:17px/1.55 var(--sans)}
+button,a,input,select{font:inherit;color:inherit}
+button{background:none;border:0;cursor:pointer}
+a{text-decoration:none}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--clay);outline-offset:3px}
+.glass{background:var(--glass);-webkit-backdrop-filter:blur(20px) saturate(150%);backdrop-filter:blur(20px) saturate(150%);border:1px solid var(--line);border-radius:24px;box-shadow:0 24px 70px rgba(0,0,0,.38),inset 0 1px 0 rgba(255,255,255,.12)}
+h1,h2,h3{font-family:var(--serif);font-weight:800;line-height:1.05}
+header{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px clamp(16px,3vw,36px);background:rgba(13,26,20,.88);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:14px}
+.seal{width:56px;height:56px;border-radius:8px;object-fit:cover;display:block;box-shadow:0 6px 20px rgba(140,42,42,.45)}
+.brand b{display:block;font-family:var(--serif);font-size:20px;line-height:1.1}
+.brand span{font-size:13px;color:var(--mute)}
+.homechip{padding:10px 16px;border-radius:999px;font-size:14px}
+main{padding:28px clamp(16px,4vw,64px) 120px}
+.kicker{font-size:15px;font-weight:600;color:#f08a5d;margin-bottom:12px}
+h1{font-size:clamp(36px,5vw,64px);letter-spacing:-.02em}
+.lead{margin-top:12px;max-width:720px;color:var(--mute)}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 16px}
+.tools input,.tools select{background:var(--glass);border:1px solid var(--line);border-radius:999px;padding:12px 16px;min-height:48px}
+.tools input{min-width:min(320px,100%);flex:1}
+.count{color:var(--mute);font-size:14px;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(240px,100%),1fr));gap:16px}
+.card{position:relative;overflow:hidden;border-radius:20px;border:1px solid var(--line);background:#14110e;text-align:left;display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:#14110e}
+.card .cap{padding:12px 14px 14px}
+.card .cap span{font-size:12px;color:var(--clay);font-weight:600}
+.card .cap b{display:block;font-size:16px;line-height:1.3;margin-top:4px}
+.card .cap small{display:block;margin-top:6px;color:var(--mute);font-size:13px}
+#pop{position:fixed;inset:0;z-index:40;display:none;align-items:center;justify-content:center;padding:clamp(12px,3vw,48px);background:rgba(4,8,6,.5);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+#pop.on{display:flex}
+.pbox{width:min(1100px,100%);max-height:100%;overflow:auto;display:grid;grid-template-columns:1.15fr 1fr}
+.pbox .pic{position:relative;min-height:360px;border-radius:24px 0 0 24px;overflow:hidden;background:#14110e}
+.pbox .pic img{width:100%;height:100%;object-fit:contain;display:block;background:#0a100d}
+.pbox .txt{padding:clamp(22px,3vw,40px);display:flex;flex-direction:column;gap:12px}
+.pbox .yr{font-family:var(--serif);font-size:clamp(32px,4vw,52px);font-weight:800;color:#ffd9c4;line-height:1}
+.pbox h3{font-size:clamp(24px,2.4vw,34px)}
+.meta{display:grid;grid-template-columns:120px 1fr;gap:6px 12px;font-size:15px}
+.meta dt{color:var(--mute)}
+.meta dd{overflow-wrap:anywhere}
+.pclose{position:absolute;top:14px;right:14px;width:50px;height:50px;border-radius:50%;font-size:22px;z-index:2}
+.prow{display:flex;gap:10px;flex-wrap:wrap}
+.pbtn{padding:12px 18px;border-radius:999px;border:1px solid var(--line);background:var(--glass-hi);min-height:48px;font-size:15px}
+footer{padding:0 clamp(16px,4vw,64px) 28px;font-size:12px;color:var(--mute)}
+footer a{text-decoration:underline;text-underline-offset:2px}
+@media(max-width:820px){.pbox{grid-template-columns:1fr}.pbox .pic{min-height:240px;border-radius:24px 24px 0 0}}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="../">
+    <img class="seal" src="../polk-logo.jpg" alt="C.O. Polk Interactive Museum" width="56" height="56">
+    <div><b>C.O. Polk</b><span>Interactive Museum · McDonough</span></div>
+  </a>
+  <a class="homechip glass" href="../">Home</a>
+</header>
+<main>
+  <div class="kicker">Owned collection · McDonough, Georgia</div>
+  <h1>Photographs</h1>
+  <p class="lead">Selected historic photographs from the museum’s owned set. Each record keeps the filename, exhibit folders, size, and the metadata stored in the file.</p>
+  <div class="tools">
+    <input id="q" type="search" placeholder="Search title, year, exhibit, artist">
+    <select id="exhibit"><option value="">All exhibits</option></select>
+  </div>
+  <div class="count" id="count"></div>
+  <div class="grid" id="grid"></div>
+</main>
+<div id="pop" role="dialog" aria-modal="true" aria-label="Photograph details">
+  <div class="pbox glass" style="position:relative">
+    <button class="pclose glass" id="pclose" aria-label="Close">✕</button>
+    <div class="pic" id="ppic"></div>
+    <div class="txt" id="ptxt"></div>
+  </div>
+</div>
+<footer>Website by <a href="https://museumplanning.com">Museum Planning LLC</a></footer>
+<script>
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
+const dash = (s) => s ? String(s) : "—";
+function fmtBytes(n){
+  if (n < 1024) return n + " B";
+  if (n < 1024*1024) return (n/1024).toFixed(1) + " KB";
+  return (n/1024/1024).toFixed(2) + " MB";
+}
+function srcOf(p){
+  return p.src.split("/").map(encodeURIComponent).join("/");
+}
+let DATA = {photos:[]};
+let current = null;
+function filtered(){
+  const q = $("#q").value.trim().toLowerCase();
+  const exhibit = $("#exhibit").value;
+  return DATA.photos.filter((p) => {
+    if (exhibit && !p.exhibits.includes(exhibit)) return false;
+    if (!q) return true;
+    const hay = [p.title, p.filename, p.year, p.artist, p.copyright, p.description, (p.exhibits||[]).join(" "), (p.folders||[]).join(" ")].join(" ").toLowerCase();
+    return hay.includes(q);
+  });
+}
+function render(){
+  const rows = filtered();
+  $("#count").textContent = rows.length + " of " + DATA.photos.length + " photographs";
+  $("#grid").innerHTML = rows.map((p) => `<button class="card" data-id="${esc(p.id)}"><img src="${esc(srcOf(p))}" alt="${esc(p.title)}" loading="lazy"><div class="cap"><span>${esc((p.exhibits||[]).join(" · ") || "Collection")}</span><b>${esc(p.title)}</b><small>${esc(p.width)}×${esc(p.height)}${p.year ? " · " + esc(p.year) : ""}</small></div></button>`).join("");
+}
+function openPhoto(p){
+  current = p;
+  $("#pop").classList.add("on");
+  $("#ppic").innerHTML = `<img src="${esc(srcOf(p))}" alt="${esc(p.title)}">`;
+  const gps = p.gps ? (p.gps.lat + ", " + p.gps.lon) : "";
+  const camera = [p.make, p.model].filter(Boolean).join(" ");
+  $("#ptxt").innerHTML = `
+    <div class="yr">${esc(p.year || "Photograph")}</div>
+    <h3>${esc(p.title)}</h3>
+    <dl class="meta">
+      <dt>Filename</dt><dd>${esc(p.filename)}</dd>
+      <dt>Size</dt><dd>${esc(p.width)}×${esc(p.height)} · ${esc(fmtBytes(p.bytes))}</dd>
+      <dt>Format</dt><dd>${esc(p.format)}</dd>
+      <dt>Year in name</dt><dd>${esc(dash(p.year))}</dd>
+      <dt>EXIF date</dt><dd>${esc(dash(p.dateTime))}</dd>
+      <dt>Camera</dt><dd>${esc(dash(camera))}</dd>
+      <dt>Software</dt><dd>${esc(dash(p.software))}</dd>
+      <dt>Artist</dt><dd>${esc(dash(p.artist))}</dd>
+      <dt>Copyright</dt><dd>${esc(dash(p.copyright))}</dd>
+      <dt>Description</dt><dd>${esc(dash(p.description))}</dd>
+      <dt>GPS</dt><dd>${esc(dash(gps))}</dd>
+      <dt>Exhibits</dt><dd>${esc((p.exhibits||[]).join(", "))}</dd>
+      <dt>Folders</dt><dd>${(p.folders||[]).map(esc).join("<br>")}</dd>
+      <dt>Copies in owned set</dt><dd>${esc(p.copyCount)}</dd>
+      <dt>Script folder</dt><dd>${p.calledOutInScript ? "Called out in the history script" : "—"}</dd>
+    </dl>
+    <div class="prow"><button class="pbtn" id="prev">Previous</button><button class="pbtn" id="next">Next</button></div>`;
+  $("#prev").onclick = () => step(-1);
+  $("#next").onclick = () => step(1);
+}
+function step(dir){
+  const rows = filtered();
+  if (!current || !rows.length) return;
+  const i = rows.findIndex((p) => p.id === current.id);
+  openPhoto(rows[(i + dir + rows.length) % rows.length]);
+}
+$("#pclose").onclick = () => { $("#pop").classList.remove("on"); current = null; };
+$("#pop").addEventListener("click", (e) => { if (e.target.id === "pop") { $("#pop").classList.remove("on"); current = null; } });
+document.addEventListener("keydown", (e) => {
+  if (!$("#pop").classList.contains("on")) return;
+  if (e.key === "Escape") { $("#pop").classList.remove("on"); current = null; }
+  if (e.key === "ArrowRight") step(1);
+  if (e.key === "ArrowLeft") step(-1);
+});
+$("#grid").addEventListener("click", (e) => {
+  const card = e.target.closest("[data-id]");
+  if (!card) return;
+  const photo = DATA.photos.find((p) => p.id === card.dataset.id);
+  if (photo) openPhoto(photo);
+});
+$("#q").addEventListener("input", render);
+$("#exhibit").addEventListener("input", render);
+fetch("collection.json").then((r) => r.json()).then((data) => {
+  DATA = data;
+  const exhibits = [...new Set(DATA.photos.flatMap((p) => p.exhibits || []))].sort();
+  for (const name of exhibits) {
+    const opt = document.createElement("option");
+    opt.value = name;
+    opt.textContent = name;
+    $("#exhibit").appendChild(opt);
+  }
+  render();
+}).catch(() => {
+  $("#count").textContent = "The photograph list could not be loaded.";
+});
+</script>
+</body>
+</html>
