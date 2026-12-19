@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Case-to-Touchscreen Intake | Museum Planning, LLC</title>
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --surface: #ffffff;
+      --ink: #111827;
+      --muted: #4b5563;
+      --border: #d1d5db;
+      --accent: #0f4c81;
+      --accent-soft: #eff6ff;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --mono: "SFMono-Regular", Consolas, Menlo, monospace;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: var(--sans); background: var(--bg); color: var(--ink); line-height: 1.55; }
+
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 1.1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .brand { font-weight: 700; font-size: 1.05rem; letter-spacing: -0.01em; }
+    .brand span { color: var(--accent); }
+    .badge { font-family: var(--mono); font-size: 0.75rem; background: var(--accent-soft); color: var(--accent); padding: 0.25rem 0.6rem; border-radius: 4px; font-weight: 600; }
+
+    .container {
+      max-width: 1180px;
+      margin: 2rem auto;
+      padding: 0 1.5rem;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+    }
+
+    @media (max-width: 860px) { .container { grid-template-columns: 1fr; } }
+
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.75rem;
+    }
+
+    h1 { font-size: 1.45rem; margin-bottom: 0.4rem; letter-spacing: -0.02em; }
+    .sub { font-size: 0.92rem; color: var(--muted); margin-bottom: 1.5rem; }
+
+    .field { margin-bottom: 1.15rem; }
+    label { display: block; font-size: 0.84rem; font-weight: 600; margin-bottom: 0.35rem; }
+    input[type="text"], textarea, select {
+      width: 100%;
+      padding: 0.65rem 0.75rem;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-family: var(--sans);
+      font-size: 0.92rem;
+    }
+    textarea { min-height: 95px; resize: vertical; }
+
+    .dropzone {
+      border: 2px dashed var(--border);
+      border-radius: 8px;
+      padding: 1.25rem;
+      text-align: center;
+      background: var(--bg);
+      cursor: pointer;
+    }
+    .dropzone:hover { border-color: var(--accent); }
+    .dropzone p { font-size: 0.85rem; color: var(--muted); margin-top: 0.35rem; }
+
+    .btn {
+      width: 100%;
+      padding: 0.8rem;
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      cursor: pointer;
+      margin-top: 0.5rem;
+    }
+    .btn:hover { background: #0a365c; }
+
+    /* Touchscreen Simulator Preview */
+    .kiosk-frame {
+      background: #0f172a;
+      color: #f8fafc;
+      border-radius: 12px;
+      padding: 1.5rem;
+      border: 6px solid #1e293b;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 520px;
+    }
+
+    .kiosk-topbar {
+      display: flex;
+      justify-content: space-between;
+      font-family: var(--mono);
+      font-size: 0.72rem;
+      color: #94a3b8;
+      border-bottom: 1px solid #334155;
+      padding-bottom: 0.65rem;
+      margin-bottom: 1rem;
+    }
+
+    .kiosk-content {
+      display: grid;
+      grid-template-columns: 140px 1fr;
+      gap: 1.25rem;
+      align-items: start;
+    }
+
+    .artifact-thumb {
+      width: 140px;
+      height: 140px;
+      background: #1e293b;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      border: 1px solid #334155;
+      font-size: 0.75rem;
+      color: #94a3b8;
+      text-align: center;
+      padding: 0.5rem;
+    }
+
+    .artifact-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .kiosk-title { font-size: 1.3rem; font-weight: 700; margin-bottom: 0.35rem; color: #ffffff; }
+    .kiosk-hook { font-size: 0.92rem; color: #93c5fd; margin-bottom: 0.85rem; font-weight: 500; }
+    .kiosk-story { font-size: 0.88rem; color: #cbd5e1; line-height: 1.6; }
+
+    .kiosk-tabs {
+      display: flex;
+      gap: 0.5rem;
+      margin-top: 1.5rem;
+      padding-top: 1rem;
+      border-top: 1px solid #334155;
+    }
+
+    .tab-btn {
+      flex: 1;
+      padding: 0.6rem;
+      background: #1e293b;
+      color: #e2e8f0;
+      border: 1px solid #334155;
+      border-radius: 6px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .tab-btn.active {
+      background: var(--accent);
+      border-color: #60a5fa;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="brand">MUSEUM PLANNING<span>, LLC</span> // Case-to-Touchscreen Portal</div>
+    <div class="badge">$10,000 Turnkey Exhibit Package</div>
+  </header>
+
+  <div class="container">
+    <!-- Left: History Center Intake Form -->
+    <div class="panel">
+      <h1>1. Upload Your Artifact & Notes</h1>
+      <p class="sub">Share a photo from your display case and your raw catalog notes. Our grounded AI structures it for your gallery touchscreen.</p>
+
+      <div class="field">
+        <label for="museumName">History Center / Museum Name</label>
+        <input type="text" id="museumName" value="Henry County Heritage Center" oninput="renderPreview()" />
+      </div>
+
+      <div class="field">
+        <label for="artifactTitle">Artifact Name</label>
+        <input type="text" id="artifactTitle" value="1898 Brass Telegraph Key & Sounder" oninput="renderPreview()" />
+      </div>
+
+      <div class="field">
+        <label>Artifact Photo (From Display Case)</label>
+        <div class="dropzone" onclick="document.getElementById('photoInput').click()">
+          <strong>Click to upload artifact photo</strong>
+          <p>JPG or PNG — smartphone photos work great</p>
+          <input type="file" id="photoInput" accept="image/*" style="display:none" onchange="handleImage(event)" />
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="rawNotes">Raw Catalog Card / Donor Notes</label>
+        <textarea id="rawNotes" oninput="renderPreview()">Used at the local train depot from 1898 until 1934. Donated by the Miller family in 1972. Stationmaster Thomas Miller tapped out cotton prices and incoming passenger train schedules to Atlanta and Macon every morning.</textarea>
+      </div>
+
+      <button class="btn" onclick="renderPreview()">Generate Touchscreen Exhibit Preview</button>
+    </div>
+
+    <!-- Right: Live Kiosk Preview -->
+    <div class="panel">
+      <h1>2. Live Gallery Touchscreen Preview</h1>
+      <p class="sub">Automatically formatted to 75-word museum readability standards with interactive visitor layers.</p>
+
+      <div class="kiosk-frame">
+        <div>
+          <div class="kiosk-topbar">
+            <span id="previewMuseum">HENRY COUNTY HERITAGE CENTER</span>
+            <span>TOUCH TO EXPLORE</span>
+          </div>
+
+          <div class="kiosk-content">
+            <div class="artifact-thumb" id="thumbBox">
+              [Artifact Photo Preview]
+            </div>
+            <div>
+              <div class="kiosk-title" id="previewTitle">1898 Brass Telegraph Key & Sounder</div>
+              <div class="kiosk-hook" id="previewHook">Before smartphones, every message in town traveled through this brass switch.</div>
+              <div class="kiosk-story" id="previewBody">
+                Used at the local train depot from 1898 until 1934. Donated by the Miller family in 1972. Stationmaster Thomas Miller tapped out cotton prices and incoming passenger train schedules to Atlanta and Macon every morning.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="kiosk-tabs">
+          <button class="tab-btn active" onclick="switchLayer('story', this)">1. Artifact Story</button>
+          <button class="tab-btn" onclick="switchLayer('context', this)">2. Local Connection</button>
+          <button class="tab-btn" onclick="switchLayer('share', this)">3. Add Your Memory</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    let currentLayer = 'story';
+    let uploadedImgSrc = null;
+
+    function handleImage(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        uploadedImgSrc = e.target.result;
+        document.getElementById('thumbBox').innerHTML = `<img src="${uploadedImgSrc}" alt="Artifact" />`;
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function switchLayer(layer, btn) {
+      currentLayer = layer;
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      renderPreview();
+    }
+
+    function renderPreview() {
+      const museum = document.getElementById('museumName').value || 'LOCAL HISTORY CENTER';
+      const title = document.getElementById('artifactTitle').value || 'Untitled Artifact';
+      const notes = document.getElementById('rawNotes').value || '';
+
+      document.getElementById('previewMuseum').innerText = museum.toUpperCase();
+      document.getElementById('previewTitle').innerText = title;
+
+      const bodyEl = document.getElementById('previewBody');
+      const hookEl = document.getElementById('previewHook');
+
+      if (currentLayer === 'story') {
+        hookEl.innerText = 'Grounded Curatorial Layer (Chunked to ~50–75 words)';
+        bodyEl.innerText = notes;
+      } else if (currentLayer === 'context') {
+        hookEl.innerText = 'Why This Matters to Our Community';
+        bodyEl.innerText = `This object connects ${museum} visitors directly to daily life in our region. Tap any highlighted date or family name in the full exhibit to see related photographs from our archive.`;
+      } else if (currentLayer === 'share') {

@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Madison, GA — Case-to-Touchscreen Proof of Concept | Museum Planning, LLC</title>
+  <style>
+    :root {
+      --bg: #111317;
+      --panel: #1a1e24;
+      --card: #222730;
+      --ink: #f3f4f6;
+      --muted: #9ca3af;
+      --accent: #d97706;
+      --accent-soft: rgba(217, 119, 6, 0.16);
+      --border: #2f3642;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      --serif: Georgia, "Times New Roman", serif;
+      --mono: "SFMono-Regular", Consolas, Menlo, monospace;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: var(--sans);
+      background-color: var(--bg);
+      color: var(--ink);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Top Kiosk Status Bar */
+    .kiosk-header {
+      background: #0b0d10;
+      border-bottom: 1px solid var(--border);
+      padding: 0.9rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .institution {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+    }
+
+    .institution-badge {
+      background: var(--accent);
+      color: #fff;
+      font-weight: 700;
+      font-size: 0.75rem;
+      padding: 0.25rem 0.6rem;
+      border-radius: 4px;
+      letter-spacing: 0.05em;
+    }
+
+    .institution-name {
+      font-weight: 600;
+      font-size: 1rem;
+      letter-spacing: 0.02em;
+    }
+
+    .poc-tag {
+      font-family: var(--mono);
+      font-size: 0.75rem;
+      color: var(--muted);
+    }
+
+    /* Main Split Screen: Left Case Selector, Right Story Viewer */
+    .kiosk-main {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 380px 1fr;
+      max-width: 1400px;
+      width: 100%;
+      margin: 0 auto;
+    }
+
+    @media (max-width: 920px) {
+      .kiosk-main { grid-template-columns: 1fr; }
+    }
+
+    /* Left Column: Physical Artifact Case Map */
+    .case-sidebar {
+      background: var(--panel);
+      border-right: 1px solid var(--border);
+      padding: 1.75rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .case-label {
+      font-family: var(--mono);
+      font-size: 0.75rem;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 0.35rem;
+    }
+
+    .case-title {
+      font-family: var(--serif);
+      font-size: 1.45rem;
+      line-height: 1.25;
+      margin-bottom: 0.65rem;
+    }
+
+    .case-intro {
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-bottom: 1.5rem;
+      line-height: 1.5;
+    }
+
+    .artifact-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .artifact-btn {
+      display: flex;
+      align-items: center;
+      gap: 0.9rem;
+      background: var(--card);
+      border: 2px solid transparent;
+      border-radius: 8px;
+      padding: 0.75rem;
+      text-align: left;
+      color: var(--ink);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .artifact-btn:hover {
+      border-color: #4b5563;
+    }
+
+    .artifact-btn.active {
+      border-color: var(--accent);
+      background: #28231d;
+    }
+
+    .artifact-num {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: #111317;
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--mono);
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .artifact-btn-title {
+      font-weight: 600;
+      font-size: 0.92rem;
+      display: block;
+    }
+
+    .artifact-btn-year {
+      font-family: var(--mono);
+      font-size: 0.75rem;
+      color: var(--muted);
+    }
+
+    .sidebar-footer {
+      margin-top: 2rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    /* Right Column: Interactive Display Area */
+    .viewer {
+      padding: 2.25rem 2.75rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .viewer-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      gap: 2.25rem;
+      align-items: start;
+    }
+
+    @media (max-width: 1120px) {
+      .viewer-grid { grid-template-columns: 1fr; }
+    }
+
+    /* Archival Photo Frame */
+    .photo-stage {
+      background: #0b0d10;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .photo-box {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      background: #161920;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .photo-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: sepia(18%) contrast(104%);
+      transition: opacity 0.25s ease;
+    }
+
+    .photo-caption {
+      padding: 0.95rem 1.15rem;
+      font-size: 0.82rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      background: var(--panel);
+    }
+
+    .photo-caption strong {
+      color: var(--ink);
+      display: block;
+      margin-bottom: 0.2rem;
+    }
+
+    /* Narrative Content */
+    .era-pill {
+      display: inline-block;
+      font-family: var(--mono);
+      font-size: 0.78rem;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 0.25rem 0.65rem;
+      border-radius: 4px;
+      margin-bottom: 0.75rem;
+      font-weight: 600;
+    }
+
+    .story-title {
+      font-family: var(--serif);
+      font-size: 2rem;
+      line-height: 1.2;
+      margin-bottom: 0.75rem;
+    }
+
+    .story-hook {
+      font-size: 1.08rem;
+      color: #fbbf24;
+      font-weight: 500;
+      margin-bottom: 1.25rem;
+      line-height: 1.45;
+    }
+
+    .story-body {
+      font-size: 1rem;
+      color: #d1d5db;
+      line-height: 1.7;
+      margin-bottom: 1.5rem;
+    }
+
+    .provenance-box {
+      background: var(--panel);
+      border-left: 3px solid var(--accent);
+      padding: 0.85rem 1.1rem;
+      font-size: 0.84rem;
+      color: var(--muted);
+      border-radius: 0 6px 6px 0;
+    }
+
+    /* Bottom Touchscreen Layer Controls */
+    .layer-bar {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.85rem;
+      margin-top: 2.25rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .layer-btn {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      color: var(--ink);
+      padding: 0.9rem 1rem;
+      border-radius: 8px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .layer-btn:hover {
+      background: var(--card);
+    }
+
+    .layer-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+
+    /* Community Contribution Form inside Layer 3 */
+    .memory-form {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.15rem;
+      margin-top: 1rem;
+    }
+
+    .memory-form input, .memory-form textarea {
+      width: 100%;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--ink);
+      padding: 0.6rem;
+      border-radius: 6px;
+      margin-bottom: 0.65rem;
+      font-family: var(--sans);
+      font-size: 0.88rem;
+    }
+
+    .memory-submit {
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      padding: 0.6rem 1.1rem;
+      border-radius: 6px;
+      font-weight: 600;
+      cursor: pointer;
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="kiosk-header">
+    <div class="institution">
+      <span class="institution-badge">MADISON, GEORGIA</span>
+      <span class="institution-name">Morgan County Heritage Center — Case 04 Interactive</span>
+    </div>
+    <div class="poc-tag">PROOF OF CONCEPT // MUSEUM PLANNING, LLC ($10K TURNKEY STACK)</div>
+  </header>
+
+  <main class="kiosk-main">
+    <!-- Left Sidebar: Represents the physical objects in the glass case -->
+    <aside class="case-sidebar">
+      <div>
+        <div class="case-label">Physical Display Case 04</div>
+        <h2 class="case-title">Crossroads of the Georgia Railroad</h2>
+        <p class="case-intro">
+          Tap an object from the display case in front of you to inspect archival photographs, 
+          building histories, and family records from Madison’s 19th-century boom.
+        </p>
+
+        <div class="artifact-list" id="artifactList"></div>
+      </div>
+
+      <div class="sidebar-footer">
+        <strong>How this works:</strong> Staff uploaded raw catalog cards & archival photos via web portal. 
+        Grounded AI chunked text to 75-word museum gallery standards.
+      </div>
+    </aside>
+
+    <!-- Right Stage: Touchscreen Content -->
+    <section class="viewer">
+      <div class="viewer-grid">
+        <div class="photo-stage">
+          <div class="photo-box" id="photoBox"></div>
+          <div class="photo-caption" id="photoCaption"></div>
+        </div>
+
+        <div>
+          <span class="era-pill" id="eraPill"></span>
+          <h1 class="story-title" id="storyTitle"></h1>
+          <p class="story-hook" id="storyHook"></p>
+          <div class="story-body" id="storyBody"></div>
+          <div class="provenance-box" id="provenanceBox"></div>
+        </div>
+      </div>
+
+      <!-- Touchscreen Layer Buttons -->
+      <div class="layer-bar">
+        <button class="layer-btn active" onclick="setLayer('story', this)">1. The Artifact Story</button>
+        <button class="layer-btn" onclick="setLayer('town', this)">2. Madison Then & Now</button>
+        <button class="layer-btn" onclick="setLayer('memory', this)">3. Share a Family Memory</button>
+      </div>

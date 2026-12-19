@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Madison, Georgia — Interactive Local History Archive | Museum Planning, LLC</title>
+  <style>
+    :root {
+      --bg: #0f1115;
+      --panel: #171a21;
+      --card: #1f242d;
+      --ink: #f3f4f6;
+      --muted: #9ca3af;
+      --accent: #d97706;
+      --accent-hover: #b45309;
+      --accent-soft: rgba(217, 119, 6, 0.16);
+      --border: #2b313c;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      --serif: Georgia, "Times New Roman", serif;
+      --mono: "SFMono-Regular", Consolas, Menlo, monospace;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: var(--sans);
+      background-color: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+
+    /* Top Kiosk Bar */
+    .kiosk-header {
+      background: #090a0d;
+      border-bottom: 1px solid var(--border);
+      padding: 0.95rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .brand-group {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+    }
+
+    .badge {
+      background: var(--accent);
+      color: #fff;
+      font-weight: 700;
+      font-size: 0.75rem;
+      padding: 0.25rem 0.6rem;
+      border-radius: 4px;
+      letter-spacing: 0.06em;
+    }
+
+    .site-title {
+      font-weight: 700;
+      font-size: 1.05rem;
+      letter-spacing: -0.01em;
+    }
+
+    .nav-tabs {
+      display: flex;
+      gap: 0.5rem;
+    }
+
+    .nav-tab {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      padding: 0.45rem 0.95rem;
+      border-radius: 6px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .nav-tab:hover { color: var(--ink); border-color: #4b5563; }
+    .nav-tab.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+
+    /* Container */
+    .container {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 2rem 1.75rem 4rem;
+    }
+
+    .view-section { display: none; }
+    .view-section.active { display: block; }
+
+    /* Hero Banner */
+    .hero {
+      background: linear-gradient(135deg, #1a1d24 0%, #111318 100%);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2.5rem;
+      margin-bottom: 2.25rem;
+      display: grid;
+      grid-template-columns: 1.4fr 1fr;
+      gap: 2rem;
+      align-items: center;
+    }
+
+    @media (max-width: 880px) { .hero { grid-template-columns: 1fr; } }
+
+    .eyebrow {
+      font-family: var(--mono);
+      font-size: 0.78rem;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      display: block;
+      margin-bottom: 0.5rem;
+    }
+
+    h1 {
+      font-family: var(--serif);
+      font-size: clamp(1.85rem, 3.2vw, 2.65rem);
+      line-height: 1.18;
+      margin-bottom: 0.9rem;
+    }
+
+    .hero p {
+      color: #d1d5db;
+      font-size: 1.02rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .stat-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.85rem;
+    }
+
+    .stat-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1rem;
+    }
+
+    .stat-num {
+      font-family: var(--serif);
+      font-size: 1.55rem;
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    .stat-label {
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    /* Section Headings */
+    h2 {
+      font-family: var(--serif);
+      font-size: 1.7rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .section-desc {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 1.75rem;
+      max-width: 760px;
+    }
+
+    /* Narrative Essay Layout */
+    .essay-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .essay-card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.65rem;
+    }
+
+    .essay-card h3 {
+      font-family: var(--serif);
+      font-size: 1.25rem;
+      color: #fbbf24;
+      margin-bottom: 0.65rem;
+    }
+
+    .essay-card p {
+      font-size: 0.94rem;
+      color: #d1d5db;
+      line-height: 1.68;
+    }
+
+    /* Interactive Timeline */
+    .timeline {
+      position: relative;
+      padding-left: 2rem;
+      border-left: 2px solid var(--accent);
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .tl-item {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.35rem 1.5rem;
+      position: relative;
+    }
+
+    .tl-item::before {
+      content: "";
+      position: absolute;
+      left: -2.45rem;
+      top: 1.55rem;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: var(--accent);
+      border: 3px solid var(--bg);
+    }
+
+    .tl-year {
+      font-family: var(--mono);
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 0.25rem;
+    }
+
+    .tl-title {
+      font-family: var(--serif);
+      font-size: 1.2rem;
+      margin-bottom: 0.45rem;
+    }
+
+    .tl-text {
+      font-size: 0.93rem;
+      color: #d1d5db;
+    }
+
+    /* Archival Photo Gallery Grid */
+    .filter-bar {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      margin-bottom: 1.5rem;
+    }
+
+    .filter-btn {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      padding: 0.4rem 0.85rem;
+      border-radius: 20px;
+      font-size: 0.82rem;
+      cursor: pointer;
+    }
+
+    .filter-btn.active, .filter-btn:hover {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: #fbbf24;
+    }
+
+    .photo-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 1.35rem;
+    }
+
+    .archive-card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      cursor: pointer;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+
+    .archive-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--accent);
+    }
+
+    .archive-thumb {
+      width: 100%;
+      height: 200px;
+      background: #0b0d10;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .archive-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: sepia(15%) contrast(103%);
+    }
+
+    .archive-meta {
+      padding: 1.15rem;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .archive-date {
+      font-family: var(--mono);
+      font-size: 0.74rem;
+      color: var(--accent);
+      margin-bottom: 0.3rem;
+    }
+
+    .archive-title {
+      font-weight: 700;
+      font-size: 1rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .archive-desc {
+      font-size: 0.85rem;
+      color: var(--muted);
+      line-height: 1.5;
+      margin-bottom: 0.75rem;
+    }
+
+    .archive-source {
+      font-family: var(--mono);
+      font-size: 0.72rem;
+      color: #6b7280;
+      border-top: 1px solid var(--border);
+      padding-top: 0.55rem;
+    }
+
+    /* Lightbox Modal for Touchscreen Zoom */
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.85);
+      z-index: 200;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+    }
+
+    .modal-backdrop.open { display: flex; }
+
+    .modal-box {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      max-width: 920px;
+      width: 100%;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+    }
+
+    @media (max-width: 780px) { .modal-box { grid-template-columns: 1fr; } }
+
+    .modal-img-wrap {
+      background: #090a0d;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 320px;
+    }
+
+    .modal-img-wrap img {
+      width: 100%;
+      max-height: 480px;
+      object-fit: contain;
+    }
+
+    .modal-info {
+      padding: 1.75rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .close-btn {
+      background: var(--card);
+      border: 1px solid var(--border);
+      color: var(--ink);
+      padding: 0.5rem 1rem;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 600;
+      margin-top: 1.25rem;
+      align-self: flex-start;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 1.75rem 2rem;
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+
+  <header class="kiosk-header">
+    <div class="brand-group">
+      <span class="badge">MADISON, GEORGIA</span>
+      <span class="site-title">Morgan County Heritage Center — Digital Case & Archive</span>
+    </div>
+    <nav class="nav-tabs">
+      <button class="nav-tab active" onclick="switchView('history', this)">1. Town History</button>
+      <button class="nav-tab" onclick="switchView('timeline', this)">2. Interactive Timeline</button>
+      <button class="nav-tab" onclick="switchView('archive', this)">3. Archival Photo Plates (12)</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- Hero Overview -->
+    <div class="hero">
+      <div>
+        <span class="eyebrow">Proof of Concept // Museum Planning, LLC ($10K Turnkey Exhibit)</span>
+        <h1>Madison, Georgia: Antebellum Crossroads &amp; Railroad Town</h1>
+        <p>
