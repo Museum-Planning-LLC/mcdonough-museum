@@ -74,8 +74,8 @@ footer a{text-decoration:underline;text-underline-offset:2px}
   <h1>Photographs</h1>
   <p class="lead">Selected historic photographs from the museum’s owned set. Each record keeps the filename, exhibit folders, size, and the metadata stored in the file.</p>
   <div class="tools">
-    <input id="q" type="search" placeholder="Search title, year, exhibit, artist">
-    <select id="exhibit"><option value="">All exhibits</option></select>
+    <input id="q" type="search" placeholder="Search title, year, group, artist">
+    <select id="group"><option value="">All groups</option></select>
   </div>
   <div class="count" id="count"></div>
   <div class="grid" id="grid"></div>
@@ -104,18 +104,18 @@ let DATA = {photos:[]};
 let current = null;
 function filtered(){
   const q = $("#q").value.trim().toLowerCase();
-  const exhibit = $("#exhibit").value;
+  const group = $("#group").value;
   return DATA.photos.filter((p) => {
-    if (exhibit && !p.exhibits.includes(exhibit)) return false;
+    if (group && !(p.groups||[]).includes(group)) return false;
     if (!q) return true;
-    const hay = [p.title, p.filename, p.year, p.artist, p.copyright, p.description, (p.exhibits||[]).join(" "), (p.folders||[]).join(" ")].join(" ").toLowerCase();
+    const hay = [p.title, p.filename, p.year, p.artist, p.copyright, p.description, (p.groups||[]).join(" "), (p.exhibits||[]).join(" "), (p.folders||[]).join(" ")].join(" ").toLowerCase();
     return hay.includes(q);
   });
 }
 function render(){
   const rows = filtered();
   $("#count").textContent = rows.length + " of " + DATA.photos.length + " photographs";
-  $("#grid").innerHTML = rows.map((p) => `<button class="card" data-id="${esc(p.id)}"><img src="${esc(srcOf(p))}" alt="${esc(p.title)}" loading="lazy"><div class="cap"><span>${esc((p.exhibits||[]).join(" · ") || "Collection")}</span><b>${esc(p.title)}</b><small>${esc(p.width)}×${esc(p.height)}${p.year ? " · " + esc(p.year) : ""}</small></div></button>`).join("");
+  $("#grid").innerHTML = rows.map((p) => `<button class="card" data-id="${esc(p.id)}"><img src="${esc(srcOf(p))}" alt="${esc(p.title)}" loading="lazy"><div class="cap"><span>${esc((p.groups||[]).join(" · ") || "Collection")}</span><b>${esc(p.title)}</b><small>${esc(p.width)}×${esc(p.height)}${p.year ? " · " + esc(p.year) : ""}</small></div></button>`).join("");
 }
 function openPhoto(p){
   current = p;
@@ -138,6 +138,7 @@ function openPhoto(p){
       <dt>Copyright</dt><dd>${esc(dash(p.copyright))}</dd>
       <dt>Description</dt><dd>${esc(dash(p.description))}</dd>
       <dt>GPS</dt><dd>${esc(dash(gps))}</dd>
+      <dt>Groups</dt><dd>${esc((p.groups||[]).join(", "))}</dd>
       <dt>Exhibits</dt><dd>${esc((p.exhibits||[]).join(", "))}</dd>
       <dt>Folders</dt><dd>${(p.folders||[]).map(esc).join("<br>")}</dd>
       <dt>Copies in owned set</dt><dd>${esc(p.copyCount)}</dd>
@@ -168,15 +169,15 @@ $("#grid").addEventListener("click", (e) => {
   if (photo) openPhoto(photo);
 });
 $("#q").addEventListener("input", render);
-$("#exhibit").addEventListener("input", render);
+$("#group").addEventListener("input", render);
 fetch("collection.json").then((r) => r.json()).then((data) => {
   DATA = data;
-  const exhibits = [...new Set(DATA.photos.flatMap((p) => p.exhibits || []))].sort();
-  for (const name of exhibits) {
+  const groups = data.groups || [...new Set(DATA.photos.flatMap((p) => p.groups || []))];
+  for (const name of groups) {
     const opt = document.createElement("option");
     opt.value = name;
     opt.textContent = name;
-    $("#exhibit").appendChild(opt);
+    $("#group").appendChild(opt);
   }
   render();
 }).catch(() => {

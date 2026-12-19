@@ -38,7 +38,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "ddee0bae87c48b4c3c2bf27206d129fce92a1c6a6d219479b289a8a9a6088673"
+      "sha256": "ddee0bae87c48b4c3c2bf27206d129fce92a1c6a6d219479b289a8a9a6088673",
+      "groups": [
+        "Town square and courthouse"
+      ]
     },
     {
       "id": "5ab94be283f3",
@@ -70,7 +73,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "5ab94be283f39afab1ae9507c43f102a70bbdf30bc84b63794919b53002f84d2"
+      "sha256": "5ab94be283f39afab1ae9507c43f102a70bbdf30bc84b63794919b53002f84d2",
+      "groups": [
+        "Parade and events"
+      ]
     },
     {
       "id": "87bc6c0ddc82",
@@ -102,7 +108,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "87bc6c0ddc82afdf0015e3f24b3852ef552602e9d8a6899e2ca6f984ee1e9ccd"
+      "sha256": "87bc6c0ddc82afdf0015e3f24b3852ef552602e9d8a6899e2ca6f984ee1e9ccd",
+      "groups": [
+        "Homes and families"
+      ]
     },
     {
       "id": "af218f7d5e37",
@@ -134,7 +143,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "af218f7d5e3796cda13905a9276d0e7786aa3fe4106a0c73dc21804383293186"
+      "sha256": "af218f7d5e3796cda13905a9276d0e7786aa3fe4106a0c73dc21804383293186",
+      "groups": [
+        "Parade and events"
+      ]
     },
     {
       "id": "f1d4b6b1c69c",
@@ -166,7 +178,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "f1d4b6b1c69ce819f0ec426d68309892da37bc474b77a7017d59087a4d9e44bb"
+      "sha256": "f1d4b6b1c69ce819f0ec426d68309892da37bc474b77a7017d59087a4d9e44bb",
+      "groups": [
+        "Town square and courthouse"
+      ]
     },
     {
       "id": "c85add95b668",
@@ -198,7 +213,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "c85add95b668d85500d29925f875674003d0013eb8305fb76001017cff7ee0c4"
+      "sha256": "c85add95b668d85500d29925f875674003d0013eb8305fb76001017cff7ee0c4",
+      "groups": [
+        "Homes and families"
+      ]
     },
     {
       "id": "6d5231ec905a",
@@ -230,7 +248,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "6d5231ec905ab6ab9a470f1e67a27c67a33e2b48ee5dd76028bb077528e02f2d"
+      "sha256": "6d5231ec905ab6ab9a470f1e67a27c67a33e2b48ee5dd76028bb077528e02f2d",
+      "groups": [
+        "Town square and courthouse"
+      ]
     },
     {
       "id": "64392dd9013b",
@@ -265,7 +286,11 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "64392dd9013bd73ddc6cdd12cc7202e69641fc03778f804fbf1713c2b69d9d9d"
+      "sha256": "64392dd9013bd73ddc6cdd12cc7202e69641fc03778f804fbf1713c2b69d9d9d",
+      "groups": [
+        "Parade and events",
+        "Town square and courthouse"
+      ]
     },
     {
       "id": "1d32b954249b",
@@ -297,7 +322,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "1d32b954249b93d9a89a8723e8c3e0e697acc87c0ee4d81ae9211112177dd231"
+      "sha256": "1d32b954249b93d9a89a8723e8c3e0e697acc87c0ee4d81ae9211112177dd231",
+      "groups": [
+        "Homes and families"
+      ]
     },
     {
       "id": "4243557babb6",
@@ -329,7 +357,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "4243557babb6ba445c9bd330c5c7f08e1cd5bf7068122021a249f9deb711442b"
+      "sha256": "4243557babb6ba445c9bd330c5c7f08e1cd5bf7068122021a249f9deb711442b",
+      "groups": [
+        "Town square and courthouse"
+      ]
     },
     {
       "id": "982e4c9c3196",
@@ -361,7 +392,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "982e4c9c3196a8a487efc502eb22343170e318bba411236ccb53fd19c8d4ee3e"
+      "sha256": "982e4c9c3196a8a487efc502eb22343170e318bba411236ccb53fd19c8d4ee3e",
+      "groups": [
+        "Parade and events"
+      ]
     },
     {
       "id": "ce78ab03b931",
@@ -393,7 +427,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "ce78ab03b93193aad1d84883e0a3bb812ff4f01af889b434c52012b468f0ffd2"
+      "sha256": "ce78ab03b93193aad1d84883e0a3bb812ff4f01af889b434c52012b468f0ffd2",
+      "groups": [
+        "Homes and families"
+      ]
     },
     {
       "id": "53b35e169070",
@@ -425,7 +462,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "53b35e1690707dcbeab1ce025903266c0d439af9d6def309d0b3e5b2f7cc6f94"
+      "sha256": "53b35e1690707dcbeab1ce025903266c0d439af9d6def309d0b3e5b2f7cc6f94",
+      "groups": [
+        "Parade and events"
+      ]
     },
     {
       "id": "b498503ebf10",
@@ -457,7 +497,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "b498503ebf10242f6802548ace5276b0cad21c00355fe382458d2d5f60408665"
+      "sha256": "b498503ebf10242f6802548ace5276b0cad21c00355fe382458d2d5f60408665",
+      "groups": [
+        "Town square and courthouse"
+      ]
     },
     {
       "id": "1de964802977",
@@ -489,7 +532,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "1de96480297763a15ce041e77e3448088f06aa66f096656f38371785c0cd842b"
+      "sha256": "1de96480297763a15ce041e77e3448088f06aa66f096656f38371785c0cd842b",
+      "groups": [
+        "Homes and families"
+      ]
     },
     {
       "id": "4fc165efdc0a",
@@ -521,7 +567,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "4fc165efdc0adc7efc29fbb528a9ef2a5b2259381803b6e41272b0acc0bd71cb"
+      "sha256": "4fc165efdc0adc7efc29fbb528a9ef2a5b2259381803b6e41272b0acc0bd71cb",
+      "groups": [
+        "Parade and events"
+      ]
     },
     {
       "id": "ee14c7e49a34",
@@ -553,7 +602,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "ee14c7e49a34a14f5de77fd666e9b8228fed24667b05193979d265c2bc33178e"
+      "sha256": "ee14c7e49a34a14f5de77fd666e9b8228fed24667b05193979d265c2bc33178e",
+      "groups": [
+        "Town square and courthouse"
+      ]
     },
     {
       "id": "ece201e14de9",
@@ -585,7 +637,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "ece201e14de9b2fbedfd0181be9e4f316f6da10798d13bf8589e264e32bd0cc0"
+      "sha256": "ece201e14de9b2fbedfd0181be9e4f316f6da10798d13bf8589e264e32bd0cc0",
+      "groups": [
+        "Homes and families"
+      ]
     },
     {
       "id": "a3e9f6f34a16",
@@ -617,7 +672,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "a3e9f6f34a164b0ec1ac8c6e9d17b725ff3e317109a54d93a381dd8decc1713c"
+      "sha256": "a3e9f6f34a164b0ec1ac8c6e9d17b725ff3e317109a54d93a381dd8decc1713c",
+      "groups": [
+        "Parade and events"
+      ]
     },
     {
       "id": "866b2fb60f4e",
@@ -649,7 +707,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "866b2fb60f4ee6ca5b3cfe07af97fb2115816cd0fc9b97da2b68ffc3f9d9cee8"
+      "sha256": "866b2fb60f4ee6ca5b3cfe07af97fb2115816cd0fc9b97da2b68ffc3f9d9cee8",
+      "groups": [
+        "Homes and families"
+      ]
     },
     {
       "id": "ccfd38370d92",
@@ -681,7 +742,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "ccfd38370d92bf33f93cd3d9ba9b432dd4c3cb39d65dce5a034cb183788dce79"
+      "sha256": "ccfd38370d92bf33f93cd3d9ba9b432dd4c3cb39d65dce5a034cb183788dce79",
+      "groups": [
+        "Parade and events"
+      ]
     },
     {
       "id": "2e7647456cbd",
@@ -713,7 +777,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "2e7647456cbd3b3cac6b85d7782cf148152f5ec07c427ac9c975ab40feb69387"
+      "sha256": "2e7647456cbd3b3cac6b85d7782cf148152f5ec07c427ac9c975ab40feb69387",
+      "groups": [
+        "Homes and families"
+      ]
     },
     {
       "id": "4ed1303abf02",
@@ -745,7 +812,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "4ed1303abf02580d66c542ed2233849134c0faf4194698cb715d49acae838c0a"
+      "sha256": "4ed1303abf02580d66c542ed2233849134c0faf4194698cb715d49acae838c0a",
+      "groups": [
+        "Parade and events"
+      ]
     },
     {
       "id": "6b3b338522ac",
@@ -777,7 +847,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "6b3b338522ac64072a9981eaf844470dfc29812419fcbdb2c12ce2da7b37922a"
+      "sha256": "6b3b338522ac64072a9981eaf844470dfc29812419fcbdb2c12ce2da7b37922a",
+      "groups": [
+        "Homes and families"
+      ]
     },
     {
       "id": "7c150a2b1888",
@@ -809,7 +882,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "7c150a2b18888374d1482acfb84d47ec44aa63df936cc98ed33fb531b4317a89"
+      "sha256": "7c150a2b18888374d1482acfb84d47ec44aa63df936cc98ed33fb531b4317a89",
+      "groups": [
+        "Parade and events"
+      ]
     },
     {
       "id": "88810e29ef2d",
@@ -841,7 +917,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "88810e29ef2de63cc5931ede372b45dc719d061c7f4610f179889a6223d754b8"
+      "sha256": "88810e29ef2de63cc5931ede372b45dc719d061c7f4610f179889a6223d754b8",
+      "groups": [
+        "Parade and events"
+      ]
     },
     {
       "id": "aadb89d9fdd7",
@@ -873,7 +952,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "aadb89d9fdd787d8cbd38e2c8682136f2ec9478d98abf8bc0ad5f00b7cedd71f"
+      "sha256": "aadb89d9fdd787d8cbd38e2c8682136f2ec9478d98abf8bc0ad5f00b7cedd71f",
+      "groups": [
+        "Parade and events"
+      ]
     },
     {
       "id": "26543b2617a6",
@@ -905,7 +987,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "26543b2617a6604c2131ee7ed5b4ef8e3946527b413adb74ad50b3dee778649d"
+      "sha256": "26543b2617a6604c2131ee7ed5b4ef8e3946527b413adb74ad50b3dee778649d",
+      "groups": [
+        "Parade and events"
+      ]
     },
     {
       "id": "6fc5f52f3a80",
@@ -937,7 +1022,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "6fc5f52f3a80dbfb7fdf75bb7cc96854d9922b47ecc2c3e31680e0bd8cbf07a6"
+      "sha256": "6fc5f52f3a80dbfb7fdf75bb7cc96854d9922b47ecc2c3e31680e0bd8cbf07a6",
+      "groups": [
+        "Parade and events"
+      ]
     },
     {
       "id": "fa5b73d06ab8",
@@ -969,7 +1057,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "fa5b73d06ab877b94d32b1964162540e17faa5b82b458b5664899ec5d72c0f41"
+      "sha256": "fa5b73d06ab877b94d32b1964162540e17faa5b82b458b5664899ec5d72c0f41",
+      "groups": [
+        "Parade and events"
+      ]
     },
     {
       "id": "c0284638f46f",
@@ -1001,7 +1092,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "c0284638f46f2ca85fc37bd9f47bed5518e6d49dc6fb9c56f33dab2ebcb976cd"
+      "sha256": "c0284638f46f2ca85fc37bd9f47bed5518e6d49dc6fb9c56f33dab2ebcb976cd",
+      "groups": [
+        "Parade and events"
+      ]
     },
     {
       "id": "7510ebf9da78",
@@ -1033,7 +1127,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "7510ebf9da78f488820c7ed79a5f56b1e35406ce1aecb3f9f5a28b79b3fc7e21"
+      "sha256": "7510ebf9da78f488820c7ed79a5f56b1e35406ce1aecb3f9f5a28b79b3fc7e21",
+      "groups": [
+        "Parade and events"
+      ]
     },
     {
       "id": "134db060cbbe",
@@ -1065,7 +1162,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "134db060cbbe4775d6a8b858ab26621766d18aecee740ba3b37b0e05a1819b3c"
+      "sha256": "134db060cbbe4775d6a8b858ab26621766d18aecee740ba3b37b0e05a1819b3c",
+      "groups": [
+        "Parade and events"
+      ]
     },
     {
       "id": "7d35a4f27557",
@@ -1097,7 +1197,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "7d35a4f275575d6281a74b802b6996d81a00599a1c5a9542368a47358d79f1cd"
+      "sha256": "7d35a4f275575d6281a74b802b6996d81a00599a1c5a9542368a47358d79f1cd",
+      "groups": [
+        "Parade and events"
+      ]
     },
     {
       "id": "6cb44d71f4e4",
@@ -1129,7 +1232,11 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "6cb44d71f4e45d03d244b1799f1d915860ce4d7f98fa521e1a6029ab22939c25"
+      "sha256": "6cb44d71f4e45d03d244b1799f1d915860ce4d7f98fa521e1a6029ab22939c25",
+      "groups": [
+        "Businesses and storefronts",
+        "Later town views"
+      ]
     },
     {
       "id": "942736a7d324",
@@ -1161,7 +1268,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "942736a7d324782b0797f604f5a7504408824fb5cb291d70cba0b86f0bedb5e2"
+      "sha256": "942736a7d324782b0797f604f5a7504408824fb5cb291d70cba0b86f0bedb5e2",
+      "groups": [
+        "Homes and families"
+      ]
     },
     {
       "id": "ed12ed2fdfb8",
@@ -1196,7 +1306,11 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "ed12ed2fdfb872ebd6c3bd255ed5de48b2b5610616dbc59326e26e52ec9eb9c5"
+      "sha256": "ed12ed2fdfb872ebd6c3bd255ed5de48b2b5610616dbc59326e26e52ec9eb9c5",
+      "groups": [
+        "Maps and documents",
+        "Town square and courthouse"
+      ]
     },
     {
       "id": "f50164cd302a",
@@ -1228,7 +1342,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "f50164cd302a0da60183204275946319e25f0c5a3684c2ca00573065121043e8"
+      "sha256": "f50164cd302a0da60183204275946319e25f0c5a3684c2ca00573065121043e8",
+      "groups": [
+        "Businesses and storefronts"
+      ]
     },
     {
       "id": "d56a32d7045b",
@@ -1260,7 +1377,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "d56a32d7045bb1375232c2656f9fc1cb75a06241e9d9c3210a8e4cfa8aa9b687"
+      "sha256": "d56a32d7045bb1375232c2656f9fc1cb75a06241e9d9c3210a8e4cfa8aa9b687",
+      "groups": [
+        "Businesses and storefronts"
+      ]
     },
     {
       "id": "c4961ea8031d",
@@ -1298,7 +1418,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "c4961ea8031d67709ad49fd5f7a76f29324178867daaff26fae459f522265eb0"
+      "sha256": "c4961ea8031d67709ad49fd5f7a76f29324178867daaff26fae459f522265eb0",
+      "groups": [
+        "Town square and courthouse"
+      ]
     },
     {
       "id": "cbf1b8227ee4",
@@ -1330,7 +1453,11 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "cbf1b8227ee4f514af45541aaf73c2c68a94ab4d4a7cd50a07ee4b70bde66c28"
+      "sha256": "cbf1b8227ee4f514af45541aaf73c2c68a94ab4d4a7cd50a07ee4b70bde66c28",
+      "groups": [
+        "Cotton, mills, and products",
+        "Later town views"
+      ]
     },
     {
       "id": "237ffa9352b5",
@@ -1364,7 +1491,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "237ffa9352b5d037b7cb37cee9fabb8cb8269129ad08a121f9c94f396ac3eebc"
+      "sha256": "237ffa9352b5d037b7cb37cee9fabb8cb8269129ad08a121f9c94f396ac3eebc",
+      "groups": [
+        "Cotton, mills, and products"
+      ]
     },
     {
       "id": "6c833e9a4093",
@@ -1396,7 +1526,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "6c833e9a4093ca2d9d4e2a3f636ff61e8271c36b8952823756615e21e4ef0372"
+      "sha256": "6c833e9a4093ca2d9d4e2a3f636ff61e8271c36b8952823756615e21e4ef0372",
+      "groups": [
+        "Homes and families"
+      ]
     },
     {
       "id": "c0521feb2a0b",
@@ -1428,7 +1561,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "c0521feb2a0b8133a9e4a531200a000c27ab1210d5dd460ed98482ea23ecd6eb"
+      "sha256": "c0521feb2a0b8133a9e4a531200a000c27ab1210d5dd460ed98482ea23ecd6eb",
+      "groups": [
+        "Homes and families"
+      ]
     },
     {
       "id": "e5850714e4ef",
@@ -1460,7 +1596,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "e5850714e4efcd28f63f7121cf2985e728cf2c37d00c3b1e1545b7ca41febf39"
+      "sha256": "e5850714e4efcd28f63f7121cf2985e728cf2c37d00c3b1e1545b7ca41febf39",
+      "groups": [
+        "Homes and families"
+      ]
     },
     {
       "id": "2f0f16f14e65",
@@ -1492,7 +1631,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "2f0f16f14e65906b0ff66baf5096251983a3e9f9651def0a7ce73951f9c599cc"
+      "sha256": "2f0f16f14e65906b0ff66baf5096251983a3e9f9651def0a7ce73951f9c599cc",
+      "groups": [
+        "Businesses and storefronts"
+      ]
     },
     {
       "id": "c7520892dd7b",
@@ -1532,7 +1674,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "c7520892dd7b252c98f44d9ba6e2087f7e9c2752f32f8179eacfb0a6b9421f99"
+      "sha256": "c7520892dd7b252c98f44d9ba6e2087f7e9c2752f32f8179eacfb0a6b9421f99",
+      "groups": [
+        "Parade and events"
+      ]
     },
     {
       "id": "7da65296c15d",
@@ -1564,7 +1709,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "7da65296c15da50bf00aadb3ff4f1b7d14a34348a992b84b29aa8201b3db5238"
+      "sha256": "7da65296c15da50bf00aadb3ff4f1b7d14a34348a992b84b29aa8201b3db5238",
+      "groups": [
+        "Businesses and storefronts"
+      ]
     },
     {
       "id": "1b196e2a421a",
@@ -1596,7 +1744,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "1b196e2a421a03ef12ab99dc5a902bcbb71f1cf9b115faf78aa6cd44c1e06b00"
+      "sha256": "1b196e2a421a03ef12ab99dc5a902bcbb71f1cf9b115faf78aa6cd44c1e06b00",
+      "groups": [
+        "Businesses and storefronts"
+      ]
     },
     {
       "id": "5b08f4fada33",
@@ -1628,7 +1779,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "5b08f4fada33cfdb4a38276fccdd6cb57a7665ff5c376fbe7c3593139b75ca95"
+      "sha256": "5b08f4fada33cfdb4a38276fccdd6cb57a7665ff5c376fbe7c3593139b75ca95",
+      "groups": [
+        "Businesses and storefronts"
+      ]
     },
     {
       "id": "c05bf1a0aba9",
@@ -1660,7 +1814,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "c05bf1a0aba9b61ffe34171d673c9c6362058fd7079a9112e08f945282e1c95b"
+      "sha256": "c05bf1a0aba9b61ffe34171d673c9c6362058fd7079a9112e08f945282e1c95b",
+      "groups": [
+        "Parade and events"
+      ]
     },
     {
       "id": "e78569efc7a4",
@@ -1697,7 +1854,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "e78569efc7a4339423d8903c30efdcbda8ae4e927108a02274d373f9b17d7f60"
+      "sha256": "e78569efc7a4339423d8903c30efdcbda8ae4e927108a02274d373f9b17d7f60",
+      "groups": [
+        "Cotton, mills, and products"
+      ]
     },
     {
       "id": "aeaf093c3c12",
@@ -1732,7 +1892,11 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "aeaf093c3c1205a771d0bf0964d1b1927724a45db975a6218ecf44527c4881dc"
+      "sha256": "aeaf093c3c1205a771d0bf0964d1b1927724a45db975a6218ecf44527c4881dc",
+      "groups": [
+        "Businesses and storefronts",
+        "Town square and courthouse"
+      ]
     },
     {
       "id": "c1d8fd8b0aae",
@@ -1767,7 +1931,11 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "c1d8fd8b0aae84ccb9d82afbd214f4c5cd5e037285e5581f0843aa68c4228988"
+      "sha256": "c1d8fd8b0aae84ccb9d82afbd214f4c5cd5e037285e5581f0843aa68c4228988",
+      "groups": [
+        "Businesses and storefronts",
+        "Town square and courthouse"
+      ]
     },
     {
       "id": "3778c6f22fa7",
@@ -1799,7 +1967,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "3778c6f22fa7001dea6df22110f3f0c84b67f7566ff9c236559fb670cf4a051b"
+      "sha256": "3778c6f22fa7001dea6df22110f3f0c84b67f7566ff9c236559fb670cf4a051b",
+      "groups": [
+        "Parade and events"
+      ]
     },
     {
       "id": "317518b1ca9e",
@@ -1839,7 +2010,11 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "317518b1ca9ebf30c11e3aad8adecb0b63ba7480191285dd8da1c12e88260859"
+      "sha256": "317518b1ca9ebf30c11e3aad8adecb0b63ba7480191285dd8da1c12e88260859",
+      "groups": [
+        "Homes and families",
+        "Town square and courthouse"
+      ]
     },
     {
       "id": "083fd0a4541e",
@@ -1876,7 +2051,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "083fd0a4541e2481857cec1eeebc2e98a6bb9b1faabf54ae61d986eb2d221222"
+      "sha256": "083fd0a4541e2481857cec1eeebc2e98a6bb9b1faabf54ae61d986eb2d221222",
+      "groups": [
+        "Cotton, mills, and products"
+      ]
     },
     {
       "id": "b6151688865a",
@@ -1911,7 +2089,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "b6151688865a43ff25d373874d21a283e24c90a1a8b97bf93201ea9fe31f4f67"
+      "sha256": "b6151688865a43ff25d373874d21a283e24c90a1a8b97bf93201ea9fe31f4f67",
+      "groups": [
+        "Cotton, mills, and products"
+      ]
     },
     {
       "id": "977b85fc0e7c",
@@ -1946,7 +2127,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "977b85fc0e7c2c24655c8903423d01fe529e9808557083bc43048e3accf71c61"
+      "sha256": "977b85fc0e7c2c24655c8903423d01fe529e9808557083bc43048e3accf71c61",
+      "groups": [
+        "Cotton, mills, and products"
+      ]
     },
     {
       "id": "954420aac6a1",
@@ -1984,7 +2168,11 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "954420aac6a1095fa78a4280c1520205bcee99c76567d85b995e96755023561a"
+      "sha256": "954420aac6a1095fa78a4280c1520205bcee99c76567d85b995e96755023561a",
+      "groups": [
+        "Cotton, mills, and products",
+        "Town square and courthouse"
+      ]
     },
     {
       "id": "6cd075ad3d10",
@@ -2022,7 +2210,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "6cd075ad3d1002993ceb57720a2df928f3e45e9e6a722921b0fc08edb0153902"
+      "sha256": "6cd075ad3d1002993ceb57720a2df928f3e45e9e6a722921b0fc08edb0153902",
+      "groups": [
+        "Town square and courthouse"
+      ]
     },
     {
       "id": "cd392f14d27a",
@@ -2060,7 +2251,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "cd392f14d27a8ea26f8afdee1af4860396342da89e04e4b6e8f0211e8da41928"
+      "sha256": "cd392f14d27a8ea26f8afdee1af4860396342da89e04e4b6e8f0211e8da41928",
+      "groups": [
+        "Town square and courthouse"
+      ]
     },
     {
       "id": "f4ae4b628d43",
@@ -2098,7 +2292,11 @@
       "copyright": "SCOTT EVANS2011   www.scottevans.com",
       "description": "",
       "gps": null,
-      "sha256": "f4ae4b628d437db8cac85beda175d8e6292f6d079e6d7c468d958d6a48b35f6f"
+      "sha256": "f4ae4b628d437db8cac85beda175d8e6292f6d079e6d7c468d958d6a48b35f6f",
+      "groups": [
+        "Town square and courthouse",
+        "Later town views"
+      ]
     },
     {
       "id": "0cda7dc22245",
@@ -2136,7 +2334,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "0cda7dc22245fddbc8aad18872f45468cc965b0bd21c6cb4e428610ce4cf6e82"
+      "sha256": "0cda7dc22245fddbc8aad18872f45468cc965b0bd21c6cb4e428610ce4cf6e82",
+      "groups": [
+        "Town square and courthouse"
+      ]
     },
     {
       "id": "47a169a1b7a7",
@@ -2174,7 +2375,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "47a169a1b7a7c7739a612be3ce128be9e9b550d69bd5e87825c5243d76a65331"
+      "sha256": "47a169a1b7a7c7739a612be3ce128be9e9b550d69bd5e87825c5243d76a65331",
+      "groups": [
+        "Town square and courthouse"
+      ]
     },
     {
       "id": "fb8078aa7688",
@@ -2212,7 +2416,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "fb8078aa7688002833dd75b4d0b5b4ee29f2bc7c01e9586e549944b3eddd2754"
+      "sha256": "fb8078aa7688002833dd75b4d0b5b4ee29f2bc7c01e9586e549944b3eddd2754",
+      "groups": [
+        "Town square and courthouse"
+      ]
     },
     {
       "id": "2126882545ac",
@@ -2244,7 +2451,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "2126882545ac9564cc8723d39dd6a2893ad797c8e1cf956908a669e408c67f82"
+      "sha256": "2126882545ac9564cc8723d39dd6a2893ad797c8e1cf956908a669e408c67f82",
+      "groups": [
+        "Homes and families"
+      ]
     },
     {
       "id": "c0ab83725e1e",
@@ -2276,7 +2486,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "c0ab83725e1eb6b52ceded2acbc26dd181bfca062bbdcc24a5af7b89f7c05461"
+      "sha256": "c0ab83725e1eb6b52ceded2acbc26dd181bfca062bbdcc24a5af7b89f7c05461",
+      "groups": [
+        "Homes and families"
+      ]
     },
     {
       "id": "a0324c69741f",
@@ -2308,7 +2521,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "a0324c69741fb52363a65252d57371211b0b0b39e462cf5477b40e7d66b07b66"
+      "sha256": "a0324c69741fb52363a65252d57371211b0b0b39e462cf5477b40e7d66b07b66",
+      "groups": [
+        "Businesses and storefronts"
+      ]
     },
     {
       "id": "3f7f2197c301",
@@ -2340,7 +2556,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "3f7f2197c3016e4fd8448eeac83ff7cede07ebb0c94d14bb12f380901d9b3dfa"
+      "sha256": "3f7f2197c3016e4fd8448eeac83ff7cede07ebb0c94d14bb12f380901d9b3dfa",
+      "groups": [
+        "Businesses and storefronts"
+      ]
     },
     {
       "id": "485aa844733a",
@@ -2372,7 +2591,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "485aa844733a0319d9b8ca4e63478369a310278beead55fb67405b38ec7693b8"
+      "sha256": "485aa844733a0319d9b8ca4e63478369a310278beead55fb67405b38ec7693b8",
+      "groups": [
+        "Cotton, mills, and products"
+      ]
     },
     {
       "id": "9b3235a4d3b7",
@@ -2407,7 +2629,11 @@
         "lat": 33.446667,
         "lon": -84.146944
       },
-      "sha256": "9b3235a4d3b7f9a434fb1dd66db2bd13cbc135ebe2e815291b85012225746c0e"
+      "sha256": "9b3235a4d3b7f9a434fb1dd66db2bd13cbc135ebe2e815291b85012225746c0e",
+      "groups": [
+        "Town square and courthouse",
+        "Later town views"
+      ]
     },
     {
       "id": "f6070979cfe4",
@@ -2448,7 +2674,11 @@
         "lat": 33.447222,
         "lon": -84.146667
       },
-      "sha256": "f6070979cfe44f9eed544c3f1e19dafa568022495b24ca6f28fb59096446bd52"
+      "sha256": "f6070979cfe44f9eed544c3f1e19dafa568022495b24ca6f28fb59096446bd52",
+      "groups": [
+        "Town square and courthouse",
+        "Later town views"
+      ]
     },
     {
       "id": "963569efe376",
@@ -2489,7 +2719,11 @@
         "lat": 33.447222,
         "lon": -84.146667
       },
-      "sha256": "963569efe376cb7d2cb38476c65af35c0f2e0ff03c8c3205c6e12037564bd565"
+      "sha256": "963569efe376cb7d2cb38476c65af35c0f2e0ff03c8c3205c6e12037564bd565",
+      "groups": [
+        "Town square and courthouse",
+        "Later town views"
+      ]
     },
     {
       "id": "f5a7abfde457",
@@ -2524,7 +2758,11 @@
         "lat": 33.447222,
         "lon": -84.146667
       },
-      "sha256": "f5a7abfde4572d86ae53517c03cced2672cc556b85caf7e8cfce4929e987da98"
+      "sha256": "f5a7abfde4572d86ae53517c03cced2672cc556b85caf7e8cfce4929e987da98",
+      "groups": [
+        "Town square and courthouse",
+        "Later town views"
+      ]
     },
     {
       "id": "5699c34dfbc7",
@@ -2559,7 +2797,11 @@
         "lat": 33.447222,
         "lon": -84.146667
       },
-      "sha256": "5699c34dfbc7f596ad9d92b008ba77bbdfedaca967da8f90de34d666d3549c42"
+      "sha256": "5699c34dfbc7f596ad9d92b008ba77bbdfedaca967da8f90de34d666d3549c42",
+      "groups": [
+        "Parade and events",
+        "Later town views"
+      ]
     },
     {
       "id": "a0e9be3e88aa",
@@ -2594,7 +2836,11 @@
         "lat": 33.446111,
         "lon": -84.146944
       },
-      "sha256": "a0e9be3e88aa6393706fdf526053ba0726ad42eaf901f91d386a6a20a22b0e1e"
+      "sha256": "a0e9be3e88aa6393706fdf526053ba0726ad42eaf901f91d386a6a20a22b0e1e",
+      "groups": [
+        "Town square and courthouse",
+        "Later town views"
+      ]
     },
     {
       "id": "f6ccd2a4d1e7",
@@ -2635,7 +2881,11 @@
         "lat": 33.446111,
         "lon": -84.146944
       },
-      "sha256": "f6ccd2a4d1e7b2a921ec18446cbfdfbec2e622db3ff2b72b81b7b47a9c1a36ea"
+      "sha256": "f6ccd2a4d1e7b2a921ec18446cbfdfbec2e622db3ff2b72b81b7b47a9c1a36ea",
+      "groups": [
+        "Town square and courthouse",
+        "Later town views"
+      ]
     },
     {
       "id": "27c18ca3cb1b",
@@ -2667,7 +2917,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "27c18ca3cb1b843427ccc766f5fb355d0811a97c10213177dbc64e5e7141a919"
+      "sha256": "27c18ca3cb1b843427ccc766f5fb355d0811a97c10213177dbc64e5e7141a919",
+      "groups": [
+        "Homes and families"
+      ]
     },
     {
       "id": "882beeb3c9a3",
@@ -2699,7 +2952,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "882beeb3c9a3d4f936da366716f8470bdda52ad24bf2a70dbefc8247722b8520"
+      "sha256": "882beeb3c9a3d4f936da366716f8470bdda52ad24bf2a70dbefc8247722b8520",
+      "groups": [
+        "Homes and families"
+      ]
     },
     {
       "id": "2b7d2fd7102f",
@@ -2731,7 +2987,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "2b7d2fd7102fc29c152b51616dac8e78784e5f23a0e580705932cb4bdec57d36"
+      "sha256": "2b7d2fd7102fc29c152b51616dac8e78784e5f23a0e580705932cb4bdec57d36",
+      "groups": [
+        "Businesses and storefronts"
+      ]
     },
     {
       "id": "e100f065fc8d",
@@ -2763,7 +3022,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "e100f065fc8d577f9c4d4061b456d1e81c49fbd194031f253e0cfb64c83b9d3a"
+      "sha256": "e100f065fc8d577f9c4d4061b456d1e81c49fbd194031f253e0cfb64c83b9d3a",
+      "groups": [
+        "Businesses and storefronts"
+      ]
     },
     {
       "id": "0c11aa366e25",
@@ -2803,7 +3065,11 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "0c11aa366e25f39da7bd6b327c3084f473a2f84f4f89f54d54d5dc17b6fbac0c"
+      "sha256": "0c11aa366e25f39da7bd6b327c3084f473a2f84f4f89f54d54d5dc17b6fbac0c",
+      "groups": [
+        "Businesses and storefronts",
+        "Town square and courthouse"
+      ]
     },
     {
       "id": "89ee741fe923",
@@ -2835,7 +3101,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "89ee741fe9237496d9a63776973fe72f3080c85c07e92f6916ba150ef673d8f7"
+      "sha256": "89ee741fe9237496d9a63776973fe72f3080c85c07e92f6916ba150ef673d8f7",
+      "groups": [
+        "Homes and families"
+      ]
     },
     {
       "id": "15229d72a567",
@@ -2870,7 +3139,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "15229d72a5671ea92d9489ec712e3db1aa864060b0bcb70fbb13defe67b43731"
+      "sha256": "15229d72a5671ea92d9489ec712e3db1aa864060b0bcb70fbb13defe67b43731",
+      "groups": [
+        "Cotton, mills, and products"
+      ]
     },
     {
       "id": "00a363b7ac9d",
@@ -2905,7 +3177,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "00a363b7ac9d8ef2c536506591b6580381c95f69308c97effb9ccf84b59c3894"
+      "sha256": "00a363b7ac9d8ef2c536506591b6580381c95f69308c97effb9ccf84b59c3894",
+      "groups": [
+        "Cotton, mills, and products"
+      ]
     },
     {
       "id": "bc60a5801185",
@@ -2940,7 +3215,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "bc60a58011851a38fa7bd9ae944a097b3b199fc39ef4accd4e6bcc9b43291575"
+      "sha256": "bc60a58011851a38fa7bd9ae944a097b3b199fc39ef4accd4e6bcc9b43291575",
+      "groups": [
+        "Cotton, mills, and products"
+      ]
     },
     {
       "id": "f73a9eb0a40a",
@@ -2975,7 +3253,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "f73a9eb0a40a5b8f6f5d07826df9701a9e5a58ab6bb0a919c25afe844449923f"
+      "sha256": "f73a9eb0a40a5b8f6f5d07826df9701a9e5a58ab6bb0a919c25afe844449923f",
+      "groups": [
+        "Cotton, mills, and products"
+      ]
     },
     {
       "id": "c66207767a31",
@@ -3010,7 +3291,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "c66207767a314e1bcd5fdf250d835e17ddbe9415d6dd162e53a201a470bcfa3c"
+      "sha256": "c66207767a314e1bcd5fdf250d835e17ddbe9415d6dd162e53a201a470bcfa3c",
+      "groups": [
+        "Cotton, mills, and products"
+      ]
     },
     {
       "id": "0b30bc947624",
@@ -3045,7 +3329,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "0b30bc947624b56c8f8fa14ba1f23206990cc0dbb67442c0fb6f660005741b64"
+      "sha256": "0b30bc947624b56c8f8fa14ba1f23206990cc0dbb67442c0fb6f660005741b64",
+      "groups": [
+        "Town square and courthouse"
+      ]
     },
     {
       "id": "02bbfce22bea",
@@ -3082,7 +3369,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "02bbfce22bea8e7acd462b2a4c28089956602d411d80b7734c817981f80ec40d"
+      "sha256": "02bbfce22bea8e7acd462b2a4c28089956602d411d80b7734c817981f80ec40d",
+      "groups": [
+        "Town square and courthouse"
+      ]
     },
     {
       "id": "b4c7c75aa253",
@@ -3114,7 +3404,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "b4c7c75aa2535a75a352d85e94b18a7ad306c2648cb7a01cb9ff251ae0825738"
+      "sha256": "b4c7c75aa2535a75a352d85e94b18a7ad306c2648cb7a01cb9ff251ae0825738",
+      "groups": [
+        "Town square and courthouse"
+      ]
     },
     {
       "id": "9342d0d1a62b",
@@ -3146,7 +3439,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "9342d0d1a62b4b715d37c94986c8501c0174b297e087d82a2f5970366df291af"
+      "sha256": "9342d0d1a62b4b715d37c94986c8501c0174b297e087d82a2f5970366df291af",
+      "groups": [
+        "Homes and families"
+      ]
     },
     {
       "id": "93d7e4eda396",
@@ -3178,7 +3474,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "93d7e4eda396bde537f9b20fce9e38eb14f60928a517b51153b3455ad8c60ef7"
+      "sha256": "93d7e4eda396bde537f9b20fce9e38eb14f60928a517b51153b3455ad8c60ef7",
+      "groups": [
+        "Businesses and storefronts"
+      ]
     },
     {
       "id": "72fe6e0c7a7b",
@@ -3210,7 +3509,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "72fe6e0c7a7bb2b52f3d6cafe06bb21daf08da39b08f80de9a81fd986deb108a"
+      "sha256": "72fe6e0c7a7bb2b52f3d6cafe06bb21daf08da39b08f80de9a81fd986deb108a",
+      "groups": [
+        "Homes and families"
+      ]
     },
     {
       "id": "16a87a9d8756",
@@ -3242,7 +3544,11 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "16a87a9d8756fc7ac48777746033ffc2d3f2fec0f8470ccda51e5d2fe662a36a"
+      "sha256": "16a87a9d8756fc7ac48777746033ffc2d3f2fec0f8470ccda51e5d2fe662a36a",
+      "groups": [
+        "Homes and families",
+        "Later town views"
+      ]
     },
     {
       "id": "b1813d341098",
@@ -3274,7 +3580,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "b1813d341098d72e37fdbf278b2f33be55a72822d8aaeceb3072daf989519739"
+      "sha256": "b1813d341098d72e37fdbf278b2f33be55a72822d8aaeceb3072daf989519739",
+      "groups": [
+        "Homes and families"
+      ]
     },
     {
       "id": "5e2763ca1d9e",
@@ -3306,7 +3615,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "5e2763ca1d9e934b64511a1be046c1446d2ac7b8ff67d9241ac534b3645748a0"
+      "sha256": "5e2763ca1d9e934b64511a1be046c1446d2ac7b8ff67d9241ac534b3645748a0",
+      "groups": [
+        "Businesses and storefronts"
+      ]
     },
     {
       "id": "2659e714e440",
@@ -3338,7 +3650,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "2659e714e440719db57e6fbccfeb54f3d83853ea50a1cd991802e12182635255"
+      "sha256": "2659e714e440719db57e6fbccfeb54f3d83853ea50a1cd991802e12182635255",
+      "groups": [
+        "Town square and courthouse"
+      ]
     },
     {
       "id": "451fed9850c3",
@@ -3370,7 +3685,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "451fed9850c3654511a879464f4b8e0b332889aad6c4a9e8bc8085bf2295dcbe"
+      "sha256": "451fed9850c3654511a879464f4b8e0b332889aad6c4a9e8bc8085bf2295dcbe",
+      "groups": [
+        "Businesses and storefronts"
+      ]
     },
     {
       "id": "c1861353c85a",
@@ -3402,7 +3720,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "c1861353c85a9a3a0773e8e8feaad50dcc1241c4ce3f8fbc302244cc6d3fa04a"
+      "sha256": "c1861353c85a9a3a0773e8e8feaad50dcc1241c4ce3f8fbc302244cc6d3fa04a",
+      "groups": [
+        "Businesses and storefronts"
+      ]
     },
     {
       "id": "c69a3c724abb",
@@ -3434,7 +3755,11 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "c69a3c724abbe6676fb3b30d5f5ebbfc998dcc58ddaf3e147b98f4dabd856adf"
+      "sha256": "c69a3c724abbe6676fb3b30d5f5ebbfc998dcc58ddaf3e147b98f4dabd856adf",
+      "groups": [
+        "Maps and documents",
+        "Town square and courthouse"
+      ]
     },
     {
       "id": "112dd7140354",
@@ -3469,7 +3794,11 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "112dd7140354f28b32c84b6d5e28a736c4a6e966e6be84cc71752ec09aeaa4b4"
+      "sha256": "112dd7140354f28b32c84b6d5e28a736c4a6e966e6be84cc71752ec09aeaa4b4",
+      "groups": [
+        "Cotton, mills, and products",
+        "Businesses and storefronts"
+      ]
     },
     {
       "id": "6b0963463900",
@@ -3501,7 +3830,11 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "6b0963463900d4198cc6324369cf9f5ba83938d7ed84772fb82fcb1bb6165ed0"
+      "sha256": "6b0963463900d4198cc6324369cf9f5ba83938d7ed84772fb82fcb1bb6165ed0",
+      "groups": [
+        "Businesses and storefronts",
+        "Later town views"
+      ]
     },
     {
       "id": "73d466e2b4ab",
@@ -3533,7 +3866,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "73d466e2b4ab1785b6204b386d0085c76a896829e82ca49764f319be101e6851"
+      "sha256": "73d466e2b4ab1785b6204b386d0085c76a896829e82ca49764f319be101e6851",
+      "groups": [
+        "Businesses and storefronts"
+      ]
     },
     {
       "id": "1e3e859c6724",
@@ -3565,7 +3901,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "1e3e859c6724fbafef1b45bccb1969b8f9713654719ba3b3cfd49ecccfda6d97"
+      "sha256": "1e3e859c6724fbafef1b45bccb1969b8f9713654719ba3b3cfd49ecccfda6d97",
+      "groups": [
+        "Homes and families"
+      ]
     },
     {
       "id": "bbb694797451",
@@ -3600,7 +3939,11 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "bbb6947974518a0bb376a6f7f5518d8000bfcd3203b28c2457b02b3565d74cf0"
+      "sha256": "bbb6947974518a0bb376a6f7f5518d8000bfcd3203b28c2457b02b3565d74cf0",
+      "groups": [
+        "Cotton, mills, and products",
+        "Businesses and storefronts"
+      ]
     },
     {
       "id": "ed65ac467129",
@@ -3632,7 +3975,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "ed65ac46712985742c92f676626e35db88b26486ae092ea3f91d09feaa42027a"
+      "sha256": "ed65ac46712985742c92f676626e35db88b26486ae092ea3f91d09feaa42027a",
+      "groups": [
+        "Businesses and storefronts"
+      ]
     },
     {
       "id": "393d9bb828b1",
@@ -3664,7 +4010,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "393d9bb828b197608cbc280ce2c3547dbf018006700cd077d0c7bfc39e9593c1"
+      "sha256": "393d9bb828b197608cbc280ce2c3547dbf018006700cd077d0c7bfc39e9593c1",
+      "groups": [
+        "Homes and families"
+      ]
     },
     {
       "id": "91c679c7b92d",
@@ -3704,7 +4053,11 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "91c679c7b92dddc99ff0758e7e36cae8ce4c874dcab0ae7b32b59ed07f7809c9"
+      "sha256": "91c679c7b92dddc99ff0758e7e36cae8ce4c874dcab0ae7b32b59ed07f7809c9",
+      "groups": [
+        "Businesses and storefronts",
+        "Town square and courthouse"
+      ]
     },
     {
       "id": "adf10e280a92",
@@ -3739,7 +4092,11 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "adf10e280a92988cea0192126e6dd7c28fc903fd3fc128ba99b6fa0b7373283a"
+      "sha256": "adf10e280a92988cea0192126e6dd7c28fc903fd3fc128ba99b6fa0b7373283a",
+      "groups": [
+        "Businesses and storefronts",
+        "Town square and courthouse"
+      ]
     },
     {
       "id": "f7b3f5c7ac95",
@@ -3771,7 +4128,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "f7b3f5c7ac95eac655fec138229da71cb35e45fb4b9057a51d4a8e3ec9d5f515"
+      "sha256": "f7b3f5c7ac95eac655fec138229da71cb35e45fb4b9057a51d4a8e3ec9d5f515",
+      "groups": [
+        "Businesses and storefronts"
+      ]
     },
     {
       "id": "caec4756548d",
@@ -3803,7 +4163,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "caec4756548d12569cef0bc11b109b5d81f7c5774bba41de40df4e7fc2e4b85c"
+      "sha256": "caec4756548d12569cef0bc11b109b5d81f7c5774bba41de40df4e7fc2e4b85c",
+      "groups": [
+        "Homes and families"
+      ]
     },
     {
       "id": "7ffe4807fbbb",
@@ -3838,7 +4201,11 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "7ffe4807fbbb2db7b265bed1c6816879fa3cc9b9837acea0380e86c218cdfee7"
+      "sha256": "7ffe4807fbbb2db7b265bed1c6816879fa3cc9b9837acea0380e86c218cdfee7",
+      "groups": [
+        "Businesses and storefronts",
+        "Town square and courthouse"
+      ]
     },
     {
       "id": "511ba914feb6",
@@ -3870,7 +4237,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "511ba914feb6b32ea7ba4cb895c5a2f3a370423492a8cecf689cdd12a6f4e4e1"
+      "sha256": "511ba914feb6b32ea7ba4cb895c5a2f3a370423492a8cecf689cdd12a6f4e4e1",
+      "groups": [
+        "Homes and families"
+      ]
     },
     {
       "id": "55310733967d",
@@ -3902,7 +4272,11 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "55310733967dcaa2f5dd58813d60a101115c74599732ade6e5d362ce49b41d16"
+      "sha256": "55310733967dcaa2f5dd58813d60a101115c74599732ade6e5d362ce49b41d16",
+      "groups": [
+        "Businesses and storefronts",
+        "Later town views"
+      ]
     },
     {
       "id": "8e77781ed58e",
@@ -3937,7 +4311,11 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "8e77781ed58e12923385d7593d06fb556fea4a1f8fd98777acbbd0452086bf62"
+      "sha256": "8e77781ed58e12923385d7593d06fb556fea4a1f8fd98777acbbd0452086bf62",
+      "groups": [
+        "Businesses and storefronts",
+        "Town square and courthouse"
+      ]
     },
     {
       "id": "9c4611b9dd1b",
@@ -3972,7 +4350,11 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "9c4611b9dd1badaa07dc799dbfe08a461d49ce40cb7b0a24c692b9ffdd992cd1"
+      "sha256": "9c4611b9dd1badaa07dc799dbfe08a461d49ce40cb7b0a24c692b9ffdd992cd1",
+      "groups": [
+        "Businesses and storefronts",
+        "Town square and courthouse"
+      ]
     },
     {
       "id": "4445f40f15f5",
@@ -4004,7 +4386,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "4445f40f15f50b108053d8bfb8c13378e3db62b2cffd58e42e8f9ad7c1004f35"
+      "sha256": "4445f40f15f50b108053d8bfb8c13378e3db62b2cffd58e42e8f9ad7c1004f35",
+      "groups": [
+        "Town square and courthouse"
+      ]
     },
     {
       "id": "90a2f4dd6a54",
@@ -4036,7 +4421,11 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "90a2f4dd6a54fd8406cb9bde3c54e12a3aed765c32bc99dee67ed9b6180971bc"
+      "sha256": "90a2f4dd6a54fd8406cb9bde3c54e12a3aed765c32bc99dee67ed9b6180971bc",
+      "groups": [
+        "Businesses and storefronts",
+        "Later town views"
+      ]
     },
     {
       "id": "7ca11a4c1597",
@@ -4070,7 +4459,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "7ca11a4c1597e50a3c1c85a04637a7db1b99bdd1bb91c3cd282036cff99eba48"
+      "sha256": "7ca11a4c1597e50a3c1c85a04637a7db1b99bdd1bb91c3cd282036cff99eba48",
+      "groups": [
+        "Parade and events"
+      ]
     },
     {
       "id": "d0b051be89de",
@@ -4105,7 +4497,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "d0b051be89de224edace64a06d4e2ffe38aad691cb5c842de78bbf878ec48a4a"
+      "sha256": "d0b051be89de224edace64a06d4e2ffe38aad691cb5c842de78bbf878ec48a4a",
+      "groups": [
+        "Town square and courthouse"
+      ]
     },
     {
       "id": "cf8acd625083",
@@ -4137,7 +4532,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "cf8acd625083fec09803fb76e40d71e54b2f7c23510aa251eaa228ca4ba8ff45"
+      "sha256": "cf8acd625083fec09803fb76e40d71e54b2f7c23510aa251eaa228ca4ba8ff45",
+      "groups": [
+        "Businesses and storefronts"
+      ]
     },
     {
       "id": "86df875b662d",
@@ -4169,7 +4567,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "86df875b662d6b545a8992ab6814f5a014737e6b748908158c74856db269666f"
+      "sha256": "86df875b662d6b545a8992ab6814f5a014737e6b748908158c74856db269666f",
+      "groups": [
+        "Town square and courthouse"
+      ]
     },
     {
       "id": "bc71f51059f9",
@@ -4201,7 +4602,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "bc71f51059f9fc685d45154509ffb89ae84aaa59ccd8258016a001969b32a7a9"
+      "sha256": "bc71f51059f9fc685d45154509ffb89ae84aaa59ccd8258016a001969b32a7a9",
+      "groups": [
+        "Town square and courthouse"
+      ]
     },
     {
       "id": "a72c641a70a1",
@@ -4236,7 +4640,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "a72c641a70a162f5eb922a8ee1504c9f2df3949f4e2145c96bc94f0368b791e7"
+      "sha256": "a72c641a70a162f5eb922a8ee1504c9f2df3949f4e2145c96bc94f0368b791e7",
+      "groups": [
+        "Cotton, mills, and products"
+      ]
     },
     {
       "id": "a0a98424ac03",
@@ -4268,7 +4675,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "a0a98424ac031f72e7edf99a5feeed56c38aa2c6097b14407e49540c641f78ad"
+      "sha256": "a0a98424ac031f72e7edf99a5feeed56c38aa2c6097b14407e49540c641f78ad",
+      "groups": [
+        "Businesses and storefronts"
+      ]
     },
     {
       "id": "f3943521e6b7",
@@ -4300,7 +4710,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "f3943521e6b79759d717ba4aadc9add3cff7987f8db445a72994a9e7856cf8c7"
+      "sha256": "f3943521e6b79759d717ba4aadc9add3cff7987f8db445a72994a9e7856cf8c7",
+      "groups": [
+        "Businesses and storefronts"
+      ]
     },
     {
       "id": "b2efe43b3fe5",
@@ -4332,7 +4745,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "b2efe43b3fe58aa52946c276d877037c33a2be97f6550c3ba0644203092582c5"
+      "sha256": "b2efe43b3fe58aa52946c276d877037c33a2be97f6550c3ba0644203092582c5",
+      "groups": [
+        "Businesses and storefronts"
+      ]
     },
     {
       "id": "9e6b663392b9",
@@ -4370,7 +4786,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "9e6b663392b9a992ee2c260bcca2a8feab8562925f8403d4fc0fdbfb71cb4845"
+      "sha256": "9e6b663392b9a992ee2c260bcca2a8feab8562925f8403d4fc0fdbfb71cb4845",
+      "groups": [
+        "Town square and courthouse"
+      ]
     },
     {
       "id": "a5a26cbd4c31",
@@ -4402,7 +4821,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "a5a26cbd4c31c273207fe9a96832868fcefd695000346bd15f63236e9db202e5"
+      "sha256": "a5a26cbd4c31c273207fe9a96832868fcefd695000346bd15f63236e9db202e5",
+      "groups": [
+        "Cotton, mills, and products"
+      ]
     },
     {
       "id": "5a738e6ba14f",
@@ -4434,7 +4856,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "5a738e6ba14f3989fd33124ed77bbf610bba4e6aa0381dae130b4593623df21b"
+      "sha256": "5a738e6ba14f3989fd33124ed77bbf610bba4e6aa0381dae130b4593623df21b",
+      "groups": [
+        "Businesses and storefronts"
+      ]
     },
     {
       "id": "43616016d09f",
@@ -4466,7 +4891,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "43616016d09f8265a8ae109538af027114b1ac4561479998542d9a89861f10c4"
+      "sha256": "43616016d09f8265a8ae109538af027114b1ac4561479998542d9a89861f10c4",
+      "groups": [
+        "Town square and courthouse"
+      ]
     },
     {
       "id": "1b98cd92db2e",
@@ -4503,7 +4931,11 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "1b98cd92db2e4aee0c8a5aa32a8d20064d4dad45561096ebd72a0f4ec806d004"
+      "sha256": "1b98cd92db2e4aee0c8a5aa32a8d20064d4dad45561096ebd72a0f4ec806d004",
+      "groups": [
+        "Cotton, mills, and products",
+        "Businesses and storefronts"
+      ]
     },
     {
       "id": "12c806b27685",
@@ -4535,7 +4967,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "12c806b27685b35a1e8270b4680f9d010d3be11a6b74451374b7e75d5578ef39"
+      "sha256": "12c806b27685b35a1e8270b4680f9d010d3be11a6b74451374b7e75d5578ef39",
+      "groups": [
+        "Town square and courthouse"
+      ]
     },
     {
       "id": "c8de82cd3d06",
@@ -4567,7 +5002,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "c8de82cd3d0673ee661d8eb520a0f7efa32602d23a8993128721a04c79950e63"
+      "sha256": "c8de82cd3d0673ee661d8eb520a0f7efa32602d23a8993128721a04c79950e63",
+      "groups": [
+        "Town square and courthouse"
+      ]
     },
     {
       "id": "e19c4e6b20c6",
@@ -4601,7 +5039,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "e19c4e6b20c636ae1bcd5db34a6e936dc4d0ba8e929d72c7df6617ffeb675613"
+      "sha256": "e19c4e6b20c636ae1bcd5db34a6e936dc4d0ba8e929d72c7df6617ffeb675613",
+      "groups": [
+        "Maps and documents"
+      ]
     },
     {
       "id": "2d9fafb2b06f",
@@ -4635,7 +5076,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "2d9fafb2b06f3905036f69b6120f6d81aa94121f96cd8041bc16d930b4ee2862"
+      "sha256": "2d9fafb2b06f3905036f69b6120f6d81aa94121f96cd8041bc16d930b4ee2862",
+      "groups": [
+        "Maps and documents"
+      ]
     },
     {
       "id": "0d202e726fec",
@@ -4672,7 +5116,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "0d202e726fec8dbd9af802607411cd131c5fbf716439bd08310cc28544917c8c"
+      "sha256": "0d202e726fec8dbd9af802607411cd131c5fbf716439bd08310cc28544917c8c",
+      "groups": [
+        "Town square and courthouse"
+      ]
     },
     {
       "id": "01908df25c34",
@@ -4704,7 +5151,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "01908df25c34871264a3b14bc0fe6a3bef08ce3ebf240f67e98a9bb1ee06da96"
+      "sha256": "01908df25c34871264a3b14bc0fe6a3bef08ce3ebf240f67e98a9bb1ee06da96",
+      "groups": [
+        "Town square and courthouse"
+      ]
     },
     {
       "id": "2e6af70a8153",
@@ -4739,7 +5189,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "2e6af70a81534d420651cd8a31a34343067ce00df33d03e3488f325ad0442da0"
+      "sha256": "2e6af70a81534d420651cd8a31a34343067ce00df33d03e3488f325ad0442da0",
+      "groups": [
+        "Cotton, mills, and products"
+      ]
     },
     {
       "id": "15864a8d75a0",
@@ -4774,7 +5227,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "15864a8d75a081b0faa5f29ab6bb93d82f73d13ad21b4bf4c2eb774a0a0bb1b8"
+      "sha256": "15864a8d75a081b0faa5f29ab6bb93d82f73d13ad21b4bf4c2eb774a0a0bb1b8",
+      "groups": [
+        "Cotton, mills, and products"
+      ]
     },
     {
       "id": "a03514ae9ef4",
@@ -4806,7 +5262,11 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "a03514ae9ef4d3ea7b9aedcc30abe634cc6bf8c54c1dcfa54385c63358806b7f"
+      "sha256": "a03514ae9ef4d3ea7b9aedcc30abe634cc6bf8c54c1dcfa54385c63358806b7f",
+      "groups": [
+        "Businesses and storefronts",
+        "Later town views"
+      ]
     },
     {
       "id": "5118c5ba3ddf",
@@ -4843,7 +5303,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "5118c5ba3ddfedd6f30769229370e29346535caf19b760e3adfaf8755195f3e6"
+      "sha256": "5118c5ba3ddfedd6f30769229370e29346535caf19b760e3adfaf8755195f3e6",
+      "groups": [
+        "Parade and events"
+      ]
     },
     {
       "id": "322be0ed79dc",
@@ -4883,7 +5346,11 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "322be0ed79dc9affcc5eedf84e608d7ba9c791d69dec421a24eb1259f348bc15"
+      "sha256": "322be0ed79dc9affcc5eedf84e608d7ba9c791d69dec421a24eb1259f348bc15",
+      "groups": [
+        "Businesses and storefronts",
+        "Town square and courthouse"
+      ]
     },
     {
       "id": "1788ff616f1b",
@@ -4915,7 +5382,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "1788ff616f1b723d8a44ea6b87d96c3f1356bbbf5c9feefe383c03457464090f"
+      "sha256": "1788ff616f1b723d8a44ea6b87d96c3f1356bbbf5c9feefe383c03457464090f",
+      "groups": [
+        "Town square and courthouse"
+      ]
     },
     {
       "id": "b16abac51f88",
@@ -4952,7 +5422,11 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "b16abac51f8899dcdce05644108dd89b5efec095932f4ef1c325746c5b19f893"
+      "sha256": "b16abac51f8899dcdce05644108dd89b5efec095932f4ef1c325746c5b19f893",
+      "groups": [
+        "Businesses and storefronts",
+        "Town square and courthouse"
+      ]
     },
     {
       "id": "ac7d8210ebd5",
@@ -4990,7 +5464,11 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "ac7d8210ebd50a9b1390fa8e7a2d74e9a00b84170757120ca519aa934163c35c"
+      "sha256": "ac7d8210ebd50a9b1390fa8e7a2d74e9a00b84170757120ca519aa934163c35c",
+      "groups": [
+        "Town square and courthouse",
+        "Later town views"
+      ]
     },
     {
       "id": "308617716a94",
@@ -5022,7 +5500,11 @@
       "copyright": "SCOTT EVANS2011   www.scottevans.com",
       "description": "",
       "gps": null,
-      "sha256": "308617716a9439cfad0e63b6ab599208eec195831223a32d732c8739540428ca"
+      "sha256": "308617716a9439cfad0e63b6ab599208eec195831223a32d732c8739540428ca",
+      "groups": [
+        "Parade and events",
+        "Later town views"
+      ]
     },
     {
       "id": "02497710698c",
@@ -5054,7 +5536,11 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "02497710698ca0cfe30658792c394d18ff61d3bb658179166330ba5007f3f2c2"
+      "sha256": "02497710698ca0cfe30658792c394d18ff61d3bb658179166330ba5007f3f2c2",
+      "groups": [
+        "Parade and events",
+        "Later town views"
+      ]
     },
     {
       "id": "697063e27372",
@@ -5091,7 +5577,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "697063e27372426f5795ddc98ee575f8766bbba62d7fcd111f4407f198552df9"
+      "sha256": "697063e27372426f5795ddc98ee575f8766bbba62d7fcd111f4407f198552df9",
+      "groups": [
+        "Homes and families"
+      ]
     },
     {
       "id": "6a922c7be46d",
@@ -5128,7 +5617,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "6a922c7be46d3b325233dd967089b33ac5407bd6efe49b44c2dee0163a72bdc3"
+      "sha256": "6a922c7be46d3b325233dd967089b33ac5407bd6efe49b44c2dee0163a72bdc3",
+      "groups": [
+        "Homes and families"
+      ]
     },
     {
       "id": "5e1fb46d788a",
@@ -5160,7 +5652,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "5e1fb46d788a96175290c79b4ab897e18e8cca5a1f58feb981764948639c712a"
+      "sha256": "5e1fb46d788a96175290c79b4ab897e18e8cca5a1f58feb981764948639c712a",
+      "groups": [
+        "Homes and families"
+      ]
     },
     {
       "id": "c6387ec11c21",
@@ -5195,7 +5690,11 @@
       "copyright": "SCOTT EVANS2011   www.scottevans.com",
       "description": "",
       "gps": null,
-      "sha256": "c6387ec11c21b3b6ae93397cc884b51e99767f87ce70f54e42fecbdcb7e8cfae"
+      "sha256": "c6387ec11c21b3b6ae93397cc884b51e99767f87ce70f54e42fecbdcb7e8cfae",
+      "groups": [
+        "Town square and courthouse",
+        "Later town views"
+      ]
     },
     {
       "id": "2a8160ac273a",
@@ -5227,7 +5726,11 @@
       "copyright": "SCOTT EVANS2011   www.scottevans.com",
       "description": "",
       "gps": null,
-      "sha256": "2a8160ac273a0fccf033c6ad48dae844012c7025afb2914e1d665512e074461f"
+      "sha256": "2a8160ac273a0fccf033c6ad48dae844012c7025afb2914e1d665512e074461f",
+      "groups": [
+        "Town square and courthouse",
+        "Later town views"
+      ]
     },
     {
       "id": "a6943ef58d4f",
@@ -5259,7 +5762,10 @@
       "copyright": "SCOTT EVANS2011   www.scottevans.com",
       "description": "",
       "gps": null,
-      "sha256": "a6943ef58d4f38b8bd471d1b7ed9d69493980f5c545cc44d3282b3907953a82b"
+      "sha256": "a6943ef58d4f38b8bd471d1b7ed9d69493980f5c545cc44d3282b3907953a82b",
+      "groups": [
+        "Parade and events"
+      ]
     },
     {
       "id": "0d2a711462a4",
@@ -5291,7 +5797,10 @@
       "copyright": "SCOTT EVANS2011   www.scottevans.com",
       "description": "",
       "gps": null,
-      "sha256": "0d2a711462a4c95881c73675e9f941d822d3f4fba2bfb890a6eeab2f83aac75f"
+      "sha256": "0d2a711462a4c95881c73675e9f941d822d3f4fba2bfb890a6eeab2f83aac75f",
+      "groups": [
+        "Parade and events"
+      ]
     },
     {
       "id": "5c2ee732a119",
@@ -5323,7 +5832,10 @@
       "copyright": "SCOTT EVANS2011   www.scottevans.com",
       "description": "",
       "gps": null,
-      "sha256": "5c2ee732a1191dfdae7a25dfba48df4e62793b5ec85547c1eaa91cdf3545a629"
+      "sha256": "5c2ee732a1191dfdae7a25dfba48df4e62793b5ec85547c1eaa91cdf3545a629",
+      "groups": [
+        "Parade and events"
+      ]
     },
     {
       "id": "b0e8172762c7",
@@ -5355,7 +5867,10 @@
       "copyright": "SCOTT EVANS2011   www.scottevans.com",
       "description": "",
       "gps": null,
-      "sha256": "b0e8172762c74157fc3304b472c2f6aeef1f51ef569456596822fc5755c67548"
+      "sha256": "b0e8172762c74157fc3304b472c2f6aeef1f51ef569456596822fc5755c67548",
+      "groups": [
+        "Parade and events"
+      ]
     },
     {
       "id": "67d94f96c364",
@@ -5387,7 +5902,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "67d94f96c36403ee2e427c6eb5537a0ab6ea2f27d2fec272f409321c4435b7d2"
+      "sha256": "67d94f96c36403ee2e427c6eb5537a0ab6ea2f27d2fec272f409321c4435b7d2",
+      "groups": [
+        "Homes and families"
+      ]
     },
     {
       "id": "99fe1a6114ac",
@@ -5419,7 +5937,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "99fe1a6114ac3a90aedc5aa98a453935dc1af3bcf12d46c4cc7bd60fa063e34c"
+      "sha256": "99fe1a6114ac3a90aedc5aa98a453935dc1af3bcf12d46c4cc7bd60fa063e34c",
+      "groups": [
+        "Businesses and storefronts"
+      ]
     },
     {
       "id": "daec271bb7d6",
@@ -5451,7 +5972,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "daec271bb7d614d8b04f478c9650aa7af8692e558220f740913a2e6902c551ee"
+      "sha256": "daec271bb7d614d8b04f478c9650aa7af8692e558220f740913a2e6902c551ee",
+      "groups": [
+        "Homes and families"
+      ]
     },
     {
       "id": "71ddb865564d",
@@ -5483,7 +6007,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "71ddb865564d3884b55434eb755491ed8b72147dac8876c9d9baf6282a486bf9"
+      "sha256": "71ddb865564d3884b55434eb755491ed8b72147dac8876c9d9baf6282a486bf9",
+      "groups": [
+        "Homes and families"
+      ]
     },
     {
       "id": "80db982490a2",
@@ -5515,7 +6042,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "80db982490a2349df2d11b651e971228b9165eb638f29a58364781eb9966beb7"
+      "sha256": "80db982490a2349df2d11b651e971228b9165eb638f29a58364781eb9966beb7",
+      "groups": [
+        "Town square and courthouse"
+      ]
     },
     {
       "id": "e49b8f08d903",
@@ -5547,7 +6077,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "e49b8f08d903945edf3f4c8abdfdc91fbcd40d155591863ae12f1cbdd1e26f70"
+      "sha256": "e49b8f08d903945edf3f4c8abdfdc91fbcd40d155591863ae12f1cbdd1e26f70",
+      "groups": [
+        "Businesses and storefronts"
+      ]
     },
     {
       "id": "ad9d3d94b99c",
@@ -5579,7 +6112,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "ad9d3d94b99cdc30b7296ec993a34155140478f891ecc517eaef09b1c2625b11"
+      "sha256": "ad9d3d94b99cdc30b7296ec993a34155140478f891ecc517eaef09b1c2625b11",
+      "groups": [
+        "Businesses and storefronts"
+      ]
     },
     {
       "id": "f0120db235fa",
@@ -5616,7 +6152,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "f0120db235faf2741ef1801ed8502a55da35bccc4b4bcf6216ca8dfe353870aa"
+      "sha256": "f0120db235faf2741ef1801ed8502a55da35bccc4b4bcf6216ca8dfe353870aa",
+      "groups": [
+        "Businesses and storefronts"
+      ]
     },
     {
       "id": "a0f9214c32e2",
@@ -5651,7 +6190,11 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "a0f9214c32e23b2555f5a104a4cfe72b4c30f4856ed097439ba3c5bf95f07aec"
+      "sha256": "a0f9214c32e23b2555f5a104a4cfe72b4c30f4856ed097439ba3c5bf95f07aec",
+      "groups": [
+        "Businesses and storefronts",
+        "Town square and courthouse"
+      ]
     },
     {
       "id": "4575030a52f6",
@@ -5686,7 +6229,11 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "4575030a52f62e4ede64e3177efc372b60a693dcab568686c4147ea33f93613a"
+      "sha256": "4575030a52f62e4ede64e3177efc372b60a693dcab568686c4147ea33f93613a",
+      "groups": [
+        "Businesses and storefronts",
+        "Town square and courthouse"
+      ]
     },
     {
       "id": "6ab991bed11d",
@@ -5721,7 +6268,11 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "6ab991bed11da4080712e62c2f16294c6b254fbdbf90d9475f72f7b27322d946"
+      "sha256": "6ab991bed11da4080712e62c2f16294c6b254fbdbf90d9475f72f7b27322d946",
+      "groups": [
+        "Businesses and storefronts",
+        "Town square and courthouse"
+      ]
     },
     {
       "id": "46a5e48a009b",
@@ -5756,7 +6307,11 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "46a5e48a009b6fd010040d0c64517a30255ab574939ae353201553f6c9243cec"
+      "sha256": "46a5e48a009b6fd010040d0c64517a30255ab574939ae353201553f6c9243cec",
+      "groups": [
+        "Businesses and storefronts",
+        "Town square and courthouse"
+      ]
     },
     {
       "id": "d25c067b9a19",
@@ -5790,7 +6345,10 @@
       "copyright": "SCOTT EVANS2011   www.scottevans.com",
       "description": "",
       "gps": null,
-      "sha256": "d25c067b9a194b47461f12a0220ad483477d80317190b927961f4612a59f3a99"
+      "sha256": "d25c067b9a194b47461f12a0220ad483477d80317190b927961f4612a59f3a99",
+      "groups": [
+        "Town square and courthouse"
+      ]
     },
     {
       "id": "630fc7f4293a",
@@ -5822,7 +6380,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "630fc7f4293ab5b9114b3053c07d0658547501933b6beb2e142e5236261c60f9"
+      "sha256": "630fc7f4293ab5b9114b3053c07d0658547501933b6beb2e142e5236261c60f9",
+      "groups": [
+        "Cotton, mills, and products"
+      ]
     },
     {
       "id": "bd519142af1d",
@@ -5865,7 +6426,11 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "bd519142af1d82cee81fe73ffc7e943eba0de96cdb3b046f4a31d22b30a99b71"
+      "sha256": "bd519142af1d82cee81fe73ffc7e943eba0de96cdb3b046f4a31d22b30a99b71",
+      "groups": [
+        "Maps and documents",
+        "Cotton, mills, and products"
+      ]
     },
     {
       "id": "97620c9c3561",
@@ -5897,7 +6462,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "97620c9c3561cdfd5895275e484d8bfe1db78948005dd73c4566ae0a42efc8e9"
+      "sha256": "97620c9c3561cdfd5895275e484d8bfe1db78948005dd73c4566ae0a42efc8e9",
+      "groups": [
+        "Businesses and storefronts"
+      ]
     },
     {
       "id": "81beb71d2479",
@@ -5937,7 +6505,11 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "81beb71d2479de80d43b9f25426965d3430b5d8308b86bb556ab5c795cccad33"
+      "sha256": "81beb71d2479de80d43b9f25426965d3430b5d8308b86bb556ab5c795cccad33",
+      "groups": [
+        "Businesses and storefronts",
+        "Town square and courthouse"
+      ]
     },
     {
       "id": "6a0f72eb92c5",
@@ -5969,7 +6541,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "6a0f72eb92c58d37726ac434432c4e3a07408b7c94c2a9b499da744d6313cede"
+      "sha256": "6a0f72eb92c58d37726ac434432c4e3a07408b7c94c2a9b499da744d6313cede",
+      "groups": [
+        "Parade and events"
+      ]
     },
     {
       "id": "816284af3070",
@@ -6001,7 +6576,10 @@
       "copyright": "SCOTT EVANS2011   www.scottevans.com",
       "description": "",
       "gps": null,
-      "sha256": "816284af3070a719f9a61309ef30fa5a6fd9676b7f699512bf95d73ec5ad2a5b"
+      "sha256": "816284af3070a719f9a61309ef30fa5a6fd9676b7f699512bf95d73ec5ad2a5b",
+      "groups": [
+        "Businesses and storefronts"
+      ]
     },
     {
       "id": "fe9b557f61e8",
@@ -6033,7 +6611,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "fe9b557f61e800c79cba5c0b567dc309019c226f92ec58b5de6afd9376121306"
+      "sha256": "fe9b557f61e800c79cba5c0b567dc309019c226f92ec58b5de6afd9376121306",
+      "groups": [
+        "Businesses and storefronts"
+      ]
     },
     {
       "id": "cf6471938e7d",
@@ -6067,7 +6648,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "cf6471938e7dd6aa4897245831a9e84a55526591190377993820f49f21b57bfd"
+      "sha256": "cf6471938e7dd6aa4897245831a9e84a55526591190377993820f49f21b57bfd",
+      "groups": [
+        "Businesses and storefronts"
+      ]
     },
     {
       "id": "da990ec48de1",
@@ -6099,7 +6683,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "da990ec48de107fc9dcb520c69ed9ba768962814c5216903fbc959f4b469dbaf"
+      "sha256": "da990ec48de107fc9dcb520c69ed9ba768962814c5216903fbc959f4b469dbaf",
+      "groups": [
+        "Businesses and storefronts"
+      ]
     },
     {
       "id": "198dde0afec2",
@@ -6134,7 +6721,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "198dde0afec2d3f412985c94fe460eb1a1b1a00eafd3977646bc1df5956a485c"
+      "sha256": "198dde0afec2d3f412985c94fe460eb1a1b1a00eafd3977646bc1df5956a485c",
+      "groups": [
+        "Parade and events"
+      ]
     },
     {
       "id": "06ba3acad54d",
@@ -6166,7 +6756,11 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "06ba3acad54dc571224f69c717f06984deb77fd6106a85fc3eea9fb50a5466a4"
+      "sha256": "06ba3acad54dc571224f69c717f06984deb77fd6106a85fc3eea9fb50a5466a4",
+      "groups": [
+        "Parade and events",
+        "Homes and families"
+      ]
     },
     {
       "id": "686540e2ec78",
@@ -6198,7 +6792,10 @@
       "copyright": "SCOTT EVANS2011   www.scottevans.com",
       "description": "",
       "gps": null,
-      "sha256": "686540e2ec78e05db33e629475f52e2b8e05c8d5dd4310ec320f7adfe04e619c"
+      "sha256": "686540e2ec78e05db33e629475f52e2b8e05c8d5dd4310ec320f7adfe04e619c",
+      "groups": [
+        "Town square and courthouse"
+      ]
     },
     {
       "id": "6a3dffc14222",
@@ -6233,7 +6830,11 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "6a3dffc1422223ee05b12163b8f3583fdd8afe96cdc32ac149cd11ff37a91731"
+      "sha256": "6a3dffc1422223ee05b12163b8f3583fdd8afe96cdc32ac149cd11ff37a91731",
+      "groups": [
+        "Homes and families",
+        "Town square and courthouse"
+      ]
     },
     {
       "id": "a0b7f8cbc00a",
@@ -6268,7 +6869,11 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "a0b7f8cbc00ac94afa3ce6b061ba25fbd649cf5ee285360f00986df21bfed4cb"
+      "sha256": "a0b7f8cbc00ac94afa3ce6b061ba25fbd649cf5ee285360f00986df21bfed4cb",
+      "groups": [
+        "Homes and families",
+        "Town square and courthouse"
+      ]
     },
     {
       "id": "455866a53637",
@@ -6303,7 +6908,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "455866a5363758426ffea83979801838d49d0cd26bc90c2ebf92aa0af9fd3789"
+      "sha256": "455866a5363758426ffea83979801838d49d0cd26bc90c2ebf92aa0af9fd3789",
+      "groups": [
+        "Cotton, mills, and products"
+      ]
     },
     {
       "id": "b04814cb4556",
@@ -6340,7 +6948,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "b04814cb4556c4c2a2cb21aabd49e54be28c930856270dfd0fe9564c9aa8976e"
+      "sha256": "b04814cb4556c4c2a2cb21aabd49e54be28c930856270dfd0fe9564c9aa8976e",
+      "groups": [
+        "Cotton, mills, and products"
+      ]
     },
     {
       "id": "a9bff8891f72",
@@ -6375,7 +6986,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "a9bff8891f726aa1493a278deab9db6d06747806dee6db7fc4ba6fc413e3d34e"
+      "sha256": "a9bff8891f726aa1493a278deab9db6d06747806dee6db7fc4ba6fc413e3d34e",
+      "groups": [
+        "Cotton, mills, and products"
+      ]
     },
     {
       "id": "b023dc200831",
@@ -6407,7 +7021,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "b023dc20083155964dbbcf4a877edda7e3eea65ab522521cfddc19f4818588da"
+      "sha256": "b023dc20083155964dbbcf4a877edda7e3eea65ab522521cfddc19f4818588da",
+      "groups": [
+        "Businesses and storefronts"
+      ]
     },
     {
       "id": "a012496e99ef",
@@ -6444,7 +7061,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "a012496e99ef8a2320cc81eb0f487b27e3d4ef34244ee8efa2b14e1f9d48e57c"
+      "sha256": "a012496e99ef8a2320cc81eb0f487b27e3d4ef34244ee8efa2b14e1f9d48e57c",
+      "groups": [
+        "Businesses and storefronts"
+      ]
     },
     {
       "id": "69f93957f533",
@@ -6479,7 +7099,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "69f93957f5331d7dc4bf352de0480826820037123418d710ff59f826b5c5acce"
+      "sha256": "69f93957f5331d7dc4bf352de0480826820037123418d710ff59f826b5c5acce",
+      "groups": [
+        "Town square and courthouse"
+      ]
     },
     {
       "id": "229c4c35a3a1",
@@ -6511,7 +7134,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "229c4c35a3a1bfd2b2caa721f74bc463c2883d9ee844c414c77c4503505fad93"
+      "sha256": "229c4c35a3a1bfd2b2caa721f74bc463c2883d9ee844c414c77c4503505fad93",
+      "groups": [
+        "Homes and families"
+      ]
     },
     {
       "id": "1e1e8210a4c3",
@@ -6548,7 +7174,11 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "1e1e8210a4c339b6a250b7b11a4d01d95f60b30661840af545b7a73a004a6b0d"
+      "sha256": "1e1e8210a4c339b6a250b7b11a4d01d95f60b30661840af545b7a73a004a6b0d",
+      "groups": [
+        "Businesses and storefronts",
+        "Town square and courthouse"
+      ]
     },
     {
       "id": "c2762b280dc1",
@@ -6580,7 +7210,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "c2762b280dc1ad15c1ac2efb37a715fde3c35a0bd1ac013b840c677e771fff43"
+      "sha256": "c2762b280dc1ad15c1ac2efb37a715fde3c35a0bd1ac013b840c677e771fff43",
+      "groups": [
+        "Businesses and storefronts"
+      ]
     },
     {
       "id": "3c9cb9f434be",
@@ -6612,7 +7245,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "3c9cb9f434be204cbfd6c738fe78a5df68049e06e4843c8e80fca615955af6fb"
+      "sha256": "3c9cb9f434be204cbfd6c738fe78a5df68049e06e4843c8e80fca615955af6fb",
+      "groups": [
+        "Homes and families"
+      ]
     },
     {
       "id": "a0634dc030a9",
@@ -6644,7 +7280,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "a0634dc030a922fc6c9bd26bf48afcce33a24fcb2b3c6d231d903d136a4f46b1"
+      "sha256": "a0634dc030a922fc6c9bd26bf48afcce33a24fcb2b3c6d231d903d136a4f46b1",
+      "groups": [
+        "Homes and families"
+      ]
     },
     {
       "id": "e313457c4de7",
@@ -6676,7 +7315,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "e313457c4de70e75219740b4cc2976b043bab3d345a11225caf782a23808d98a"
+      "sha256": "e313457c4de70e75219740b4cc2976b043bab3d345a11225caf782a23808d98a",
+      "groups": [
+        "Homes and families"
+      ]
     },
     {
       "id": "c834ec50188b",
@@ -6713,7 +7355,11 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "c834ec50188bb684acc85f6710796338eaf7f5fc6d1c1da1ee0460ba854e3ee5"
+      "sha256": "c834ec50188bb684acc85f6710796338eaf7f5fc6d1c1da1ee0460ba854e3ee5",
+      "groups": [
+        "Businesses and storefronts",
+        "Town square and courthouse"
+      ]
     },
     {
       "id": "d47ee0bb1cbf",
@@ -6745,7 +7391,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "d47ee0bb1cbfd0c3d5d351f56e1b73c6c4805e449bee58238f70ba17142790eb"
+      "sha256": "d47ee0bb1cbfd0c3d5d351f56e1b73c6c4805e449bee58238f70ba17142790eb",
+      "groups": [
+        "Homes and families"
+      ]
     },
     {
       "id": "e67e9a3b887c",
@@ -6777,7 +7426,11 @@
       "copyright": "SCOTT EVANS2011   www.scottevans.com",
       "description": "",
       "gps": null,
-      "sha256": "e67e9a3b887cfe6f45a73a691b0344c468438ce2ac0442b38db143c805a0b04e"
+      "sha256": "e67e9a3b887cfe6f45a73a691b0344c468438ce2ac0442b38db143c805a0b04e",
+      "groups": [
+        "Town square and courthouse",
+        "Later town views"
+      ]
     },
     {
       "id": "2cf43ef4a78f",
@@ -6809,7 +7462,10 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "2cf43ef4a78f0001ee3c949f0b62a233c29cd263ebcd765873390c3b1585d2d6"
+      "sha256": "2cf43ef4a78f0001ee3c949f0b62a233c29cd263ebcd765873390c3b1585d2d6",
+      "groups": [
+        "Businesses and storefronts"
+      ]
     },
     {
       "id": "af22b28e849b",
@@ -6841,7 +7497,19 @@
       "copyright": "",
       "description": "",
       "gps": null,
-      "sha256": "af22b28e849b4246a9e0b29b2b315c2cf9c67b242f8aef6757c32ed7e0753ed8"
+      "sha256": "af22b28e849b4246a9e0b29b2b315c2cf9c67b242f8aef6757c32ed7e0753ed8",
+      "groups": [
+        "Homes and families"
+      ]
     }
+  ],
+  "groups": [
+    "Town square and courthouse",
+    "Homes and families",
+    "Businesses and storefronts",
+    "Parade and events",
+    "Cotton, mills, and products",
+    "Maps and documents",
+    "Later town views"
   ]
 }
