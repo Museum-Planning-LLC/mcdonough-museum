@@ -162,6 +162,7 @@ header{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;align-items:c
 .fbtn.on{background:var(--clay);border-color:var(--clay);color:#fff}
 .grid{flex:1;overflow-y:auto;display:grid;grid-auto-rows:max-content;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:16px;align-content:start;padding:2px}
 .plate{position:relative;border-radius:20px;overflow:hidden;aspect-ratio:4/3;text-align:left;border:1px solid var(--line);transition:transform .25s}
+a.plate{display:block;color:inherit}
 .plate:active{transform:scale(.98)}
 .frame{position:absolute;inset:0;background:#14110e}
 .frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
@@ -471,11 +472,13 @@ function pick(i, j, k) {
 
 let filter = "all";
 function renderArchive() {
-  $("#filters").innerHTML = FILTERS.map(([k, t]) => `<button class="fbtn ${k === filter ? "on" : ""}" data-filter="${k}">${t} (${k === "all" ? PLATES.length : PLATES.filter(p => p.cat === k).length})</button>`).join("");
+  const videoCard = filter === "all" || filter === "exhibits";
+  $("#filters").innerHTML = FILTERS.map(([k, t]) => `<button class="fbtn ${k === filter ? "on" : ""}" data-filter="${k}">${t} (${k === "all" ? PLATES.length + 1 : PLATES.filter(p => p.cat === k).length + (k === "exhibits" ? 1 : 0)})</button>`).join("");
   let list = PLATES.map((p, i) => ({p, i})).filter(({p}) => filter === "all" || p.cat === kCat(p));
   if (A.adaptive) list = list.sort((a, b) => score("pl:" + b.i) - score("pl:" + a.i) || a.i - b.i);
   const top = A.adaptive && list.length && score("pl:" + list[0].i) > 0 ? list[0].i : -1;
-  $("#grid").innerHTML = list.map(({p, i}) => `<button class="plate" data-open="${i}">${i === top ? "<span class=\"hotbadge\">Most viewed</span>" : ""}${photo(p)}<div class="cap glass"><span>${esc(p.date)}</span><b>${esc(p.title)}</b></div></button>`).join("");
+  $("#grid").innerHTML = list.map(({p, i}) => `<button class="plate" data-open="${i}">${i === top ? "<span class=\"hotbadge\">Most viewed</span>" : ""}${photo(p)}<div class="cap glass"><span>${esc(p.date)}</span><b>${esc(p.title)}</b></div></button>`).join("")
+    + (videoCard ? `<a class="plate" href="video/"><div class="frame"><img src="photos/polk/timeline.jpg" alt="The History of McDonough Georgia"></div><div class="cap glass"><span>Video</span><b>The History of McDonough Georgia</b></div></a>` : "");
 }
 function kCat(p) { return p.cat; }
 renderArchive();
