@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Timeline — C.O. Polk Interactive Museum</title>
+<meta name="description" content="A timeline history of McDonough, Georgia, from Ice Age hunters to the C.O. Polk Interactive Museum.">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../polk-logo.jpg" type="image/jpeg">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--pine:#0d1a14;--ink:#f6f0e4;--mute:rgba(246,240,228,.72);--clay:#d4673d;--glass:rgba(14,26,20,.44);--glass-hi:rgba(255,248,236,.10);--line:rgba(255,248,236,.2);--serif:"Playfair Display",Georgia,serif;--sans:"Work Sans",system-ui,-apple-system,Segoe UI,sans-serif}
+*{box-sizing:border-box;min-width:0;margin:0;padding:0}
+html,body{min-height:100%}
+body{background:var(--pine);color:var(--ink);font:17px/1.55 var(--sans)}
+button,a,input,select{font:inherit;color:inherit}
+button{background:none;border:0;cursor:pointer}
+a{text-decoration:none}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--clay);outline-offset:3px}
+.glass{background:var(--glass);-webkit-backdrop-filter:blur(20px) saturate(150%);backdrop-filter:blur(20px) saturate(150%);border:1px solid var(--line);border-radius:24px;box-shadow:0 24px 70px rgba(0,0,0,.38),inset 0 1px 0 rgba(255,255,255,.12)}
+h1,h2,h3{font-family:var(--serif);font-weight:800;line-height:1.05}
+header{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px clamp(16px,3vw,36px);background:rgba(13,26,20,.88);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:14px}
+.seal{width:56px;height:56px;border-radius:8px;object-fit:cover;display:block;box-shadow:0 6px 20px rgba(140,42,42,.45)}
+.brand b{display:block;font-family:var(--serif);font-size:20px;line-height:1.1}
+.brand span{font-size:13px;color:var(--mute)}
+.homechip{padding:10px 16px;border-radius:999px;font-size:14px}
+main{padding:28px clamp(16px,4vw,64px) 120px}
+.kicker{font-size:15px;font-weight:600;color:#f08a5d;margin-bottom:12px}
+h1{font-size:clamp(36px,5vw,64px);letter-spacing:-.02em}
+.lead{margin-top:12px;max-width:720px;color:var(--mute)}
+.eras{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 28px}
+.chip{padding:10px 16px;border-radius:999px;font-size:14px;color:var(--mute)}
+.era{margin:0 0 42px;scroll-margin-top:96px}
+.era h2{font-size:clamp(28px,3.4vw,42px);margin-bottom:10px}
+.era-lead{max-width:760px;color:var(--mute);margin-bottom:18px}
+.track{position:relative;display:flex;flex-direction:column;gap:14px;padding-left:22px}
+.track::before{content:"";position:absolute;left:6px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.event{position:relative;padding:18px 20px 20px}
+.event::before{content:"";position:absolute;left:-22px;top:26px;width:12px;height:12px;border-radius:50%;background:var(--clay);box-shadow:0 0 0 4px var(--pine)}
+.when{font-size:13px;font-weight:600;color:#f08a5d;margin-bottom:6px}
+.event h3{font-size:clamp(22px,2.2vw,30px);margin-bottom:8px}
+.event p{color:var(--ink);max-width:760px}
+.event a,.era-lead a,.lead a{color:#ffd0bc;text-decoration:underline;text-underline-offset:3px}
+footer{padding:0 clamp(16px,4vw,64px) 28px;font-size:12px;color:var(--mute)}
+footer a{text-decoration:underline;text-underline-offset:2px}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="../">
+    <img class="seal" src="../polk-logo.jpg" alt="C.O. Polk Interactive Museum" width="56" height="56">
+    <div><b>C.O. Polk</b><span>Interactive Museum · McDonough</span></div>
+  </a>
+  <a class="homechip glass" href="../">Home</a>
+</header>
+<main>
+  <div class="kicker">McDonough, Georgia</div>
+  <h1>Timeline</h1>
+  <p class="lead">McDonough’s story runs about 14,000 years, from Ice Age hunters on the Georgia Piedmont to a city of about 33,000 today. Six eras, oldest first.</p>
+  <nav class="eras" aria-label="Eras">
+    <a class="chip glass" href="#era-1">Era 1</a>
+    <a class="chip glass" href="#era-2">Era 2</a>
+    <a class="chip glass" href="#era-3">Era 3</a>
+    <a class="chip glass" href="#era-4">Era 4</a>
+    <a class="chip glass" href="#era-5">Era 5</a>
+    <a class="chip glass" href="#era-6">Era 6</a>
+  </nav>
+  <section class="era" id="era-1">
+    <h2>Era 1: Deep time and Native peoples (c. 12,000 BCE–1821)</h2>
+    <p class="era-lead">People lived on the land around McDonough for at least 12,000 years before the town existed. Archaeologists have recorded dozens of sites along Henry County’s creeks, and the town itself was laid out on the site of a well-known Indian trading post.</p>
+    <div class="track">
+      <article class="event glass">
+        <div class="when">c. 12,000–8000 BCE</div>
+        <h3>Ice Age hunters</h3>
+        <p>The first people in Georgia hunted with fluted stone spear points such as Clovis. A site on the upper Towaliga River, south of McDonough, holds several Paleoindian artifacts, which is rare in the Piedmont (<a href="https://archaeology.uga.edu/node/9122">UGA report</a>).</p>
+      </article>
+      <article class="event glass">
+        <div class="when">c. 8000–1000 BCE</div>
+        <h3>Archaic foragers</h3>
+        <p>As the climate warmed, people hunted deer, gathered nuts and made soapstone bowls. Middle and Late Archaic camps have been found along Shoal Creek, Walnut Creek and Indian Creek in Henry County (<a href="https://www.dot.ga.gov/InvestSmart/Environment/CulturalResources/Pages/Archaeology-tab.html">GDOT</a>; <a href="https://archaeology.uga.edu/node/9058">UGA</a>).</p>
+      </article>
+      <article class="event glass">
+        <div class="when">c. 1000 BCE–1000 CE</div>
+        <h3>Woodland villages and pottery</h3>
+        <p>People began making stamped pottery, farming small gardens and building the first burial mounds. Middle and Late Woodland villages stood at the headwaters of the Flint River in western Henry County (<a href="https://archaeology.uga.edu/gasf/report/4920">UGA</a>).</p>
+      </article>
+      <article class="event glass">
+        <div class="when">c. 900–1600 CE</div>
+        <h3>Mississippian chiefdoms</h3>
+        <p>Corn farming supported large towns and temple mounds, the nearest at Ocmulgee near Macon. Early Mississippian homesteads have been excavated in Henry County.</p>
+      </article>
+      <article class="event glass">
+        <div class="when">1540</div>
+        <h3>Spanish contact</h3>
+        <p>Hernando de Soto’s expedition crossed Georgia, the point archaeologists use to end the prehistoric period. European diseases soon devastated Native communities.</p>
+      </article>
+      <article class="event glass">
+        <div class="when">1690</div>
+        <h3>The “Creeks” get their name</h3>
+        <p>English traders built a post on Ochese Creek (the Ocmulgee River). Muscogee towns moved nearby, and the English began calling them Creeks (<a href="https://www.nps.gov/ocmu/learn/historyculture/the-muscogee-nation.htm">NPS</a>).</p>
+      </article>
+      <article class="event glass">
+        <div class="when">1715</div>
+        <h3>Towns move west</h3>
+        <p>After the Yamasee War, the Ocmulgee towns withdrew to the Chattahoochee River and became known as the Lower Creeks. The McDonough area became hunting ground crossed by trading paths.</p>
+      </article>
+      <article class="event glass">
+        <div class="when">1774</div>
+        <h3>Bartram’s journey</h3>
+        <p>Naturalist William Bartram followed the Lower Creek Trading Path through middle Georgia and described the land and its people (<a href="https://www.nps.gov/ocmu/learn/historyculture/people.htm">NPS</a>).</p>
+      </article>
+      <article class="event glass">
+        <div class="when">1790–1805</div>
+        <h3>Land east of the Ocmulgee ceded</h3>
+        <p>Under pressure from Georgia, the Muscogee gave up lands east of the Ocmulgee in three treaties (<a href="https://www.georgiaencyclopedia.org/articles/history-archaeology/muscogee-creek-indians/">New Georgia Encyclopedia</a>). The old trading path became the Federal Road.</p>
+      </article>
+      <article class="event glass">
+        <div class="when">January 8, 1821</div>
+        <h3>First Treaty of Indian Springs</h3>
+        <p>Muscogee leaders led by William McIntosh ceded the land between the Ocmulgee and Flint rivers, including present-day McDonough (<a href="https://encyclopediaofalabama.org/article/treaty-of-indian-springs-1821/">Encyclopedia of Alabama</a>). The Creek National Council then made further land sales punishable by death.</p>
+      </article>
+    </div>
+  </section>
+  <section class="era" id="era-2">
+    <h2>Era 2: Founding and the cotton town (1821–1860)</h2>
+    <p class="era-lead">McDonough was planned by the state on former Muscogee land and grew into a cotton market town worked largely by enslaved people. Its fortunes turned in 1846, when the railroad went to Hampton instead.</p>
+    <div class="track">
+      <article class="event glass">
+        <div class="when">May 15, 1821</div>
+        <h3>Henry County created</h3>
+        <p>The Georgia Land Lottery Act of 1821 created Henry County, named for Patrick Henry. It first stretched from Indian Springs north to the Chattahoochee River; Newton, DeKalb, Butts, Spalding and Clayton were later carved from it (<a href="https://www.georgiaencyclopedia.org/articles/counties-cities-neighborhoods/henry-county/">New Georgia Encyclopedia</a>).</p>
+      </article>
+      <article class="event glass">
+        <div class="when">1821–1822</div>
+        <h3>Land lottery settlers</h3>
+        <p>Land lots were handed out by lottery to white Georgians. A first Methodist congregation formed in 1822 (<a href="https://www.georgiaencyclopedia.org/articles/counties-cities-neighborhoods/mcdonough/">New Georgia Encyclopedia</a>).</p>
+      </article>
+      <article class="event glass">
+        <div class="when">Early 1823</div>
+        <h3>Henrysville at Big Springs</h3>
+        <p>A settlement first called Henrysville grew beside Big Springs, on the site of an Indian trading post, and county leaders chose it as the county seat (<a href="https://npgallery.nps.gov/GetAsset/c4bdf536-5355-4bd6-b4a3-e49aab7c9b21">NRHP nomination</a>).</p>
+      </article>
+      <article class="event glass">
+        <div class="when">December 17, 1823</div>
+        <h3>McDonough incorporated</h3>
+        <p>The legislature incorporated the town and named it for Commodore Thomas Macdonough, victor at the Battle of Lake Champlain in the War of 1812. Its courthouse square, with roads leading to the corners, still survives.</p>
+      </article>
+      <article class="event glass">
+        <div class="when">1823–1824</div>
+        <h3>First courthouse burns</h3>
+        <p>The first courthouse, built of wood, was destroyed by fire. A second followed in 1831 (<a href="https://www.hmdb.org/m.asp?m=264644">HMdb</a>).</p>
+      </article>
+      <article class="event glass">
+        <div class="when">1824–1837</div>
+        <h3>Churches and academies</h3>
+        <p>Henry County Academy was chartered in 1824 and opened in 1827. Baptist (1825) and Presbyterian (1827) churches followed, a female academy existed by 1831, and a common school system came in 1837.</p>
+      </article>
+      <article class="event glass">
+        <div class="when">February 12, 1825</div>
+        <h3>Last Creek land in Georgia ceded</h3>
+        <p>William McIntosh signed the Second Treaty of Indian Springs, giving up the remaining Muscogee land in Georgia. Creek law-enforcers executed him that spring (<a href="https://www.nps.gov/ocmu/learn/historyculture/upload/Accessible-Creek-Land-Cessions.pdf">NPS</a>).</p>
+      </article>
+      <article class="event glass">
+        <div class="when">1827–1833</div>
+        <h3>Globe Hotel and Brown House</h3>
+        <p>The Globe Hotel and the Brown House, begun by Revolutionary War veteran Andrew McBride, are among the town’s oldest surviving buildings. Both are on the National Register.</p>
+      </article>
+      <article class="event glass">
+        <div class="when">1820s–1840s</div>
+        <h3>Stagecoach stop</h3>
+        <p>McDonough served as a relay station on the stagecoach line from New York to New Orleans (<a href="https://www.legis.ga.gov/api/legislation/document/20252026/242083">Georgia General Assembly</a>).</p>
+      </article>
+      <article class="event glass">
+        <div class="when">By 1835</div>
+        <h3>King Cotton</h3>
+        <p>Cotton gins were running and cotton was the main cash crop. Much of the work in the fields was done by enslaved African Americans.</p>
+      </article>
+      <article class="event glass">
+        <div class="when">1846</div>
+        <h3>The railroad goes to Hampton</h3>
+        <p>The Macon &amp; Western Railroad was built through Hampton, not McDonough. For nearly 40 years businesses moved to Hampton, Griffin and other rail towns (<a href="https://npgallery.nps.gov/GetAsset/c4bdf536-5355-4bd6-b4a3-e49aab7c9b21">NRHP nomination</a>).</p>
+      </article>
+    </div>
+  </section>
+  <section class="era" id="era-3">
+    <h2>Era 3: Civil War and Reconstruction (1861–1880)</h2>
+    <p class="era-lead">The war reached McDonough in 1864, when two Union corps camped in and around town on the March to the Sea. The town was spared burning but heavily looted, and the years after brought freedom for enslaved people and hard times for nearly everyone.</p>
+    <div class="track">
+      <article class="event glass">
+        <div class="when">1861–1865</div>
+        <h3>Henry County goes to war</h3>
+        <p>Local men served in Confederate units, and the county suffered destruction and poverty by the war’s end (<a href="https://www.georgiaencyclopedia.org/articles/counties-cities-neighborhoods/henry-county/">New Georgia Encyclopedia</a>).</p>
+      </article>
+      <article class="event glass">
+        <div class="when">August 18–22, 1864</div>
+        <h3>Kilpatrick’s Raid</h3>
+        <p>Union cavalry under Judson Kilpatrick swept through Jonesboro and western Henry County to cut Atlanta’s railroads, charging through Confederate cavalry near Lovejoy (<a href="https://www.hmdb.org/m.asp?m=103354">HMdb</a>).</p>
+      </article>
+      <article class="event glass">
+        <div class="when">September 1864</div>
+        <h3>Hood’s army on the McDonough Road</h3>
+        <p>After Atlanta fell, Confederate General Stephen D. Lee’s corps was reported at McDonough as Hood’s army regrouped near Lovejoy (<a href="https://www.hmdb.org/Marker.asp?Marker=70148">HMdb</a>).</p>
+      </article>
+      <article class="event glass">
+        <div class="when">November 16, 1864</div>
+        <h3>Sherman’s Right Wing camps at McDonough</h3>
+        <p>About 27,000 men of the 15th and 17th Corps under General O. O. Howard camped in and near town. A Union charge drove Confederate Gen. Joseph H. Lewis’s Kentucky “Orphan Brigade” out of McDonough (<a href="https://www.hmdb.org/m.asp?m=186572">HMdb</a>).</p>
+      </article>
+      <article class="event glass">
+        <div class="when">November 16–17, 1864</div>
+        <h3>“A promise broken”</h3>
+        <p>Officers promised Dr. Lewis M. Tye the town would not be burned. It was not, but soldiers looted stores, homes, churches, the courthouse and the McDonough Collegiate Seminary, and butchered livestock inside the Baptist church.</p>
+      </article>
+      <article class="event glass">
+        <div class="when">November 17, 1864</div>
+        <h3>The army moves on</h3>
+        <p>The Right Wing split, heading east on the Old Jackson road and south toward Locust Grove on the way to Savannah.</p>
+      </article>
+      <article class="event glass">
+        <div class="when">1865</div>
+        <h3>Freedom</h3>
+        <p>Emancipation freed the enslaved people of Henry County, who began building their own churches, schools and family lives.</p>
+      </article>
+      <article class="event glass">
+        <div class="when">1865–1870s</div>
+        <h3>Reconstruction hardship</h3>
+        <p>Many farms around McDonough were sold at sheriff’s sales, some to northern buyers, and residents lived in deep poverty (<a href="https://npgallery.nps.gov/GetAsset/c4bdf536-5355-4bd6-b4a3-e49aab7c9b21">NRHP nomination</a>). The 1870 census counted 320 people in town.</p>
+      </article>
+    </div>
+  </section>
+  <section class="era" id="era-4">
+    <h2>Era 4: Rails, cotton and the courthouse (1881–1945)</h2>
+    <p class="era-lead">The railroad finally arrived in 1881, and McDonough rebuilt most of its downtown between 1896 and 1912. Cotton carried the town until the boll weevil and falling prices hit around 1920.</p>
+    <div class="track">
+      <article class="event glass">
+        <div class="when">1881</div>
+        <h3>The railroad arrives</h3>
+        <p>A 160-mile line from Rome through Atlanta to Macon, built by the East Tennessee, Virginia and Georgia Railroad, passed through McDonough and set off a recovery (<a href="https://npgallery.nps.gov/GetAsset/c4bdf536-5355-4bd6-b4a3-e49aab7c9b21">NRHP nomination</a>). It became part of the Southern Railway in 1895.</p>
+      </article>
+      <article class="event glass">
+        <div class="when">1882–1887</div>
+        <h3>New stores on the square</h3>
+        <p>The Schaeffer Company opened in 1882, likely the first business drawn by the railroad. The Walker and H. J. Copeland buildings followed in 1887.</p>
+      </article>
+      <article class="event glass">
+        <div class="when">1896–1899</div>
+        <h3>A modern town</h3>
+        <p>Waterworks were completed in 1896 and a telephone exchange arrived in 1899. Most downtown buildings went up between 1896 and 1905.</p>
+      </article>
+      <article class="event glass">
+        <div class="when">1897</div>
+        <h3>The courthouse</h3>
+        <p>Architect J. W. Golucke designed the Romanesque Revival Henry County Courthouse, the third on the square, which still stands (<a href="https://www.georgiaencyclopedia.org/articles/henry-county">New Georgia Encyclopedia</a>).</p>
+      </article>
+      <article class="event glass">
+        <div class="when">June 23, 1900</div>
+        <h3>Camp Creek train wreck</h3>
+        <p>After weeks of rain, Southern Railway No. 7 hit a washed-out trestle 1.5 miles north of town, fell into Camp Creek and caught fire. About 35 of the 45 people aboard died, one of the worst train wrecks in Georgia history (<a href="https://en.wikipedia.org/wiki/Camp_Creek_train_wreck">Wikipedia</a>).</p>
+      </article>
+      <article class="event glass">
+        <div class="when">1900–1918</div>
+        <h3>Cotton peak</h3>
+        <p>Henry County shipped about 25,000 to 30,000 bales of cotton a year.</p>
+      </article>
+      <article class="event glass">
+        <div class="when">April 26, 1910</div>
+        <h3>Confederate monument</h3>
+        <p>The local United Daughters of the Confederacy dedicated a monument on the square topped by a statue of Col. Charles T. Zachry (<a href="https://ajc.com/news/local/henry-leaders-vote-remove-confederate-monument-mcdonough-square/853uzMBY5ROUMBI1cVrZMJ">AJC</a>).</p>
+      </article>
+      <article class="event glass">
+        <div class="when">1912–1914</div>
+        <h3>Palace Theater and Shiloh Baptist</h3>
+        <p>The Palace Theater opened in 1912. Shiloh Baptist Church was built in 1914 in the African American neighborhood on Rogers and Church streets.</p>
+      </article>
+      <article class="event glass">
+        <div class="when">1920</div>
+        <h3>Boll weevil</h3>
+        <p>The boll weevil and collapsing prices ended the cotton boom, and a drought about five years later deepened the slump. A Standard Oil service station went up near the courthouse the same year.</p>
+      </article>
+      <article class="event glass">
+        <div class="when">1920–1921</div>
+        <h3>Henry County Training School</h3>
+        <p>A $12,500 Rosenwald Fund school for Black students opened in McDonough, with a teacher’s home and library (<a href="https://rosenwald.fisk.edu/s/test/item/19661">Fisk Rosenwald database</a>).</p>
+      </article>
+      <article class="event glass">
+        <div class="when">By 1921</div>
+        <h3>Electric lights</h3>
+        <p>Dr. J. G. Smith’s hydroelectric plant supplied the town’s electricity.</p>
+      </article>
+      <article class="event glass">
+        <div class="when">1930s</div>
+        <h3>Depression</h3>
+        <p>Many businesses failed, though nearness to Atlanta and the Southern Railway softened the blow. The McDonough Cotton Gin dates to about 1936.</p>
+      </article>
+      <article class="event glass">
+        <div class="when">1941–1942</div>
+        <h3>New Deal post office and mural</h3>
+        <p>A new post office opened, and Jean Charlot painted <em>Cotton Gin Mill</em> for its lobby under the Treasury Section of Fine Arts (<a href="https://art.gsa.gov/objects/1033/cottongin-mill">GSA Fine Arts</a>). The building is now the Polk Annex.</p>
+      </article>
+      <article class="event glass">
+        <div class="when">1941–1945</div>
+        <h3>World War II</h3>
+        <p>Henry County men and women served in the war.</p>
+      </article>
+    </div>
+  </section>
+  <section class="era" id="era-5">
+    <h2>Era 5: Mowers, rails and segregation’s end (1945–1968)</h2>
+    <p class="era-lead">After the war, a saw company turned lawn mower maker became McDonough’s signature employer. The town was still small, about 2,200 people in 1960, and its schools stayed segregated into the late 1960s.</p>
+    <div class="track">
+      <article class="event glass">
+        <div class="when">1949–1951</div>
+        <h3>The Snappin’ Turtle</h3>
+        <p>William R. Smith, owner of Southern Saw Works (founded 1894 to make saw blades), saw lawns replacing Georgia pines. He bought rotary mower patents in 1950 and built the first Snappin’ Turtle mower in 1951 (<a href="https://www.lawnandlandscape.com/news/snapper-founder-passes-away">Lawn &amp; Landscape</a>; <a href="https://en.wikipedia.org/wiki/Snapper_Inc.">Wikipedia</a>).</p>
+      </article>
+      <article class="event glass">
+        <div class="when">1954</div>
+        <h3>Mower plant comes to McDonough</h3>
+        <p>The company, later McDonough Power Equipment, moved into a large plant on Macon Street and soon began making riding mowers (<a href="https://www.gardenguides.com/facts-5871631-snapper-mower-history">Garden Guides</a>).</p>
+      </article>
+      <article class="event glass">
+        <div class="when">1950–1960</div>
+        <h3>A small county seat</h3>
+        <p>The census counted 1,635 residents in 1950 and 2,224 in 1960 (<a href="https://en.wikipedia.org/wiki/McDonough,_Georgia">Wikipedia</a>).</p>
+      </article>
+      <article class="event glass">
+        <div class="when">1950s–1960s</div>
+        <h3>Black schools and churches</h3>
+        <p>The Henry County Training School building later served as Westside High School, the school Black students attended before integration (<a href="https://www.henrycountytimes.com/?p=2170">Henry County Times</a>). Shiloh Baptist and other churches anchored the Rogers and Church street community.</p>
+      </article>
+      <article class="event glass">
+        <div class="when">Mid-1960s</div>
+        <h3>Last passenger trains</h3>
+        <p>Southern Railway’s <em>Ponce de Leon</em>, running Cincinnati to Miami, stopped at McDonough until the mid-1960s.</p>
+      </article>
+      <article class="event glass">
+        <div class="when">Late 1960s</div>
+        <h3>Schools integrate</h3>
+        <p>Henry County’s Black and white schools were combined, as districts across Georgia desegregated around the 1969–70 school year. The exact local date needs confirming.</p>
+      </article>
+    </div>
+  </section>
+  <section class="era" id="era-6">
+    <h2>Era 6: Interstate, boom and the square today (1969–present)</h2>
+    <p class="era-lead">Interstate 75 turned McDonough from a county seat of under 3,000 people into a city of about 33,000. The population roughly tripled in the 1990s and grew 160 percent again from 2000 to 2010.</p>
+    <div class="track">
+      <article class="event glass">
+        <div class="when">1969</div>
+        <h3>Interstate 75 opens</h3>
+        <p>The new interstate opened the whole county to Atlanta commuters, and shopping centers, schools and subdivisions followed (<a href="https://www.georgiaencyclopedia.org/articles/counties-cities-neighborhoods/henry-county/">New Georgia Encyclopedia</a>).</p>
+      </article>
+      <article class="event glass">
+        <div class="when">1976</div>
+        <h3>Snapper</h3>
+        <p>McDonough Power Equipment registered the Snapper trademark and took it as the company name. Its red rear-engine riders made McDonough known nationwide.</p>
+      </article>
+      <article class="event glass">
+        <div class="when">1977</div>
+        <h3>Hollywood on the square</h3>
+        <p><em>Smokey and the Bandit</em> filmed partly in McDonough. Scenes for <em>Glory</em> followed in 1989, and the square has since appeared in many films and TV series.</p>
+      </article>
+      <article class="event glass">
+        <div class="when">1977–1979</div>
+        <h3>The Geranium Festival begins</h3>
+        <p>A Chamber arts and crafts fair began at Big Spring Park in 1977. The McDonough Lions Club took it over, local growers donated red geraniums, and it moved to the square in 1979 (<a href="https://local.aarp.org/event/annual-geranium-festival-2024-05-18-mcdonough-ga.html">AARP listing</a>).</p>
+      </article>
+      <article class="event glass">
+        <div class="when">1980–1981</div>
+        <h3>Courthouse saved</h3>
+        <p>The 1897 courthouse was listed on the National Register on September 18, 1980, and restored in 1981 through a campaign led by Henry County Landmarks (<a href="https://www.hmdb.org/m.asp?m=264644">HMdb</a>).</p>
+      </article>
+      <article class="event glass">
+        <div class="when">1985–1991</div>
+        <h3>Landmarks listed</h3>
+        <p>The Globe Hotel (1985) and Brown House (1991) joined the National Register.</p>
+      </article>
+      <article class="event glass">
+        <div class="when">1995</div>
+        <h3>Boom county</h3>
+        <p>Henry County was the sixth-fastest-growing county in the United States. McDonough grew from 2,929 people in 1990 to 8,493 in 2000.</p>
+      </article>
+      <article class="event glass">
+        <div class="when">2003</div>
+        <h3>Mercer comes to town</h3>
+        <p>Mercer University opened a McDonough campus.</p>
+      </article>
+      <article class="event glass">
+        <div class="when">2007</div>
+        <h3>Historic district</h3>
+        <p>The 200-acre McDonough Historic District, centered on Griffin and Keys Ferry streets, was listed on the National Register (<a href="https://npgallery.nps.gov/GetAsset/c4bdf536-5355-4bd6-b4a3-e49aab7c9b21">NRHP nomination</a>).</p>
+      </article>
+      <article class="event glass">
+        <div class="when">2010</div>
+        <h3>City of 22,000</h3>
+        <p>The census counted 22,084 residents, up 160 percent in ten years.</p>
+      </article>
+      <article class="event glass">
+        <div class="when">2015</div>
+        <h3>Snapper leaves</h3>
+        <p>Briggs &amp; Stratton closed the McDonough Snapper plant and moved production to Wisconsin (<a href="https://en.wikipedia.org/wiki/Snapper_Inc.">Wikipedia</a>).</p>
+      </article>
+      <article class="event glass">
+        <div class="when">2019</div>
+        <h3>C.O. Polk Interactive Museum</h3>
+        <p>The city opened an interactive local-history museum on the square, telling McDonough’s story with touch tables, video and a hologram guide.</p>
+      </article>
+      <article class="event glass">
+        <div class="when">July 28–29, 2020</div>
+        <h3>Monument removed</h3>
+        <p>After a 4–1 county commission vote and a petition signed by about 14,000 people, the 1910 Confederate monument was taken down from the square (<a href="https://ajc.com/news/atlanta-news/confederate-monument-taken-down-in-mcdonough-square/RUK7OCA2MBEX3HGIZXERTZ42WA">AJC</a>).</p>
+      </article>
+      <article class="event glass">
+        <div class="when">2020</div>
+        <h3>City of 29,000</h3>
+        <p>The census counted 29,051 residents. The Geranium Festival was canceled that year because of COVID-19.</p>
+      </article>
+      <article class="event glass">
+        <div class="when">2023</div>
+        <h3>Bicentennial</h3>
+        <p>McDonough marked 200 years since its 1823 incorporation.</p>
+      </article>
+    </div>
+  </section>
+</main>
+<footer>Website by <a href="https://museumplanning.com">Museum Planning LLC</a></footer>
+</body>
+</html>
