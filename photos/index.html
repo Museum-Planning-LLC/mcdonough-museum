@@ -26,6 +26,7 @@ header{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-
 .seal{width:56px;height:56px;border-radius:8px;object-fit:cover;display:block;box-shadow:0 6px 20px rgba(140,42,42,.45)}
 .brand b{display:block;font-family:var(--serif);font-size:20px;line-height:1.1}
 .brand span{font-size:13px;color:var(--mute)}
+.hright{display:flex;align-items:center;gap:10px}
 .homechip{padding:10px 16px;border-radius:999px;font-size:14px}
 main{padding:28px clamp(16px,4vw,64px) 120px}
 .kicker{font-size:15px;font-weight:600;color:#f08a5d;margin-bottom:12px}
@@ -67,7 +68,10 @@ footer a{text-decoration:underline;text-underline-offset:2px}
     <img class="seal" src="../polk-logo.jpg" alt="C.O. Polk Interactive Museum" width="56" height="56">
     <div><b>C.O. Polk</b><span>Interactive Museum · McDonough</span></div>
   </a>
-  <a class="homechip glass" href="../">Home</a>
+  <div class="hright">
+    <a class="homechip glass" href="../video/">Video</a>
+    <a class="homechip glass" href="../">Home</a>
+  </div>
 </header>
 <main>
   <div class="kicker">Owned collection · McDonough, Georgia</div>
