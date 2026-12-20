@@ -478,7 +478,7 @@ function renderArchive() {
   if (A.adaptive) list = list.sort((a, b) => score("pl:" + b.i) - score("pl:" + a.i) || a.i - b.i);
   const top = A.adaptive && list.length && score("pl:" + list[0].i) > 0 ? list[0].i : -1;
   $("#grid").innerHTML = list.map(({p, i}) => `<button class="plate" data-open="${i}">${i === top ? "<span class=\"hotbadge\">Most viewed</span>" : ""}${photo(p)}<div class="cap glass"><span>${esc(p.date)}</span><b>${esc(p.title)}</b></div></button>`).join("")
-    + (videoCard ? `<a class="plate" href="video/"><div class="frame"><img src="photos/polk/timeline.jpg" alt="The History of McDonough Georgia"></div><div class="cap glass"><span>Video</span><b>The History of McDonough Georgia</b></div></a>` : "");
+    + (videoCard ? `<a class="plate" href="video/"><div class="frame"><img src="photos/polk/history-of-mcdonough.jpg" alt="The History of McDonough Georgia"></div><div class="cap glass"><span>Video</span><b>The History of McDonough Georgia</b></div></a>` : "");
 }
 function kCat(p) { return p.cat; }
 renderArchive();
