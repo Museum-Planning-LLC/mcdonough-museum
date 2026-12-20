@@ -70,7 +70,7 @@ header{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;align-items:c
 .hero-t p{margin-top:16px;max-width:680px;font-size:clamp(17px,1.5vw,21px);color:var(--ink);text-shadow:0 2px 16px rgba(0,0,0,.6)}
 .hero-t a{color:#ffd0bc;text-decoration:underline;text-underline-offset:3px}
 .stats{display:flex;flex-wrap:wrap;gap:12px}
-.stat{padding:14px 20px;border-radius:18px}
+.stat{padding:14px 20px;border-radius:18px;text-align:left}
 .stat b{display:block;font-family:var(--serif);font-size:28px;line-height:1}
 .stat span{font-size:13px;color:var(--mute)}
 .tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
@@ -365,7 +365,7 @@ function photo(p) {
   return `<div class="frame"><img src="${esc(p.img)}" alt="${esc(p.title)}"></div>`;
 }
 
-$("#stats").innerHTML = STATS.map(([b, s]) => `<div class="stat glass"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join("");
+$("#stats").innerHTML = STATS.map(([b, s]) => `<button class="stat glass" data-stat="${EVENTS.findIndex(e => e.year === b)}"><b>${esc(b)}</b><span>${esc(s)}</span></button>`).join("");
 $("#tiles").innerHTML = [["story", 4, "The story", "Five chapters, 1821 to opening day"], ["timeline", 6, "Timeline", "Eleven moments, 1821–2019"], ["archive", 2, "Exhibits", "Eight photographs, 2019"]]
   .map(([v, k, t, s]) => `<button class="tile glass" data-go="${v}"><div class="art">${photo(PLATES[k])}</div><div class="go">→</div><div class="cap glass"><b>${t}</b><span>${s}</span></div></button>`).join("")
   + `<a class="tile glass" href="photos/"><div class="art">${photo(PLATES[7])}</div><div class="go">→</div><div class="cap glass"><b>Photographs</b><span>203 selected photographs</span></div></a>`;
@@ -545,6 +545,7 @@ document.addEventListener("click", e => {
   const t = e.target.closest("button");
   if (!t) { if (e.target.id === "pop") closePop(); if (e.target.id === "admin") closeAdmin(); return; }
   if (t.dataset.go) { closePop(); show(t.dataset.go); }
+  else if (t.dataset.stat) { show("timeline"); focusEvent(+t.dataset.stat); }
   else if (t.dataset.rail) {
     const rail = document.getElementById(t.dataset.rail), d = +t.dataset.dir;
     if (t.dataset.rail === "tlRail") focusEvent(evIdx + d);
