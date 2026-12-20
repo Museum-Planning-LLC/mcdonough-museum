@@ -118,6 +118,7 @@ header{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;align-items:c
 .vtitle{position:absolute;top:0;left:clamp(16px,4vw,64px)}
 .vtitle h2{font-size:clamp(30px,3.6vw,48px);text-shadow:0 4px 30px rgba(0,0,0,.5)}
 .vtitle p{color:var(--mute);font-size:15px;margin-top:4px}
+.vtitle a{color:#ffd0bc;text-decoration:underline;text-underline-offset:3px}
 .dots{position:absolute;left:50%;transform:translateX(-50%);bottom:-34px;display:flex;gap:10px}
 .dots b{width:10px;height:10px;border-radius:5px;background:rgba(255,248,236,.35);transition:all .3s}
 .dots b.on{width:34px;background:var(--clay)}
@@ -148,7 +149,7 @@ header{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;align-items:c
 #timeline .arrows{top:0}
 </style>
 <section class="view" id="timeline">
-  <div class="vtitle"><h2>Timeline, 1821–2019</h2><p>Tap a moment to open it</p></div>
+  <div class="vtitle"><h2>Timeline, 1821–2019</h2><p>Tap a moment to open it · <a href="timeline/">mcdonoughmuseum.com/timeline</a></p></div>
   <div class="arrows"><button class="arw glass" data-dir="-1" data-rail="tlRail" aria-label="Earlier">‹</button><button class="arw glass" data-dir="1" data-rail="tlRail" aria-label="Later">›</button></div>
   <div class="wrap"><div class="tl-rail" id="tlRail"><div class="tl-track" id="tlTrack"></div></div></div>
 </section>
